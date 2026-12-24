@@ -5,7 +5,7 @@ import { COMPANY } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Privacy Policy | Anaxa",
   description:
-    "Plain-English Australian privacy policy for Anaxa, covering assessment enquiries, client confidentiality, and public capability pages.",
+    "Plain-English Australian privacy policy for Anaxa, covering assessment enquiries, private document retention, client confidentiality, and public capability pages.",
 };
 
 export default function PrivacyPage() {
@@ -29,6 +29,10 @@ export default function PrivacyPage() {
         <li>Your name and email address</li>
         <li>Optional company, trade, WA location and phone details</li>
         <li>A website URL and/or capability statement PDF you upload for a free check or paid engagement</li>
+        <li>
+          If you do not yet have a website or capability statement, a short note of your trade and WA
+          region
+        </li>
         <li>Project, insurance, licence and HSEQ documents you later supply for a rebuild</li>
       </ul>
       <p>
@@ -58,6 +62,20 @@ export default function PrivacyPage() {
         Private tender documents, insurance schedules, referee contacts and unpublished project figures stay
         confidential. We use them only to deliver the agreed work, unless you ask us in writing to share
         them, or the law requires disclosure.
+      </p>
+
+      <h2>Private document retention and deletion</h2>
+      <p>
+        Private client uploads — including capability statement PDFs, website source files, insurance
+        Certificates of Currency, licences, and project evidence — are used solely to complete your
+        assessment or capability statement. They are stored privately, never published on this website, and
+        never shared publicly.
+      </p>
+      <p>
+        If you do not proceed after a free check or enquiry, we permanently delete those private uploads
+        within 30 days. You may also ask us to delete them immediately by emailing{" "}
+        <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>. We keep only the minimum records needed
+        for a paid engagement, invoice, or legal obligation.
       </p>
 
       <h2>Public capability pages</h2>

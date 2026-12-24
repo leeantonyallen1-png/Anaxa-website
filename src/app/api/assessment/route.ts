@@ -56,6 +56,9 @@ export async function POST(request: Request) {
   const phone = clean(form.get("phone"), 40);
   const websiteRaw = clean(form.get("website_url"), 300);
   const websiteUrl = websiteRaw ? normaliseUrl(websiteRaw) : null;
+  const noExistingRaw = clean(form.get("no_existing_materials"), 12).toLowerCase();
+  const noExistingMaterials = noExistingRaw === "true" || noExistingRaw === "on" || noExistingRaw === "1";
+  const intakeNote = clean(form.get("intake_note"), 200);
 
   if (name.length < 2) return json({ ok: false, error: "Please enter your name." }, 400);
   if (tradeSector && !TRADE_SECTORS.includes(tradeSector as (typeof TRADE_SECTORS)[number])) {
@@ -64,6 +67,9 @@ export async function POST(request: Request) {
   if (!EMAIL_RE.test(email)) return json({ ok: false, error: "Please enter a valid email address." }, 400);
   if (websiteRaw && !websiteUrl) {
     return json({ ok: false, error: "Please enter a valid website URL, or leave it blank and upload a PDF." }, 400);
+  }
+  if (noExistingMaterials && intakeNote.length < 3) {
+    return json({ ok: false, error: "Please tell us your trade and WA region." }, 400);
   }
 
   const pdfEntry = form.get("pdf");
@@ -86,7 +92,7 @@ export async function POST(request: Request) {
     pdfBytes = bytes;
   }
 
-  if (!websiteUrl && !pdfBytes) {
+  if (!noExistingMaterials && !websiteUrl && !pdfBytes) {
     return json(
       { ok: false, error: "Please add your website URL or upload your current capability statement PDF." },
       400,
@@ -108,13 +114,13 @@ export async function POST(request: Request) {
     await sql(
       `insert into assessment_requests (
         name, company_name, trade_sector, wa_location, email, phone, website_url,
-        pdf_filename, pdf_content_type, pdf_size, pdf_bytes
-      ) values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11)`,
+        pdf_filename, pdf_content_type, pdf_size, pdf_bytes, no_existing_materials, intake_note
+      ) values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13)`,
       [
         name,
         companyName || null,
         tradeSector || null,
-        waLocation || null,
+        waLocation || (noExistingMaterials ? intakeNote.slice(0, 80) : null),
         email,
         phone || null,
         websiteUrl,
@@ -122,6 +128,8 @@ export async function POST(request: Request) {
         pdfContentType,
         pdfSize,
         pdfBytes,
+        noExistingMaterials,
+        intakeNote || null,
       ],
     );
   } catch {

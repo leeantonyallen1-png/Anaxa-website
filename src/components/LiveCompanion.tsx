@@ -8,7 +8,6 @@ import { COMPANY } from "@/lib/content";
 import {
   CASE_STUDIES,
   CREDENTIALS,
-  EVIDENCE_LEGEND,
   FILTERS,
   PREQUAL_TEXT,
   PROJECTS,
@@ -89,7 +88,7 @@ export function LiveCompanion() {
           <p className="live-positioning">
             Bulk Earthworks, Subdivision & Civil Infrastructure Across Perth Metro & Regional WA
           </p>
-          <p className="live-pill">Last Verified: 24 Dec 2026 — Illustrative</p>
+          <p className="live-pill">Last Checked: 24 Dec 2026 (Illustrative)</p>
           <div className="hero-actions">
             <button className="btn btn-ochre" type="button" onClick={copyPrequal}>
               Copy Pre-Qual Data
@@ -110,7 +109,10 @@ export function LiveCompanion() {
               Each item below is drawn from the same 2026 evidence pack as the PDF. Dates and badges are
               illustrative for this fictional composite.
             </p>
-            <p className="evidence-legend">{EVIDENCE_LEGEND}</p>
+            <p className="evidence-legend">
+              <EvidenceBadge status="Document-Reviewed" /> certificate or register checked.{" "}
+              <EvidenceBadge status="Client-Supplied" /> shown as provided by the business.
+            </p>
           </div>
           <div className="cred-grid">
             {CREDENTIALS.map((item) => (
@@ -122,7 +124,7 @@ export function LiveCompanion() {
                 <p className="cred-detail">{item.detail}</p>
                 <p>{item.scope}</p>
                 <p className="cred-dates">
-                  <span>Expiry: {item.expiry}</span>
+                  <span>Expires: {item.expiry}</span>
                   <span>Last Checked: {item.lastChecked}</span>
                 </p>
               </article>
@@ -143,7 +145,10 @@ export function LiveCompanion() {
               Six completed commercial and council civil contracts reconciled to $6.54M. Filter by client
               type to see the matching projects and case studies.
             </p>
-            <p className="evidence-legend">{EVIDENCE_LEGEND}</p>
+            <p className="evidence-legend">
+              <EvidenceBadge status="Document-Reviewed" /> certificate or register checked.{" "}
+              <EvidenceBadge status="Client-Supplied" /> shown as provided by the business.
+            </p>
           </div>
           <div className="filter-tabs" role="tablist" aria-label="Filter projects by client sector">
             {FILTERS.map((item) => (
@@ -302,19 +307,19 @@ export function LiveCompanion() {
             <ul className="coc-list">
               <li>
                 <strong>Public & Products Liability</strong>
-                <span>$20,000,000 · Valid through Sep 2027 · Last Checked: 24 Dec 2026 — Illustrative</span>
+                <span>$20,000,000 · Expires: 30 Sep 2027 · Last Checked: 24 Dec 2026 (Illustrative)</span>
               </li>
               <li>
                 <strong>WA Workers Compensation</strong>
-                <span>Statutory (WorkCover WA) · Valid through Jun 2027 · Last Checked: 24 Dec 2026 — Illustrative</span>
+                <span>Statutory (WorkCover WA) · Expires: 30 Jun 2027 · Last Checked: 24 Dec 2026 (Illustrative)</span>
               </li>
               <li>
                 <strong>Plant & Equipment</strong>
-                <span>$8,000,000 · Valid through Sep 2027 · Last Checked: 24 Dec 2026 — Illustrative</span>
+                <span>$8,000,000 · Expires: 30 Sep 2027 · Last Checked: 24 Dec 2026 (Illustrative)</span>
               </li>
               <li>
                 <strong>Contract Works</strong>
-                <span>$5,000,000 · Valid through Sep 2027 · Last Checked: 24 Dec 2026 — Illustrative</span>
+                <span>$5,000,000 · Expires: 30 Sep 2027 · Last Checked: 24 Dec 2026 (Illustrative)</span>
               </li>
             </ul>
           </div>

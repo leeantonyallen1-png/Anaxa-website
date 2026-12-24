@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { LegalShell } from "@/components/LegalShell";
-import { COMPANY } from "@/lib/content";
+import { COMPANY, PILOT_TERMS } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Service & Pilot Terms | Anaxa",
   description:
-    "Plain-English Anaxa service and pilot terms covering fixed-price scope, deposits, delivery, client sign-off and the Always-Current Pass.",
+    "Plain-English Anaxa service and pilot terms covering fixed-price scope, deposits, delivery, cancellation, hosting, and the Always-Current Pass.",
 };
 
 export default function TermsPage() {
@@ -24,19 +24,27 @@ export default function TermsPage() {
         {COMPANY.gstNote}. The free 10-minute check is buyer-side feedback, not a free redesign.
       </p>
 
-      <h2>Payment</h2>
+      <h2>Payment split</h2>
+      <p>{PILOT_TERMS.payment}</p>
       <p>
-        Paid engagements are 50% deposit to start and 50% on delivery. The paid pilot deposit is $750. The
-        balance is due when the draft is delivered for sign-off, unless we agree a different written
-        schedule.
+        Paid engagements are 50% deposit to start and 50% on delivery. The paid pilot deposit is $750 and
+        the balance is $750, due on final delivery, unless we agree a different written schedule. Standard
+        rebuilds follow the same 50/50 split on the agreed fixed price.
       </p>
 
-      <h2>Delivery clock</h2>
+      <h2>Delivery timeframe</h2>
+      <p>{PILOT_TERMS.delivery}</p>
       <p>
         The delivery clock starts when we have complete inputs: the discovery interview, current capability
         materials, and the credential, insurance, project and HSEQ evidence needed for the agreed pages.
         Incomplete packs pause the clock until the missing items arrive.
       </p>
+
+      <h2>Cancellation and refund</h2>
+      <p>{PILOT_TERMS.cancellation}</p>
+
+      <h2>Insufficient evidence</h2>
+      <p>{PILOT_TERMS.insufficientEvidence}</p>
 
       <h2>Revisions</h2>
       <p>
@@ -58,6 +66,14 @@ export default function TermsPage() {
         is not panel membership.
       </p>
 
+      <h2>Initial hosted page inclusion</h2>
+      <p>{PILOT_TERMS.hosting}</p>
+      <p>
+        The included hosted Living Capability Statement page is the live verification URL opened by the QR
+        code on the delivered statement. The optional Always-Current Pass is a separate monthly service if
+        you want ongoing refreshes after, or during, that included period.
+      </p>
+
       <h2>Always-Current Pass</h2>
       <p>The optional Always-Current Pass is a monthly hosted service that includes:</p>
       <ul>
@@ -67,10 +83,13 @@ export default function TermsPage() {
       </ul>
       <p>
         The pass is a flat $79/mo. {COMPANY.gstNote}. There is no lock-in. You may cancel
-        anytime; cancellation takes effect at the end of the current monthly period. The hosted page stays
-        live while the pass is paid and current. This $79/mo Anaxa pass is separate from BidCheck AU’s
-        $99/mo unlimited tender-scan plan. Each paid pilot includes 1 free BidCheck AU scan.
+        anytime; cancellation takes effect at the end of the current monthly period. This $79/mo Anaxa pass
+        is separate from BidCheck AU’s $99/mo unlimited tender-scan plan. Each paid pilot includes 1 free
+        BidCheck AU scan.
       </p>
+
+      <h2>If Always-Current stops</h2>
+      <p>{PILOT_TERMS.fallback}</p>
 
       <h2>Intellectual property</h2>
       <p>

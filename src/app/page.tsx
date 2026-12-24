@@ -4,7 +4,7 @@ import { AssessmentForm } from "@/components/AssessmentForm";
 import { BeforeAfter } from "@/components/BeforeAfter";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
-import { BUYER_QUESTIONS, COMPANY, INCLUDED } from "@/lib/content";
+import { BUYER_QUESTIONS, COMPANY, INCLUDED, PILOT_TERMS } from "@/lib/content";
 
 export default function Home() {
   return (
@@ -126,6 +126,10 @@ export default function Home() {
                   </p>
                 </article>
                 <article>
+                  <h4>12 months hosted access included</h4>
+                  <p>{PILOT_TERMS.hosting}</p>
+                </article>
+                <article>
                   <h4>Optional Always-Current Pass · $79/mo</h4>
                   <p>
                     Hosted live verification URL, quarterly CoC, ISO, safety-stat and new-project refreshes,
@@ -133,6 +137,10 @@ export default function Home() {
                     {COMPANY.gstNote}. This is Anaxa’s hosted capability-statement pass — distinct from
                     BidCheck AU’s $99/mo unlimited tender-scan plan.
                   </p>
+                </article>
+                <article>
+                  <h4>If Always-Current stops</h4>
+                  <p>{PILOT_TERMS.fallback}</p>
                 </article>
                 <article>
                   <h4>Bonus for Pilot Clients</h4>
@@ -215,6 +223,26 @@ export default function Home() {
                 <p className="price">$1,500</p>
                 <p className="price-sub">Flat pilot rate · 3 WA spots</p>
                 <p className="gst-note">{COMPANY.gstNote}</p>
+                <aside className="pilot-terms" id="pilot-terms">
+                  <p className="eyebrow">Pilot terms at a glance</p>
+                  <ul>
+                    <li>
+                      <strong>Delivery.</strong> {PILOT_TERMS.delivery}
+                    </li>
+                    <li>
+                      <strong>Payment.</strong> {PILOT_TERMS.payment}
+                    </li>
+                    <li>
+                      <strong>Cancellation.</strong> {PILOT_TERMS.cancellation}
+                    </li>
+                    <li>
+                      <strong>Evidence.</strong> {PILOT_TERMS.insufficientEvidence}
+                    </li>
+                  </ul>
+                  <p className="pilot-terms-link">
+                    Full wording is on the <Link href="/terms">Service &amp; Pilot Terms</Link> page.
+                  </p>
+                </aside>
                 <div className="price-actions">
                   <a
                     className="btn btn-ochre btn-wide"
@@ -246,10 +274,12 @@ export default function Home() {
                 <p className="price-sub">Always-Current Pass · cancel anytime</p>
                 <p className="gst-note">{COMPANY.gstNote}</p>
                 <ul className="pass-list">
+                  <li>12 months hosted Living Capability Statement access included with every rebuild</li>
                   <li>Hosted live verification URL</li>
                   <li>Quarterly CoC, ISO, safety and project refreshes</li>
                   <li>1-click estimator pre-qual copy block</li>
                   <li>Cancel anytime · no lock-in · flat $79/mo</li>
+                  <li>If the pass stops, the QR and URL stay live as a Verified-As-At Contact Snapshot</li>
                 </ul>
                 <div className="price-actions">
                   <a className="btn btn-dark btn-wide" href="#assessment">
@@ -260,7 +290,9 @@ export default function Home() {
             </div>
 
             <aside className="pass-note">
-              <p className="eyebrow">Always-Current Pass vs BidCheck AU</p>
+              <p className="eyebrow">Hosted page inclusion and Always-Current Pass</p>
+              <p>{PILOT_TERMS.hosting}</p>
+              <p>{PILOT_TERMS.fallback}</p>
               <p>
                 Anaxa’s Always-Current Pass is a flat $79/mo hosted living capability page. BidCheck AU’s
                 unlimited monthly plan is $99/mo and is a separate tender-scan product at{" "}
@@ -305,6 +337,7 @@ export default function Home() {
               </p>
               <ul className="assessment-points">
                 <li>Name, email, and a website URL or PDF are enough to start.</li>
+                <li>No website or capability statement yet? Tick the greenfield option and add your trade and WA region.</li>
                 <li>No pitch deck and no free redesign.</li>
                 <li>Straight buyer-side feedback for WA procurement screening.</li>
                 <li>Direct fallback: {COMPANY.email}</li>

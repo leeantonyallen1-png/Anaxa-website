@@ -10,7 +10,25 @@ export const COMPANY = {
   gstNote: "No GST charged — not currently registered for GST",
 } as const;
 
-export const LAST_CHECKED = "24 Dec 2026 — Illustrative";
+export const LAST_CHECKED = "24 Dec 2026 (Illustrative)";
+
+export const PILOT_TERMS = {
+  delivery:
+    "5–7 business days from receipt of complete client inputs (discovery call + evidence pack).",
+  payment:
+    "50% deposit ($750) to lock in your pilot slot and kick off discovery; 50% balance ($750) on final delivery. Flat pricing, no GST charged while unregistered.",
+  cancellation:
+    "Full $750 deposit refund if cancelled before discovery begins. If cancelled after discovery or drafting starts, work completed to date is retained and any unused portion is handled fairly in writing.",
+  insufficientEvidence:
+    "Anaxa never invents credentials, safety metrics, or project claims. If key proof (e.g. CoCs, licences, project values) is missing, we either pause the delivery clock at no extra cost until you supply it, or deliver the statement with verified facts only and flag missing items on your Tender-Readiness Gap Checklist.",
+  hosting:
+    "12 months of initial hosted Living Capability Statement page access is included with every capability statement rebuild. No forced subscription.",
+  fallback:
+    "If the optional $79/mo Always-Current Pass stops, or is not renewed after the included 12 months, the QR code and URL never break or 404. The page switches cleanly to a static Verified-As-At Contact Snapshot showing the original last-checked date, estimating desk contact details, and PDF download, while pausing live Current status ticks on time-sensitive credentials such as insurance CoCs so nothing stale is ever misrepresented as current.",
+} as const;
+
+export const PRIVACY_RETENTION_NOTE =
+  "Private uploads are used solely for your assessment or capability statement, stored privately, and never shared publicly. If you do not proceed, they are permanently deleted within 30 days, or immediately on request by emailing hello@anaxabids.com.au.";
 
 export const TRADE_SECTORS = [
   "Civil & Earthmoving",
@@ -98,5 +116,9 @@ export const INCLUDED = [
   {
     title: "Brief tender-readiness gap checklist",
     body: "Plain-English notes on missing evidence, compliance gaps or documentation upgrades spotted in review. Deeper tender-readiness consulting is priced separately.",
+  },
+  {
+    title: "12 months hosted Living Capability Statement page",
+    body: "Initial hosted page access is included with every rebuild. No forced subscription. If the optional Always-Current Pass later stops, the QR and URL stay live as a Verified-As-At Contact Snapshot.",
   },
 ] as const;
