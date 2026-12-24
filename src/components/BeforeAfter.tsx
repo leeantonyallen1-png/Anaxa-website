@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 const BEFORE_ALT =
   "Before: patched Word cover of the fictional Redbank Civil capability statement, with Hotmail contact details and no ABN on the page.";
 const AFTER_ALT =
-  "After: editorial Redbank Civil capability statement cover with WA earthworks photography, work, geography, credentials and an estimating desk.";
+  "After: editorial Redbank Civil capability statement cover with WA earthworks photography, Page 1 Key Credentials strip, QR code and estimating desk.";
 
 export function BeforeAfter() {
   const [position, setPosition] = useState(52);
@@ -128,7 +128,7 @@ export function BeforeAfter() {
           <figcaption>
             {mobileView === "before"
               ? "Before · same 2026 business · Hotmail, fax, no ABN on the cover"
-              : "After · same 2026 evidence · work, WA scope, tender desk and verified credentials"}
+              : "After · same 2026 evidence · credentials strip, live QR and tender desk"}
           </figcaption>
         </figure>
       </div>

@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import Link from "next/link";
 import { TRADE_SECTORS } from "@/lib/content";
 
 type Status = "idle" | "submitting" | "success" | "error";
@@ -67,49 +68,22 @@ export function AssessmentForm() {
           <input name="name" type="text" autoComplete="name" required maxLength={120} />
         </label>
         <label>
-          Company Name
-          <input name="company_name" type="text" autoComplete="organization" required maxLength={160} />
-        </label>
-        <label>
-          Trade / Sector
-          <select name="trade_sector" required defaultValue="">
-            <option value="" disabled>
-              Select a sector
-            </option>
-            {TRADE_SECTORS.map((sector) => (
-              <option key={sector} value={sector}>
-                {sector}
-              </option>
-            ))}
-          </select>
-        </label>
-        <label>
-          WA Location
-          <input name="wa_location" type="text" required maxLength={80} placeholder="e.g. Welshpool, WA" />
-        </label>
-        <label>
           Email
           <input name="email" type="email" autoComplete="email" required maxLength={160} />
         </label>
-        <label>
-          <span>
-            Phone <span className="optional">optional</span>
-          </span>
-          <input name="phone" type="tel" autoComplete="tel" maxLength={40} />
-        </label>
         <label className="span-2">
-          Current Website URL
+          Website URL or PDF Upload
           <input
             name="website_url"
             type="text"
             inputMode="url"
             autoComplete="url"
             maxLength={300}
-            placeholder="https://"
+            placeholder="https://your-site.com.au"
           />
         </label>
         <label className="span-2 file-field">
-          Capability Statement PDF
+          <span className="sr-only">Capability Statement PDF</span>
           <span className="file-drop">
             <input
               name="pdf"
@@ -117,11 +91,48 @@ export function AssessmentForm() {
               accept="application/pdf,.pdf"
               onChange={(event) => setFileName(event.target.files?.[0]?.name ?? "")}
             />
-            <strong>{fileName || "Upload a PDF, up to 8 MB"}</strong>
+            <strong>{fileName || "Or upload a PDF, up to 8 MB"}</strong>
             <span>Provide a website URL, a PDF, or both.</span>
           </span>
         </label>
       </div>
+
+      <details className="optional-fields">
+        <summary>Optional details — company, trade, location, phone</summary>
+        <div className="form-grid">
+          <label>
+            <span>
+              Company Name <span className="optional">optional</span>
+            </span>
+            <input name="company_name" type="text" autoComplete="organization" maxLength={160} />
+          </label>
+          <label>
+            <span>
+              Trade / Sector <span className="optional">optional</span>
+            </span>
+            <select name="trade_sector" defaultValue="">
+              <option value="">Select a sector</option>
+              {TRADE_SECTORS.map((sector) => (
+                <option key={sector} value={sector}>
+                  {sector}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            <span>
+              WA Location <span className="optional">optional</span>
+            </span>
+            <input name="wa_location" type="text" maxLength={80} placeholder="e.g. Welshpool, WA" />
+          </label>
+          <label>
+            <span>
+              Phone <span className="optional">optional</span>
+            </span>
+            <input name="phone" type="tel" autoComplete="tel" maxLength={40} />
+          </label>
+        </div>
+      </details>
 
       <div className="hp" aria-hidden="true">
         <label>
@@ -137,10 +148,11 @@ export function AssessmentForm() {
       ) : null}
 
       <button className="btn btn-ochre btn-wide" type="submit" disabled={status === "submitting"}>
-        {status === "submitting" ? "Sending…" : "Get a Free 10-Minute Check"}
+        {status === "submitting" ? "Sending…" : "Get a Free 10-Min Check"}
       </button>
       <p className="form-note">
-        We use these details only to complete your assessment. Direct fallback:{" "}
+        We use these details only to complete your assessment. See our{" "}
+        <Link href="/privacy">Privacy Policy</Link>. Direct fallback:{" "}
         <a href="mailto:hello@anaxabids.com.au">hello@anaxabids.com.au</a>.
       </p>
     </form>

@@ -23,7 +23,7 @@ export default function RedbankLivePage() {
             <span className="sr-only">Anaxa home</span>
           </Link>
           <Link className="live-back" href="/">
-            ← Back to Anaxa
+            ← Anaxa
           </Link>
         </div>
       </header>

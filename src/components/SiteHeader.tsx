@@ -1,12 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { Logo } from "./Logo";
 
 const LINKS = [
-  { href: "#before-after", label: "Before & After" },
-  { href: "#how-it-works", label: "How It Works" },
-  { href: "#pricing", label: "Pricing" },
+  { href: "/#before-after", label: "Before & After" },
+  { href: "/#how-it-works", label: "How It Works" },
+  { href: "/#pricing", label: "Pricing" },
 ];
 
 export function SiteHeader() {
@@ -15,20 +16,20 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="wrap header-inner">
-        <a className="logo-link" href="#top" onClick={() => setOpen(false)}>
+        <Link className="logo-link" href="/" onClick={() => setOpen(false)}>
           <Logo tone="dark" />
           <span className="sr-only">Anaxa home</span>
-        </a>
+        </Link>
         <nav className="nav-desktop" aria-label="Primary">
           {LINKS.map((link) => (
-            <a key={link.href} href={link.href}>
+            <Link key={link.href} href={link.href}>
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
-        <a className="btn btn-ochre header-cta" href="#assessment">
+        <Link className="btn btn-ochre header-cta" href="/#assessment">
           Free 10-Min Check
-        </a>
+        </Link>
         <button
           className="nav-toggle"
           type="button"
@@ -44,13 +45,13 @@ export function SiteHeader() {
       {open ? (
         <nav id="mobile-nav" className="nav-mobile" aria-label="Mobile">
           {LINKS.map((link) => (
-            <a key={link.href} href={link.href} onClick={() => setOpen(false)}>
+            <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>
               {link.label}
-            </a>
+            </Link>
           ))}
-          <a className="btn btn-ochre" href="#assessment" onClick={() => setOpen(false)}>
+          <Link className="btn btn-ochre" href="/#assessment" onClick={() => setOpen(false)}>
             Free 10-Min Check
-          </a>
+          </Link>
         </nav>
       ) : null}
     </header>

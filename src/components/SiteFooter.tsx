@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { COMPANY } from "@/lib/content";
 import { Logo } from "./Logo";
 
 export function SiteFooter() {
@@ -9,13 +10,19 @@ export function SiteFooter() {
           <Logo tone="dark" />
         </Link>
         <p>
-          <strong>Anaxa</strong> — Registered business name of A.C.N. 699 029 591 PTY LTD
+          <strong>Anaxa</strong> — Registered business name of {COMPANY.legalName}
         </p>
-        <p>ABN 32 699 029 591 · ACN 699 029 591 · Perth, WA 6149</p>
         <p>
-          <a href="https://anaxabids.com.au">anaxabids.com.au</a> ·{" "}
-          <a href="mailto:hello@anaxabids.com.au">hello@anaxabids.com.au</a>
+          ABN {COMPANY.abn} · ACN {COMPANY.acn} · Perth, WA 6149
         </p>
+        <p>
+          <a href={COMPANY.site}>anaxabids.com.au</a> ·{" "}
+          <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
+        </p>
+        <nav className="footer-links" aria-label="Legal">
+          <Link href="/privacy">Privacy</Link>
+          <Link href="/terms">Terms</Link>
+        </nav>
       </div>
     </footer>
   );

@@ -1,9 +1,10 @@
+import Image from "next/image";
 import Link from "next/link";
 import { AssessmentForm } from "@/components/AssessmentForm";
 import { BeforeAfter } from "@/components/BeforeAfter";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
-import { BUYER_QUESTIONS, INCLUDED } from "@/lib/content";
+import { BUYER_QUESTIONS, COMPANY, INCLUDED } from "@/lib/content";
 
 export default function Home() {
   return (
@@ -15,7 +16,7 @@ export default function Home() {
       <main id="main">
         <section className="hero" id="top">
           <div className="wrap hero-grid">
-            <div>
+            <div className="hero-copy">
               <p className="eyebrow ochre">Perth, Western Australia</p>
               <h1>Your business might be ready for bigger contracts. Does your capability statement prove it?</h1>
               <p className="lede">
@@ -24,23 +25,28 @@ export default function Home() {
               </p>
               <div className="hero-actions">
                 <a className="btn btn-ochre" href="#assessment">
-                  Get a Free 10-Minute Check
+                  Get a Free 10-Min Check
                 </a>
-                <a className="btn btn-ghost-light" href="#before-after">
-                  See the Before & After
-                </a>
+                <Link className="btn btn-ghost-light" href="/live/redbank-civil">
+                  See Live Demo
+                </Link>
               </div>
             </div>
-            <aside className="hero-panel">
-              <p className="eyebrow">What buyers screen for</p>
-              <ol>
-                <li>Are you qualified?</li>
-                <li>Can you do our work?</li>
-                <li>Have you done it before?</li>
-                <li>Can we trust your claims?</li>
-                <li>Can you deliver?</li>
-                <li>How do we engage you?</li>
-              </ol>
+            <aside className="hero-preview">
+              <p className="live-companion-badge">Live Verification Companion</p>
+              <Link href="/live/redbank-civil" className="hero-preview-link">
+                <Image
+                  src="/after-1.png"
+                  alt="Redbank Civil After cover with Page 1 QR code and Key Credentials strip"
+                  width={1242}
+                  height={1756}
+                  sizes="(min-width: 900px) 340px, 86vw"
+                  priority
+                />
+              </Link>
+              <p className="hero-preview-caption">
+                Page 1 QR opens the live verification companion at anaxabids.com.au/live/redbank-civil
+              </p>
             </aside>
           </div>
           <div className="trust-strip">
@@ -48,7 +54,7 @@ export default function Home() {
               <span>Perth, WA</span>
               <span>Fixed-Price Delivery</span>
               <span>Built for WA Civil, Electrical, Earthmoving & Trade Subcontractors</span>
-              <span>ABN 32 699 029 591</span>
+              <span>ABN {COMPANY.abn}</span>
             </div>
           </div>
         </section>
@@ -77,21 +83,29 @@ export default function Home() {
 
             <div className="download-row">
               <a className="btn btn-dark" href="/Redbank-Civil-Before.pdf" download="Redbank-Civil-Before.pdf">
-                Download Before PDF · 6 pages
+                Download Before PDF
               </a>
               <a className="btn btn-ochre" href="/Redbank-Civil-After.pdf" download="Redbank-Civil-After.pdf">
-                Download After PDF · 5 pages
-              </a>
-              <a className="text-link" href="/Redbank-Civil-Before.pdf" target="_blank" rel="noreferrer">
-                View Before
-              </a>
-              <a className="text-link" href="/Redbank-Civil-After.pdf" target="_blank" rel="noreferrer">
-                View After
+                Download After PDF
               </a>
               <Link className="btn btn-dark" href="/live/redbank-civil">
-                Open Living Capability Statement Demo →
+                Open Living Demo
               </Link>
             </div>
+            <p className="download-meta">
+              <span>
+                Before · 6 pages ·{" "}
+                <a className="text-link" href="/Redbank-Civil-Before.pdf" target="_blank" rel="noreferrer">
+                  View
+                </a>
+              </span>
+              <span>
+                After · 5 pages with Page 1 QR ·{" "}
+                <a className="text-link" href="/Redbank-Civil-After.pdf" target="_blank" rel="noreferrer">
+                  View
+                </a>
+              </span>
+            </p>
 
             <aside className="why-strip">
               <p className="eyebrow">Living Capability Statement</p>
@@ -112,17 +126,19 @@ export default function Home() {
                   </p>
                 </article>
                 <article>
-                  <h4>Optional Always-Current Pass</h4>
+                  <h4>Optional Always-Current Pass · $79/mo</h4>
                   <p>
-                    $79/month — flat, no GST charged while unregistered. Quarterly CoC, ISO, safety-stat and
-                    new-project refreshes, so an expired PDF is not the document a buyer still holds.
+                    Hosted live verification URL, quarterly CoC, ISO, safety-stat and new-project refreshes,
+                    and the 1-click estimator pre-qual copy block. Cancel anytime, no lock-in, flat $79/mo.{" "}
+                    {COMPANY.gstNote}. This is Anaxa’s hosted capability-statement pass — distinct from
+                    BidCheck AU’s $99/mo unlimited tender-scan plan.
                   </p>
                 </article>
                 <article>
                   <h4>Bonus for Pilot Clients</h4>
                   <p>
                     Includes 1 free tender scan on{" "}
-                    <a href="https://bidcheck-au.apps.grok.bot" target="_blank" rel="noreferrer">
+                    <a href={COMPANY.bidcheck} target="_blank" rel="noreferrer">
                       BidCheck AU
                     </a>{" "}
                     to check the next WA RFT before pricing it.
@@ -183,19 +199,78 @@ export default function Home() {
             </div>
 
             <div className="pricing" id="pricing">
+              <article className="price-card">
+                <p className="eyebrow">Start here</p>
+                <p className="price">Free</p>
+                <p className="price-sub">10-Min Check · 1-page scorecard</p>
+                <p className="gst-note">No payment required</p>
+                <div className="price-actions">
+                  <a className="btn btn-dark btn-wide" href="#assessment">
+                    Start Free 10-Min Check
+                  </a>
+                </div>
+              </article>
               <article className="price-card featured">
                 <p className="eyebrow">First 3 WA paid pilots</p>
                 <p className="price">$1,500</p>
                 <p className="price-sub">Flat pilot rate · 3 WA spots</p>
-                <p className="gst-note">No GST charged — not currently registered for GST</p>
+                <p className="gst-note">{COMPANY.gstNote}</p>
+                <div className="price-actions">
+                  <a
+                    className="btn btn-ochre btn-wide"
+                    href={COMPANY.stripePilot}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Book Paid Pilot ($750 Deposit)
+                  </a>
+                  <a className="text-link" href="#assessment">
+                    Or start with the free check
+                  </a>
+                </div>
               </article>
               <article className="price-card">
                 <p className="eyebrow">Standard rate</p>
                 <p className="price">$1,750</p>
                 <p className="price-sub">Fixed-price capability statement</p>
-                <p className="gst-note">No GST charged — not currently registered for GST</p>
+                <p className="gst-note">{COMPANY.gstNote}</p>
+                <div className="price-actions">
+                  <a className="btn btn-dark btn-wide" href="#assessment">
+                    Enquire / Start With Free Check
+                  </a>
+                </div>
+              </article>
+              <article className="price-card">
+                <p className="eyebrow">Optional hosted pass</p>
+                <p className="price">$79/mo</p>
+                <p className="price-sub">Always-Current Pass · cancel anytime</p>
+                <p className="gst-note">{COMPANY.gstNote}</p>
+                <ul className="pass-list">
+                  <li>Hosted live verification URL</li>
+                  <li>Quarterly CoC, ISO, safety and project refreshes</li>
+                  <li>1-click estimator pre-qual copy block</li>
+                  <li>Cancel anytime · no lock-in · flat $79/mo</li>
+                </ul>
+                <div className="price-actions">
+                  <a className="btn btn-dark btn-wide" href="#assessment">
+                    Enquire / Start With Free Check
+                  </a>
+                </div>
               </article>
             </div>
+
+            <aside className="pass-note">
+              <p className="eyebrow">Always-Current Pass vs BidCheck AU</p>
+              <p>
+                Anaxa’s Always-Current Pass is a flat $79/mo hosted living capability page. BidCheck AU’s
+                unlimited monthly plan is $99/mo and is a separate tender-scan product at{" "}
+                <a href={COMPANY.bidcheck} target="_blank" rel="noreferrer">
+                  bidcheck.au
+                </a>
+                . Each paid pilot includes 1 free BidCheck AU scan. {COMPANY.gstNote} under{" "}
+                {COMPANY.legalName}, ABN {COMPANY.abn}, ACN {COMPANY.acn}.
+              </p>
+            </aside>
 
             <div className="included">
               <h3>What’s included in the rebuild</h3>
@@ -223,15 +298,16 @@ export default function Home() {
           <div className="wrap assessment-grid">
             <div>
               <p className="eyebrow ochre">Free assessment</p>
-              <h2>Get a Free 10-Minute Check</h2>
+              <h2>Get a Free 10-Min Check</h2>
               <p className="section-copy light">
                 Send your current capability statement or website. Within 2 business days you receive a
                 1-page scorecard with 3 concrete shortcomings and 1 commercial improvement.
               </p>
               <ul className="assessment-points">
+                <li>Name, email, and a website URL or PDF are enough to start.</li>
                 <li>No pitch deck and no free redesign.</li>
                 <li>Straight buyer-side feedback for WA procurement screening.</li>
-                <li>Direct fallback: hello@anaxabids.com.au</li>
+                <li>Direct fallback: {COMPANY.email}</li>
               </ul>
             </div>
             <AssessmentForm />

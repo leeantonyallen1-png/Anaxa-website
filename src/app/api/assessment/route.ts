@@ -58,11 +58,9 @@ export async function POST(request: Request) {
   const websiteUrl = websiteRaw ? normaliseUrl(websiteRaw) : null;
 
   if (name.length < 2) return json({ ok: false, error: "Please enter your name." }, 400);
-  if (companyName.length < 2) return json({ ok: false, error: "Please enter your company name." }, 400);
-  if (!TRADE_SECTORS.includes(tradeSector as (typeof TRADE_SECTORS)[number])) {
-    return json({ ok: false, error: "Please choose a trade or sector." }, 400);
+  if (tradeSector && !TRADE_SECTORS.includes(tradeSector as (typeof TRADE_SECTORS)[number])) {
+    return json({ ok: false, error: "Please choose a trade or sector, or leave it blank." }, 400);
   }
-  if (waLocation.length < 2) return json({ ok: false, error: "Please enter your WA location." }, 400);
   if (!EMAIL_RE.test(email)) return json({ ok: false, error: "Please enter a valid email address." }, 400);
   if (websiteRaw && !websiteUrl) {
     return json({ ok: false, error: "Please enter a valid website URL, or leave it blank and upload a PDF." }, 400);
@@ -114,9 +112,9 @@ export async function POST(request: Request) {
       ) values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11)`,
       [
         name,
-        companyName,
-        tradeSector,
-        waLocation,
+        companyName || null,
+        tradeSector || null,
+        waLocation || null,
         email,
         phone || null,
         websiteUrl,

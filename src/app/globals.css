@@ -28,6 +28,7 @@ html {
 html,
 body {
   max-width: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -280,7 +281,6 @@ textarea {
   color: var(--muted);
 }
 
-.hero-panel .eyebrow,
 .section-dark .eyebrow {
   color: #d7d2c8;
 }
@@ -340,16 +340,39 @@ h3 {
   margin-top: 28px;
 }
 
-.hero-panel {
-  border: 1px solid rgba(244, 241, 235, 0.12);
-  background: rgba(28, 37, 48, 0.8);
-  padding: 22px;
+.hero-preview {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
 }
 
-.hero-panel ol {
-  margin: 14px 0 0 18px;
-  display: grid;
-  gap: 8px;
+.live-companion-badge {
+  display: inline-block;
+  border: 1px solid rgba(200, 125, 40, 0.7);
+  color: var(--ochre);
+  padding: 5px 9px;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.hero-preview-link {
+  display: block;
+  width: min(280px, 100%);
+  background: #0f141b;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+.hero-preview-link img {
+  width: 100%;
+  height: auto;
+}
+
+.hero-preview-caption {
+  color: #c9c3b8;
+  font-size: 0.82rem;
+  max-width: 28rem;
 }
 
 .trust-strip {
@@ -532,12 +555,12 @@ h3 {
 .view-toggle {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 8px;
-  margin-bottom: 12px;
+  gap: 6px;
+  margin-bottom: 10px;
 }
 
 .view-toggle button {
-  min-height: 46px;
+  min-height: 42px;
   border: 1px solid var(--line);
   background: var(--white);
   color: var(--charcoal);
@@ -562,10 +585,22 @@ h3 {
 }
 
 .download-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  align-items: center;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.download-row .btn {
+  width: 100%;
+  min-height: 44px;
+}
+
+.download-meta {
+  display: grid;
+  gap: 4px;
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
 }
 
 .text-link {
@@ -596,7 +631,7 @@ h3 {
 .form-success {
   background: var(--white);
   border: 1px solid var(--line);
-  padding: 20px;
+  padding: 16px;
 }
 
 .callout-number,
@@ -637,6 +672,44 @@ h3 {
 .price-card.featured {
   border-color: var(--ochre);
   box-shadow: inset 0 0 0 1px var(--ochre);
+}
+
+.price-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.price-actions {
+  display: grid;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+.price-actions .text-link {
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.pass-list {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.pass-note {
+  border-left: 3px solid var(--ochre);
+  background: var(--white);
+  padding: 16px 18px;
+  margin: 8px 0 16px;
+}
+
+.pass-note a {
+  font-weight: 600;
+  text-decoration: underline;
 }
 
 .included {
@@ -681,6 +754,25 @@ h3 {
 .form-grid {
   display: grid;
   gap: 14px;
+}
+
+.optional-fields {
+  margin-top: 14px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 10px 12px;
+}
+
+.optional-fields summary {
+  cursor: pointer;
+  font-weight: 600;
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+}
+
+.optional-fields .form-grid {
+  margin-top: 12px;
 }
 
 .assessment-form label {
@@ -762,6 +854,59 @@ h3 {
 
 .site-footer a {
   color: var(--stone);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.footer-links a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.legal-page {
+  padding: 40px 0 64px;
+}
+
+.legal-article h1 {
+  max-width: none;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+
+.legal-updated {
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.legal-article h2 {
+  font-size: 1.2rem;
+  margin: 26px 0 8px;
+}
+
+.legal-article p,
+.legal-article li {
+  color: var(--ink);
+}
+
+.legal-article p + p,
+.legal-article ul,
+.legal-article ul + p {
+  margin-top: 10px;
+}
+
+.legal-article ul {
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+}
+
+.legal-article a {
+  font-weight: 600;
+  text-decoration: underline;
 }
 
 .why-strip {
@@ -884,6 +1029,7 @@ h3 {
   justify-content: space-between;
   gap: 12px;
   align-items: start;
+  flex-wrap: wrap;
 }
 
 .cred-card h3,
@@ -897,13 +1043,44 @@ h3 {
   margin: 8px 0 4px;
 }
 
+.cred-dates {
+  display: grid;
+  gap: 2px;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.evidence-legend {
+  margin: 10px 0 16px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.evidence-badge,
 .status-badge,
 .value-badge {
   flex: none;
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   padding: 5px 8px;
+  width: fit-content;
+}
+
+.evidence-badge {
+  display: inline-block;
+  margin-top: 8px;
+}
+
+.evidence-badge.reviewed {
+  background: #eef6ef;
+  color: #1f6b3a;
+}
+
+.evidence-badge.supplied {
+  background: #f4efe4;
+  color: #7a4e12;
 }
 
 .status-badge {
@@ -1067,12 +1244,29 @@ h3 {
     align-items: center;
   }
 
+  .download-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .download-row .btn {
+    width: auto;
+  }
+
   .callout-grid,
   .steps,
   .pricing,
   .why-grid,
   .cred-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .callout-card,
+  .step-card,
+  .price-card,
+  .included,
+  .assessment-form,
+  .form-success {
+    padding: 20px;
   }
 
   .filter-tabs {
@@ -1107,8 +1301,20 @@ h3 {
   }
 
   .hero-grid {
-    grid-template-columns: 1.3fr 0.7fr;
+    grid-template-columns: 1.15fr 0.85fr;
     align-items: start;
+  }
+
+  .hero-preview {
+    justify-items: end;
+  }
+
+  .hero-preview-link {
+    width: min(340px, 100%);
+  }
+
+  .hero-preview-caption {
+    text-align: right;
   }
 
   .assessment-grid {
@@ -1142,6 +1348,36 @@ h3 {
 
   .case-body {
     padding-top: 0;
+  }
+}
+
+@media (max-width: 430px) {
+  .wrap {
+    width: min(var(--max), calc(100% - 24px));
+  }
+
+  .hero {
+    padding-top: 28px;
+  }
+
+  h1 {
+    font-size: 1.85rem;
+  }
+
+  .section {
+    padding: 48px 0;
+  }
+
+  .callout-card p {
+    font-size: 0.92rem;
+  }
+
+  .hero-preview-link {
+    width: min(300px, 100%);
+  }
+
+  .live-back {
+    font-size: 0.9rem;
   }
 }
 

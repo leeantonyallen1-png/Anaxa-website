@@ -11,41 +11,67 @@ Contract Works: $5M
 FY24–FY26 Safety: 145,200 hrs / 0 LTIs / 0.0 LTIFR / 1 MTI / 6.9 TRIFR
 Estimating Desk: tenders@redbankcivil.example.com.au | (08) 9000 0100`;
 
+export type EvidenceStatus = "Document-Reviewed" | "Client-Supplied";
+
+export const EVIDENCE_LEGEND =
+  "Document-Reviewed: certificate or register checked. Client-Supplied: shown as provided by the business.";
+
 export const CREDENTIALS = [
   {
     title: "Legal entity",
     detail: "ABN 00 123 456 789 · ACN 123 456 789",
     scope: "Active, WA · Redbank Civil & Earthmoving Pty Ltd",
+    expiry: "No scheduled expiry · current registration",
+    lastChecked: "24 Dec 2026 — Illustrative",
+    evidence: "Document-Reviewed" as const,
   },
   {
     title: "ISO 9001:2015",
     detail: "Certified · #AU-000000",
-    scope: "Valid through 2027 · Scope: Civil Earthworks & Subdivision Infrastructure",
+    scope: "Scope: Civil Earthworks & Subdivision Infrastructure",
+    expiry: "Valid through Oct 2027",
+    lastChecked: "24 Dec 2026 — Illustrative",
+    evidence: "Document-Reviewed" as const,
   },
   {
     title: "HSEQ & environmental systems",
     detail: "Documented internal systems",
     scope: "Aligned to ISO 45001 and ISO 14001. Not third-party certified.",
+    expiry: "No third-party certificate expiry · internal systems current",
+    lastChecked: "24 Dec 2026 — Illustrative",
+    evidence: "Client-Supplied" as const,
   },
   {
     title: "Public & Products Liability",
     detail: "$20,000,000",
     scope: "Any one occurrence · current schedule",
+    expiry: "Valid through Sep 2027",
+    lastChecked: "24 Dec 2026 — Illustrative",
+    evidence: "Document-Reviewed" as const,
   },
   {
     title: "WA Workers Compensation",
     detail: "Statutory (WorkCover WA)",
     scope: "WorkCover WA compliant",
+    expiry: "Valid through Jun 2027",
+    lastChecked: "24 Dec 2026 — Illustrative",
+    evidence: "Document-Reviewed" as const,
   },
   {
     title: "Plant and Contract Works",
     detail: "Plant $8,000,000 · Contract Works $5,000,000",
     scope: "Owned fleet and heavy motor · single contract limit",
+    expiry: "Valid through Sep 2027",
+    lastChecked: "24 Dec 2026 — Illustrative",
+    evidence: "Document-Reviewed" as const,
   },
   {
     title: "FY24–FY26 safety record",
     detail: "145,200 hours worked",
     scope: "0 LTIs (0.0 LTIFR) · 1 MTI (6.9 TRIFR) · 0 WorkSafe WA notices",
+    expiry: "Reporting period FY24–FY26 · next refresh due with quarterly pack",
+    lastChecked: "24 Dec 2026 — Illustrative",
+    evidence: "Client-Supplied" as const,
   },
 ] as const;
 
@@ -62,6 +88,7 @@ export const PROJECTS = [
     value: 1850000,
     valueLabel: "$1.85M",
     completed: "Mar 2026",
+    evidence: "Client-Supplied" as const,
   },
   {
     id: "kewdale",
@@ -73,6 +100,7 @@ export const PROJECTS = [
     value: 1400000,
     valueLabel: "$1.40M",
     completed: "Nov 2025",
+    evidence: "Client-Supplied" as const,
   },
   {
     id: "canning",
@@ -84,6 +112,7 @@ export const PROJECTS = [
     value: 920000,
     valueLabel: "$920K",
     completed: "Jul 2025",
+    evidence: "Document-Reviewed" as const,
   },
   {
     id: "northam",
@@ -95,6 +124,7 @@ export const PROJECTS = [
     value: 680000,
     valueLabel: "$680K",
     completed: "Feb 2025",
+    evidence: "Document-Reviewed" as const,
   },
   {
     id: "malaga",
@@ -106,6 +136,7 @@ export const PROJECTS = [
     value: 1150000,
     valueLabel: "$1.15M",
     completed: "Sep 2024",
+    evidence: "Client-Supplied" as const,
   },
   {
     id: "cockburn",
@@ -117,6 +148,7 @@ export const PROJECTS = [
     value: 540000,
     valueLabel: "$540K",
     completed: "Apr 2024",
+    evidence: "Document-Reviewed" as const,
   },
 ] as const;
 
@@ -137,6 +169,7 @@ export const CASE_STUDIES = [
     result:
       "9 days ahead of program; 100% first-pass NATA compaction and proof-roll; 0 LTIs across 14,200 hrs; completed within approved lump sum with zero disputed variations.",
     referee: "Senior Project Manager · WA Tier-2 Commercial Builder",
+    evidence: "Client-Supplied" as const,
   },
   {
     id: "kewdale",
@@ -154,6 +187,7 @@ export const CASE_STUDIES = [
     result:
       "Handed over 6 days early for steel erection; 100% AS 3798 Level 1 geotech sign-off first pass; avoided about $140K in off-site spoil disposal; 0 LTIs across 11,400 hrs.",
     referee: "Development Manager · Industrial Logistics Developer",
+    evidence: "Client-Supplied" as const,
   },
   {
     id: "canning",
@@ -171,6 +205,7 @@ export const CASE_STUDIES = [
     result:
       "Completed on schedule within the $920K fixed lump sum; 0 utility strikes or public safety incidents; zero defects recorded at practical completion.",
     referee: "Manager Engineering · Perth Metro Local Government",
+    evidence: "Document-Reviewed" as const,
   },
   {
     id: "northam",
@@ -188,6 +223,7 @@ export const CASE_STUDIES = [
     result:
       "Completed 2 weeks ahead of the seasonal deadline and 4% under approved capital budget; 0 LTIs across 6,400 hrs; zero freight-access disruptions.",
     referee: "Director of Infrastructure · Regional WA Shire",
+    evidence: "Document-Reviewed" as const,
   },
 ] as const;
 

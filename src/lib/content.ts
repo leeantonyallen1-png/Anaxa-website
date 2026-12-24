@@ -1,3 +1,17 @@
+export const COMPANY = {
+  legalName: "A.C.N. 699 029 591 PTY LTD",
+  tradingName: "Anaxa",
+  abn: "32 699 029 591",
+  acn: "699 029 591",
+  email: "hello@anaxabids.com.au",
+  site: "https://anaxabids.com.au",
+  bidcheck: "https://bidcheck.au",
+  stripePilot: "https://buy.stripe.com/00w6oGcHKeVV95Wenx0ZW00",
+  gstNote: "No GST charged — not currently registered for GST",
+} as const;
+
+export const LAST_CHECKED = "24 Dec 2026 — Illustrative";
+
 export const TRADE_SECTORS = [
   "Civil & Earthmoving",
   "Electrical",

@@ -4,15 +4,26 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { Logo } from "@/components/Logo";
+import { COMPANY } from "@/lib/content";
 import {
   CASE_STUDIES,
   CREDENTIALS,
+  EVIDENCE_LEGEND,
   FILTERS,
   PREQUAL_TEXT,
   PROJECTS,
   formatMoney,
+  type EvidenceStatus,
   type SectorFilter,
 } from "@/lib/redbank";
+
+function EvidenceBadge({ status }: { status: EvidenceStatus }) {
+  return (
+    <span className={status === "Document-Reviewed" ? "evidence-badge reviewed" : "evidence-badge supplied"}>
+      {status}
+    </span>
+  );
+}
 
 export function LiveCompanion() {
   const [copied, setCopied] = useState(false);
@@ -96,19 +107,24 @@ export function LiveCompanion() {
             <p className="eyebrow">Live compliance</p>
             <h2>Insurance and credential verification</h2>
             <p className="section-copy">
-              Each item below is drawn from the same 2026 evidence pack as the PDF. Status badges are
+              Each item below is drawn from the same 2026 evidence pack as the PDF. Dates and badges are
               illustrative for this fictional composite.
             </p>
+            <p className="evidence-legend">{EVIDENCE_LEGEND}</p>
           </div>
           <div className="cred-grid">
             {CREDENTIALS.map((item) => (
               <article key={item.title} className="cred-card">
                 <div className="cred-top">
                   <h3>{item.title}</h3>
-                  <span className="status-badge">Current — Illustrative</span>
+                  <EvidenceBadge status={item.evidence} />
                 </div>
                 <p className="cred-detail">{item.detail}</p>
                 <p>{item.scope}</p>
+                <p className="cred-dates">
+                  <span>Expiry: {item.expiry}</span>
+                  <span>Last Checked: {item.lastChecked}</span>
+                </p>
               </article>
             ))}
           </div>
@@ -127,6 +143,7 @@ export function LiveCompanion() {
               Six completed commercial and council civil contracts reconciled to $6.54M. Filter by client
               type to see the matching projects and case studies.
             </p>
+            <p className="evidence-legend">{EVIDENCE_LEGEND}</p>
           </div>
           <div className="filter-tabs" role="tablist" aria-label="Filter projects by client sector">
             {FILTERS.map((item) => (
@@ -154,6 +171,7 @@ export function LiveCompanion() {
                   <p className="project-meta">
                     {project.client} · {project.location} · {project.completed}
                   </p>
+                  <EvidenceBadge status={project.evidence} />
                 </div>
                 <p className="value-badge">{project.valueLabel}</p>
               </article>
@@ -171,6 +189,7 @@ export function LiveCompanion() {
                     <h3>{item.title}</h3>
                     <p className="value-badge">{item.value}</p>
                   </div>
+                  <EvidenceBadge status={item.evidence} />
                   <p className="project-meta">
                     {item.meta} · {item.period}
                   </p>
@@ -247,9 +266,9 @@ export function LiveCompanion() {
               Want a Living Capability Statement like this for your WA business? Built by Anaxa — $1,500
               Paid Pilot
             </p>
-            <p className="gst-note">No GST charged — not currently registered for GST</p>
+            <p className="gst-note">{COMPANY.gstNote}</p>
             <Link className="btn btn-ochre" href="/#assessment">
-              Get a Free 10-Minute Check
+              Get a Free 10-Min Check
             </Link>
           </aside>
         </div>
@@ -283,19 +302,19 @@ export function LiveCompanion() {
             <ul className="coc-list">
               <li>
                 <strong>Public & Products Liability</strong>
-                <span>$20,000,000 · Current — Illustrative</span>
+                <span>$20,000,000 · Valid through Sep 2027 · Last Checked: 24 Dec 2026 — Illustrative</span>
               </li>
               <li>
                 <strong>WA Workers Compensation</strong>
-                <span>Statutory (WorkCover WA) · Current — Illustrative</span>
+                <span>Statutory (WorkCover WA) · Valid through Jun 2027 · Last Checked: 24 Dec 2026 — Illustrative</span>
               </li>
               <li>
                 <strong>Plant & Equipment</strong>
-                <span>$8,000,000 · Current — Illustrative</span>
+                <span>$8,000,000 · Valid through Sep 2027 · Last Checked: 24 Dec 2026 — Illustrative</span>
               </li>
               <li>
                 <strong>Contract Works</strong>
-                <span>$5,000,000 · Current — Illustrative</span>
+                <span>$5,000,000 · Valid through Sep 2027 · Last Checked: 24 Dec 2026 — Illustrative</span>
               </li>
             </ul>
           </div>
