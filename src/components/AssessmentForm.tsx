@@ -1,0 +1,148 @@
+"use client";
+
+import { FormEvent, useState } from "react";
+import { TRADE_SECTORS } from "@/lib/content";
+
+type Status = "idle" | "submitting" | "success" | "error";
+
+export function AssessmentForm() {
+  const [status, setStatus] = useState<Status>("idle");
+  const [error, setError] = useState("");
+  const [fileName, setFileName] = useState("");
+
+  async function onSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setStatus("submitting");
+    setError("");
+
+    const form = event.currentTarget;
+    const data = new FormData(form);
+
+    try {
+      const response = await fetch("/api/assessment", {
+        method: "POST",
+        body: data,
+      });
+      const payload = (await response.json()) as { ok?: boolean; error?: string };
+      if (!response.ok || !payload.ok) {
+        setStatus("error");
+        setError(payload.error || "Something went wrong. Please email hello@anaxabids.com.au.");
+        return;
+      }
+      setStatus("success");
+      form.reset();
+      setFileName("");
+    } catch {
+      setStatus("error");
+      setError("The request could not be sent. Please email hello@anaxabids.com.au.");
+    }
+  }
+
+  if (status === "success") {
+    return (
+      <div className="form-success" role="status">
+        <p className="eyebrow">Request received</p>
+        <h3>Your 10-minute screening review is in the queue.</h3>
+        <p>
+          We will return a 1-page scorecard within 2 business days: 3 concrete shortcomings holding the
+          current statement back in procurement screening, and 1 commercial improvement. This is buyer-side
+          feedback, not a free redesign.
+        </p>
+        <p>
+          If you need to add a file or correct a detail, email{" "}
+          <a href="mailto:hello@anaxabids.com.au">hello@anaxabids.com.au</a>.
+        </p>
+        <button className="btn btn-ghost" type="button" onClick={() => setStatus("idle")}>
+          Send another request
+        </button>
+      </div>
+    );
+  }
+
+  return (
+    <form className="assessment-form" onSubmit={onSubmit} noValidate>
+      <div className="form-grid">
+        <label>
+          Your Name
+          <input name="name" type="text" autoComplete="name" required maxLength={120} />
+        </label>
+        <label>
+          Company Name
+          <input name="company_name" type="text" autoComplete="organization" required maxLength={160} />
+        </label>
+        <label>
+          Trade / Sector
+          <select name="trade_sector" required defaultValue="">
+            <option value="" disabled>
+              Select a sector
+            </option>
+            {TRADE_SECTORS.map((sector) => (
+              <option key={sector} value={sector}>
+                {sector}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          WA Location
+          <input name="wa_location" type="text" required maxLength={80} placeholder="e.g. Welshpool, WA" />
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" autoComplete="email" required maxLength={160} />
+        </label>
+        <label>
+          <span>
+            Phone <span className="optional">optional</span>
+          </span>
+          <input name="phone" type="tel" autoComplete="tel" maxLength={40} />
+        </label>
+        <label className="span-2">
+          Current Website URL
+          <input
+            name="website_url"
+            type="text"
+            inputMode="url"
+            autoComplete="url"
+            maxLength={300}
+            placeholder="https://"
+          />
+        </label>
+        <label className="span-2 file-field">
+          Capability Statement PDF
+          <span className="file-drop">
+            <input
+              name="pdf"
+              type="file"
+              accept="application/pdf,.pdf"
+              onChange={(event) => setFileName(event.target.files?.[0]?.name ?? "")}
+            />
+            <strong>{fileName || "Upload a PDF, up to 8 MB"}</strong>
+            <span>Provide a website URL, a PDF, or both.</span>
+          </span>
+        </label>
+      </div>
+
+      <div className="hp" aria-hidden="true">
+        <label>
+          Fax
+          <input name="fax_number" type="text" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
+
+      {status === "error" ? (
+        <p className="form-error" role="alert">
+          {error} You can also email <a href="mailto:hello@anaxabids.com.au">hello@anaxabids.com.au</a>.
+        </p>
+      ) : null}
+
+      <button className="btn btn-ochre btn-wide" type="submit" disabled={status === "submitting"}>
+        {status === "submitting" ? "Sending…" : "Get a Free 10-Minute Check"}
+      </button>
+      <p className="form-note">
+        We use these details only to complete your assessment. Direct fallback:{" "}
+        <a href="mailto:hello@anaxabids.com.au">hello@anaxabids.com.au</a>.
+      </p>
+    </form>
+  );
+}

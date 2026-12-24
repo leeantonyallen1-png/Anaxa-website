@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 80" width="264" height="80" fill="none">
+  <g transform="translate(12, 12) scale(0.875)">
+  <!-- Left architectural strut -->
+  <path d="M24 7H30V23.7L18 57H6L24 7Z" fill="#141B24"/>
+  <!-- Right architectural strut -->
+  <path d="M34 7H40L58 57H46L34 23.7V7Z" fill="#141B24"/>
+  <!-- WA Ochre diagonal structural keystone -->
+  <path d="M28.05 37.65L35.42 36.05L39.12 46.25L23.7 49.65L28.05 37.65Z" fill="#C87D28"/>
+  </g>
+  <text x="84" y="44" font-family="'Plus Jakarta Sans', 'Barlow', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="800" letter-spacing="5.5" fill="#141B24">ANAXA</text>
+  <text x="85.5" y="61" font-family="'Barlow', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="600" letter-spacing="3.6" fill="#4F5A68">PERTH <tspan fill="#C87D28">&#xB7;</tspan> WA</text>
+</svg>
