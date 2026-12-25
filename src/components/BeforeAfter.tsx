@@ -3,8 +3,7 @@
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 
-const BEFORE_ALT =
-  "Before: patched Word cover of the fictional Redbank Civil capability statement, with Hotmail contact details and no ABN on the page.";
+const BEFORE_ALT = "Redbank Civil & Earthmoving before capability statement example";
 const AFTER_ALT =
   "After: editorial Redbank Civil capability statement cover with WA earthworks photography, Page 1 Key Credentials strip, QR code and estimating desk.";
 
