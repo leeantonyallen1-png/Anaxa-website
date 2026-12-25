@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { AssessmentForm } from "@/components/AssessmentForm";
@@ -5,10 +6,49 @@ import { BeforeAfter } from "@/components/BeforeAfter";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { BUYER_QUESTIONS, COMPANY, INCLUDED, PILOT_TERMS } from "@/lib/content";
+import { HOME_DESCRIPTION, HOME_TITLE, SITE_URL, pageSocialMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = {
+  title: HOME_TITLE,
+  description: HOME_DESCRIPTION,
+  ...pageSocialMetadata({
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+  }),
+};
+
+const professionalServiceJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "Anaxa",
+  legalName: "A.C.N. 699 029 591 PTY LTD",
+  url: "https://anaxabids.com.au/",
+  email: "hello@anaxabids.com.au",
+  taxID: "ABN 32 699 029 591",
+  areaServed: "Western Australia",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Perth",
+    addressRegion: "WA",
+    postalCode: "6149",
+    addressCountry: "AU",
+  },
+  founder: {
+    "@type": "Person",
+    name: "Vicky Allen",
+    jobTitle: "Founder",
+  },
+};
 
 export default function Home() {
   return (
     <>
+      <link rel="canonical" href={`${SITE_URL}/`} />
+      <meta property="og:url" content={`${SITE_URL}/`} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(professionalServiceJsonLd) }}
+      />
       <a className="skip-link" href="#main">
         Skip to content
       </a>
@@ -223,6 +263,9 @@ export default function Home() {
                 <p className="price">$1,500</p>
                 <p className="price-sub">Flat pilot rate · 3 WA spots</p>
                 <p className="gst-note">{COMPANY.gstNote}</p>
+                <ul className="pass-list">
+                  <li>Includes 1 free BidCheck AU tender scan (bidcheck.au)</li>
+                </ul>
                 <aside className="pilot-terms" id="pilot-terms">
                   <p className="eyebrow">Pilot terms at a glance</p>
                   <ul>

@@ -1,11 +1,21 @@
 import type { Metadata } from "next";
 import { LegalShell } from "@/components/LegalShell";
 import { COMPANY } from "@/lib/content";
+import { SITE_URL, pageSocialMetadata } from "@/lib/seo";
+
+const title = "Privacy Policy | Anaxa";
+const description =
+  "Plain-English Australian privacy policy for Anaxa, covering assessment enquiries, private document retention, client confidentiality, and public capability pages.";
+const url = `${SITE_URL}/privacy`;
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Anaxa",
-  description:
-    "Plain-English Australian privacy policy for Anaxa, covering assessment enquiries, private document retention, client confidentiality, and public capability pages.",
+  title,
+  description,
+  ...pageSocialMetadata({
+    title,
+    description,
+    url,
+  }),
 };
 
 export default function PrivacyPage() {

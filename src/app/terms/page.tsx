@@ -1,11 +1,21 @@
 import type { Metadata } from "next";
 import { LegalShell } from "@/components/LegalShell";
 import { COMPANY, PILOT_TERMS } from "@/lib/content";
+import { SITE_URL, pageSocialMetadata } from "@/lib/seo";
+
+const title = "Service & Pilot Terms | Anaxa";
+const description =
+  "Plain-English Anaxa service and pilot terms covering fixed-price scope, deposits, delivery, cancellation, hosting, and the Always-Current Pass.";
+const url = `${SITE_URL}/terms`;
 
 export const metadata: Metadata = {
-  title: "Service & Pilot Terms | Anaxa",
-  description:
-    "Plain-English Anaxa service and pilot terms covering fixed-price scope, deposits, delivery, cancellation, hosting, and the Always-Current Pass.",
+  title,
+  description,
+  ...pageSocialMetadata({
+    title,
+    description,
+    url,
+  }),
 };
 
 export default function TermsPage() {

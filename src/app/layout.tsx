@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Sans } from "next/font/google";
+import { HOME_DESCRIPTION, HOME_TITLE, SITE_URL, pageSocialMetadata } from "@/lib/seo";
 import "./globals.css";
 
 const plex = IBM_Plex_Sans({
@@ -10,9 +11,9 @@ const plex = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Anaxa | Capability Statements for WA Subcontractors",
-  description:
-    "Fixed-price capability statements and tender-readiness support for WA trade, civil, electrical, earthmoving, engineering and construction subcontractors. Perth, Western Australia. anaxabids.com.au",
+  metadataBase: new URL(SITE_URL),
+  title: HOME_TITLE,
+  description: HOME_DESCRIPTION,
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
@@ -20,6 +21,10 @@ export const metadata: Metadata = {
     ],
     apple: "/apple-touch-icon.png",
   },
+  ...pageSocialMetadata({
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+  }),
 };
 
 export default function RootLayout({
@@ -29,14 +34,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-AU">
-      <head>
-        <meta property="og:title" content="Anaxa" />
-        <meta property="og:image" content="/og.jpg" />
-        <meta property="og:image:type" content="image/jpeg" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta name="twitter:card" content="summary_large_image" />
-      </head>
       <body className={plex.variable}>{children}</body>
     </html>
   );

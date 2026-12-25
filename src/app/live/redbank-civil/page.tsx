@@ -3,11 +3,24 @@ import Link from "next/link";
 import { LiveCompanion } from "@/components/LiveCompanion";
 import { Logo } from "@/components/Logo";
 import { SiteFooter } from "@/components/SiteFooter";
+import { SITE_URL, pageSocialMetadata } from "@/lib/seo";
+
+const title = "Redbank Civil Living Capability Statement | Anaxa Demo";
+const description =
+  "Illustrative fictional composite live companion for Redbank Civil & Earthmoving, built by Anaxa from the same 2026 evidence pack.";
+const ogTitle = "Redbank Civil before and after | Anaxa demo";
+const ogDescription =
+  "Fictional WA civil example. Same evidence pack, before and after, plus the live verification page.";
+const url = `${SITE_URL}/live/redbank-civil`;
 
 export const metadata: Metadata = {
-  title: "Redbank Civil Living Capability Statement | Anaxa Demo",
-  description:
-    "Illustrative fictional composite live companion for Redbank Civil & Earthmoving, built by Anaxa from the same 2026 evidence pack.",
+  title,
+  description,
+  ...pageSocialMetadata({
+    title: ogTitle,
+    description: ogDescription,
+    url,
+  }),
 };
 
 export default function RedbankLivePage() {
