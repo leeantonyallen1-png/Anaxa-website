@@ -12,7 +12,7 @@ export const CIVIL_FAQS = [
   {
     question: "How much does a civil or earthmoving capability statement cost?",
     answer:
-      "The WA paid pilot is $1,500 for the first 3 WA spots, paid as a $750 deposit and $750 on delivery. After the pilot spots are taken, the standard rebuild is $1,750. The optional Always-Current Pass is $79/mo. No GST is charged.",
+      "The WA paid pilot is $1,500 for the first 3 WA spots, paid as a $750 deposit and $750 on delivery. 1 complimentary BidCheck AU tender scan (https://bidcheck.au) is included with the first 3 Paid Pilots ($1,500). This complimentary scan is not bundled by default in the $1,750 Standard rebuild. After the pilot spots are taken, the standard rebuild is $1,750. The optional Always-Current Pass is $79/mo. No GST is charged.",
   },
   {
     question: "How long does it take?",
@@ -32,7 +32,7 @@ export const CIVIL_FAQS = [
   {
     question: "Do we need a subscription?",
     answer:
-      "No. 12 months of hosted Living Capability Statement page access is included with every rebuild, with no forced subscription. The Always-Current Pass at $79/mo is optional. If it stops, the QR code and URL stay live as a Verified-As-At Contact Snapshot.",
+      "No. 12 months of hosted Living Capability Statement page access is included with every rebuild, with no forced subscription. The Always-Current Pass at $79/mo is optional. Cancelling the optional $79/mo Always-Current Pass during the first 12 months leaves your included 12-month live hosted Living Capability Statement page intact. Cancelling only pauses quarterly refreshes; the live page remains active for the full included 12 months before transitioning to the static Verified-As-At Contact Snapshot.",
   },
   {
     question: "Is the Redbank Civil & Earthmoving example a real client?",
@@ -133,7 +133,7 @@ export const civilEarthmovingJsonLd = {
           url: "https://anaxabids.com.au/#pricing",
           availability: "https://schema.org/LimitedAvailability",
           description:
-            "First 3 WA paid pilots. $750 deposit, $750 on delivery. Includes 12 months hosted Living Capability Statement page and 1 free BidCheck AU tender scan. No GST charged.",
+            "First 3 WA paid pilots. $750 deposit, $750 on delivery. Includes 12 months hosted Living Capability Statement page. 1 complimentary BidCheck AU tender scan (https://bidcheck.au) is included with the first 3 Paid Pilots ($1,500). This complimentary scan is not bundled by default in the $1,750 Standard rebuild. No GST charged.",
         },
         {
           "@type": "Offer",
@@ -141,7 +141,8 @@ export const civilEarthmovingJsonLd = {
           price: "1750",
           priceCurrency: "AUD",
           url: "https://anaxabids.com.au/#pricing",
-          description: "Fixed-price capability statement rebuild. No GST charged.",
+          description:
+            "Fixed-price capability statement rebuild after the first 3 Paid Pilots. 1 complimentary BidCheck AU tender scan is not bundled by default in the $1,750 Standard rebuild. No GST charged.",
         },
         {
           "@type": "Offer",
@@ -155,7 +156,8 @@ export const civilEarthmovingJsonLd = {
             billingDuration: "P1M",
             unitText: "month",
           },
-          description: "Optional monthly hosted pass, cancel anytime. No GST charged.",
+          description:
+            "Optional monthly hosted pass, cancel anytime. Cancelling the optional $79/mo Always-Current Pass during the first 12 months leaves your included 12-month live hosted Living Capability Statement page intact. Cancelling only pauses quarterly refreshes; the live page remains active for the full included 12 months before transitioning to the static Verified-As-At Contact Snapshot. No GST charged.",
         },
       ],
     },

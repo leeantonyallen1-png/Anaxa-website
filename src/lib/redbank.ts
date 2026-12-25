@@ -1,15 +1,20 @@
-export const PREQUAL_TEXT = `Redbank Civil & Earthmoving Pty Ltd
-ABN: 00 123 456 789
-ACN: 123 456 789
+export const PREQUAL_DISCLAIMER =
+  "ILLUSTRATIVE FICTIONAL COMPOSITE (ANAXA DEMO) — NOT A REAL CONTRACTOR; DO NOT USE FOR LIVE PRE-QUALIFICATION";
+
+export const PREQUAL_TEXT = `${PREQUAL_DISCLAIMER}
+Redbank Civil & Earthmoving Pty Ltd
+Last Checked: 24 Dec 2026 (Illustrative)
+ABN: 00 123 456 789 | ACN: 123 456 789 [Document-Reviewed — ABN Lookup]
+ISO 9001:2015 Certified (#AU-000000, Scope: Civil Earthworks & Subdivision Infrastructure) — Expires: 15 Oct 2027 [Document-Reviewed]
+HSEQ & Environmental Management Systems: Documented, aligned to ISO 45001 & ISO 14001 (not third-party certified) [Client-Supplied]
+Public & Products Liability: $20,000,000 — Expires: 30 Sep 2027 [Document-Reviewed]
+WA Workers Compensation: Statutory (WorkCover WA) — Expires: 30 Jun 2027 [Document-Reviewed]
+Plant & Equipment: $8,000,000 | Contract Works: $5,000,000 — Expires: 30 Sep 2027 [Document-Reviewed]
+Safety Record (FY24–FY26, 145,200 hrs): 0 LTIs (0.0 LTIFR) | 1 MTI (6.9 TRIFR) | 0 WorkSafe WA Notices [Client-Supplied]
+Track Record (2024–2026): 6 completed WA civil projects totalling $6.54M ex GST [Client-Supplied]
 Depot: Welshpool WA
-ISO 9001:2015: #AU-000000
-HSEQ/EMS: Documented systems aligned to ISO 45001 and ISO 14001 (not third-party certified)
-Public Liability: $20M
-WA Statutory Workers Comp: Statutory (WorkCover WA)
-Plant: $8M
-Contract Works: $5M
-FY24–FY26 Safety: 145,200 hrs / 0 LTIs / 0.0 LTIFR / 1 MTI / 6.9 TRIFR
-Estimating Desk: tenders@redbankcivil.example.com.au | (08) 9000 0100`;
+Estimating Desk: tenders@redbankcivil.example.com.au | (08) 9000 0100
+${PREQUAL_DISCLAIMER}`;
 
 export type EvidenceStatus = "Document-Reviewed" | "Client-Supplied";
 

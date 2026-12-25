@@ -23,8 +23,12 @@ export const PILOT_TERMS = {
     "Anaxa never invents credentials, safety metrics, or project claims. If key proof (e.g. CoCs, licences, project values) is missing, we either pause the delivery clock at no extra cost until you supply it, or deliver the statement with verified facts only and flag missing items on your Tender-Readiness Gap Checklist.",
   hosting:
     "12 months of initial hosted Living Capability Statement page access is included with every capability statement rebuild. No forced subscription.",
+  passCancellation:
+    "Cancelling the optional $79/mo Always-Current Pass during the first 12 months leaves your included 12-month live hosted Living Capability Statement page intact. Cancelling only pauses quarterly refreshes; the live page remains active for the full included 12 months before transitioning to the static Verified-As-At Contact Snapshot.",
   fallback:
-    "If the optional $79/mo Always-Current Pass stops, or is not renewed after the included 12 months, the QR code and URL never break or 404. The page switches cleanly to a static Verified-As-At Contact Snapshot showing the original last-checked date, estimating desk contact details, and PDF download, while pausing live Current status ticks on time-sensitive credentials such as insurance CoCs so nothing stale is ever misrepresented as current.",
+    "If the optional $79/mo Always-Current Pass is cancelled during the first 12 months, quarterly refreshes pause and the included live hosted Living Capability Statement page remains active for the full included 12 months. After those 12 months, or if the pass is not renewed after that included period, the QR code and URL never break or 404. The page switches cleanly to a static Verified-As-At Contact Snapshot showing the original last-checked date, estimating desk contact details, and PDF download, while pausing live Current status ticks on time-sensitive credentials such as insurance CoCs so nothing stale is ever misrepresented as current.",
+  bidcheckPilot:
+    "1 complimentary BidCheck AU tender scan (https://bidcheck.au) is included with the first 3 Paid Pilots ($1,500). This complimentary scan is not bundled by default in the $1,750 Standard rebuild.",
 } as const;
 
 export const PRIVACY_RETENTION_NOTE =
@@ -119,6 +123,6 @@ export const INCLUDED = [
   },
   {
     title: "12 months hosted Living Capability Statement page",
-    body: "Initial hosted page access is included with every rebuild. No forced subscription. If the optional Always-Current Pass later stops, the QR and URL stay live as a Verified-As-At Contact Snapshot.",
+    body: "Initial hosted page access is included with every rebuild. No forced subscription. Cancelling the optional $79/mo Always-Current Pass during the first 12 months leaves your included 12-month live hosted Living Capability Statement page intact. Cancelling only pauses quarterly refreshes; the live page remains active for the full included 12 months before transitioning to the static Verified-As-At Contact Snapshot.",
   },
 ] as const;

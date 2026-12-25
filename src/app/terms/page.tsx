@@ -31,7 +31,8 @@ export default function TermsPage() {
       <p>
         Paid work is a fixed-price capability statement rebuild unless we agree otherwise in writing. The
         current rates are $1,500 for a paid pilot (first 3 WA spots) and $1,750 for the standard rebuild.{" "}
-        {COMPANY.gstNote}. The free 10-minute check is buyer-side feedback, not a free redesign.
+        {PILOT_TERMS.bidcheckPilot} {COMPANY.gstNote}. The free 10-minute check is buyer-side feedback,
+        not a free redesign.
       </p>
 
       <h2>Payment split</h2>
@@ -81,7 +82,7 @@ export default function TermsPage() {
       <p>
         The included hosted Living Capability Statement page is the live verification URL opened by the QR
         code on the delivered statement. The optional Always-Current Pass is a separate monthly service if
-        you want ongoing refreshes after, or during, that included period.
+        you want ongoing refreshes after, or during, that included period. {PILOT_TERMS.passCancellation}
       </p>
 
       <h2>Always-Current Pass</h2>
@@ -93,9 +94,9 @@ export default function TermsPage() {
       </ul>
       <p>
         The pass is a flat $79/mo. {COMPANY.gstNote}. There is no lock-in. You may cancel
-        anytime; cancellation takes effect at the end of the current monthly period. This $79/mo Anaxa pass
-        is separate from BidCheck AU’s $99/mo unlimited tender-scan plan. Each paid pilot includes 1 free
-        BidCheck AU scan.
+        anytime; cancellation takes effect at the end of the current monthly period.{" "}
+        {PILOT_TERMS.passCancellation} This $79/mo Anaxa pass is separate from BidCheck AU’s $99/mo
+        unlimited tender-scan plan. {PILOT_TERMS.bidcheckPilot}
       </p>
 
       <h2>If Always-Current stops</h2>

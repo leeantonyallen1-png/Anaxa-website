@@ -179,8 +179,9 @@ export default function Home() {
                   <p>
                     Hosted live verification URL, quarterly CoC, ISO, safety-stat and new-project refreshes,
                     and the 1-click estimator pre-qual copy block. Cancel anytime, no lock-in, flat $79/mo.{" "}
-                    {COMPANY.gstNote}. This is Anaxa’s hosted capability-statement pass — distinct from
-                    BidCheck AU’s $99/mo unlimited tender-scan plan.
+                    {PILOT_TERMS.passCancellation} {COMPANY.gstNote}. This is Anaxa’s hosted
+                    capability-statement pass — distinct from BidCheck AU’s $99/mo unlimited tender-scan
+                    plan.
                   </p>
                 </article>
                 <article>
@@ -190,7 +191,7 @@ export default function Home() {
                 <article>
                   <h4>Bonus for Pilot Clients</h4>
                   <p>
-                    Includes 1 free tender scan on{" "}
+                    {PILOT_TERMS.bidcheckPilot} Use the scan on{" "}
                     <a href={COMPANY.bidcheck} target="_blank" rel="noreferrer">
                       BidCheck AU
                     </a>{" "}
@@ -269,7 +270,7 @@ export default function Home() {
                 <p className="price-sub">Flat pilot rate · 3 WA spots</p>
                 <p className="gst-note">{COMPANY.gstNote}</p>
                 <ul className="pass-list">
-                  <li>Includes 1 free BidCheck AU tender scan (bidcheck.au)</li>
+                  <li>{PILOT_TERMS.bidcheckPilot}</li>
                 </ul>
                 <aside className="pilot-terms" id="pilot-terms">
                   <p className="eyebrow">Pilot terms at a glance</p>
@@ -310,6 +311,12 @@ export default function Home() {
                 <p className="price">$1,750</p>
                 <p className="price-sub">Fixed-price capability statement</p>
                 <p className="gst-note">{COMPANY.gstNote}</p>
+                <ul className="pass-list">
+                  <li>
+                    The complimentary BidCheck AU tender scan is not bundled by default in the $1,750
+                    Standard rebuild.
+                  </li>
+                </ul>
                 <div className="price-actions">
                   <a className="btn btn-dark btn-wide" href="#assessment">
                     Enquire / Start With Free Check
@@ -327,7 +334,7 @@ export default function Home() {
                   <li>Quarterly CoC, ISO, safety and project refreshes</li>
                   <li>1-click estimator pre-qual copy block</li>
                   <li>Cancel anytime · no lock-in · flat $79/mo</li>
-                  <li>If the pass stops, the QR and URL stay live as a Verified-As-At Contact Snapshot</li>
+                  <li>{PILOT_TERMS.passCancellation}</li>
                 </ul>
                 <div className="price-actions">
                   <a className="btn btn-dark btn-wide" href="#assessment">
@@ -340,15 +347,16 @@ export default function Home() {
             <aside className="pass-note">
               <p className="eyebrow">Hosted page inclusion and Always-Current Pass</p>
               <p>{PILOT_TERMS.hosting}</p>
+              <p>{PILOT_TERMS.passCancellation}</p>
               <p>{PILOT_TERMS.fallback}</p>
               <p>
                 Anaxa’s Always-Current Pass is a flat $79/mo hosted living capability page. BidCheck AU’s
                 unlimited monthly plan is $99/mo and is a separate tender-scan product at{" "}
                 <a href={COMPANY.bidcheck} target="_blank" rel="noreferrer">
-                  bidcheck.au
+                  https://bidcheck.au
                 </a>
-                . Each paid pilot includes 1 free BidCheck AU scan. {COMPANY.gstNote} under{" "}
-                {COMPANY.legalName}, ABN {COMPANY.abn}, ACN {COMPANY.acn}.
+                . {PILOT_TERMS.bidcheckPilot} {COMPANY.gstNote} under {COMPANY.legalName}, ABN{" "}
+                {COMPANY.abn}, ACN {COMPANY.acn}.
               </p>
             </aside>
 

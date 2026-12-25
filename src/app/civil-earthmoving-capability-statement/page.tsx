@@ -14,7 +14,7 @@ import {
   CIVIL_URL,
   civilEarthmovingJsonLd,
 } from "@/lib/civil-earthmoving";
-import { COMPANY } from "@/lib/content";
+import { COMPANY, PILOT_TERMS } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: CIVIL_TITLE,
@@ -245,18 +245,19 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               <li>
                 <strong>12 months hosted Living Capability Statement page.</strong> A QR code on page
                 1 opens a live verification page showing credentials and insurance details with a
-                last-checked date. Included with every rebuild, no forced subscription.
+                last-checked date. Included with every rebuild, no forced subscription.{" "}
+                {PILOT_TERMS.passCancellation}
               </li>
             </ul>
             <aside className="pass-note">
               <p>
                 <strong>Optional Always-Current Pass, $79/mo.</strong> Hosted live verification URL,
                 quarterly certificate of currency, ISO, safety-stat and project refreshes, and a
-                1-click estimator pre-qual copy block. Cancel anytime, no lock-in. If the pass stops,
-                or isn&apos;t renewed after the included 12 months, the QR code and URL stay live as
-                a Verified-As-At Contact Snapshot, and live &quot;current&quot; ticks on
-                time-sensitive items such as insurance certificates are paused so nothing out of date
-                is shown as current.
+                1-click estimator pre-qual copy block. Cancel anytime, no lock-in.{" "}
+                {PILOT_TERMS.passCancellation} After those 12 months, or if the pass is not renewed
+                after that included period, the QR code and URL stay live as a Verified-As-At Contact
+                Snapshot, and live &quot;current&quot; ticks on time-sensitive items such as insurance
+                certificates are paused so nothing out of date is shown as current.
               </p>
             </aside>
           </div>
@@ -364,22 +365,25 @@ export default function CivilEarthmovingCapabilityStatementPage() {
                       $750 deposit to lock in your slot, $750 on delivery. 20-minute discovery
                       interview and credential review, 4–6 page capability statement, editable
                       master, 3–4 case studies, 1 revision round, Tender-Readiness Gap Checklist, 12
-                      months hosted Living page, and 1 free BidCheck AU tender scan. Delivery 5–7
-                      business days from complete inputs.
+                      months hosted Living page. {PILOT_TERMS.bidcheckPilot} Delivery 5–7 business
+                      days from complete inputs.
                     </td>
                   </tr>
                   <tr>
                     <th scope="row">Standard rebuild</th>
                     <td data-label="Price">$1,750</td>
                     <td data-label="What's included">
-                      The same fixed-price rebuild and inclusions, after the pilot spots are taken.
+                      The same fixed-price rebuild after the first 3 Paid Pilots. The complimentary
+                      BidCheck AU tender scan is not bundled by default in the $1,750 Standard
+                      rebuild.
                     </td>
                   </tr>
                   <tr>
                     <th scope="row">Always-Current Pass (optional)</th>
                     <td data-label="Price">$79/mo</td>
                     <td data-label="What's included">
-                      Quarterly refreshes and the live verification page kept current. Cancel anytime.
+                      Quarterly refreshes and the live verification page kept current. Cancel
+                      anytime. {PILOT_TERMS.passCancellation}
                     </td>
                   </tr>
                   <tr>
