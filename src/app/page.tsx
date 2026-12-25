@@ -94,6 +94,11 @@ export default function Home() {
               <span>Perth, WA</span>
               <span>Fixed-Price Delivery</span>
               <span>Built for WA Civil, Electrical, Earthmoving & Trade Subcontractors</span>
+              <span>
+                <Link href="/civil-earthmoving-capability-statement">
+                  Civil & Earthmoving Capability Statements (WA)
+                </Link>
+              </span>
               <span>ABN {COMPANY.abn}</span>
             </div>
           </div>

@@ -19,7 +19,10 @@ export function SiteFooter() {
           <a href={COMPANY.site}>anaxabids.com.au</a> ·{" "}
           <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>
         </p>
-        <nav className="footer-links" aria-label="Legal">
+        <nav className="footer-links" aria-label="Site">
+          <Link href="/civil-earthmoving-capability-statement">
+            Civil & Earthmoving Capability Statements (WA)
+          </Link>
           <Link href="/privacy">Privacy</Link>
           <Link href="/terms">Terms</Link>
         </nav>
