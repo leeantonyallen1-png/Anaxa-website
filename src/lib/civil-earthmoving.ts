@@ -3,7 +3,7 @@ export const CIVIL_URL = "https://anaxabids.com.au/civil-earthmoving-capability-
 
 export const CIVIL_TITLE = "Civil & Earthmoving Capability Statement WA | Anaxa";
 export const CIVIL_DESCRIPTION =
-  "Civil and earthmoving capability statements for WA subcontractors. Show estimators your ABN, insurance limits, fleet and project proof. Perth, fixed price.";
+  "Evidence-backed civil and earthmoving capability statements for WA subcontractors. Show estimators your ABN, insurance limits, fleet and project proof. Perth, fixed price.";
 export const CIVIL_OG_DESCRIPTION =
   "What WA civil estimators check in a capability statement, and a fictional before-and-after example from Redbank Civil & Earthmoving.";
 export const CIVIL_OG_IMAGE_ALT = "Anaxa: capability statements for WA subcontractors";
@@ -12,7 +12,7 @@ export const CIVIL_FAQS = [
   {
     question: "How much does a civil or earthmoving capability statement cost?",
     answer:
-      "The WA paid pilot is $1,500 for the first 3 WA spots, paid as a $750 deposit and $750 on delivery. 1 complimentary BidCheck AU tender scan (https://bidcheck.au) is included with the first 3 Paid Pilots ($1,500). This complimentary scan is not bundled by default in the $1,750 Standard rebuild. After the pilot spots are taken, the standard rebuild is $1,750. The optional Always-Current Pass is $79/mo. No GST is charged.",
+      "The Founding Client Offer is $1,500 AUD for the first 3 clients, paid as a $750 deposit and $750 on final delivery. It includes a full 4–6 page capability statement PDF plus editable master, 3–4 evidence-backed case studies, 1 revision round, a Tender-Readiness Gap Checklist, 12 months hosted Living Capability Statement page, and 1 complimentary BidCheck AU assessment (https://bidcheck.au). Thereafter the standard package is $1,750. The complimentary BidCheck AU assessment is not bundled by default in the $1,750 standard package. The optional Always-Current Pass is $79/mo, with no forced recurring plan. No GST is charged.",
   },
   {
     question: "How long does it take?",
@@ -32,7 +32,7 @@ export const CIVIL_FAQS = [
   {
     question: "Do we need a subscription?",
     answer:
-      "No. 12 months of hosted Living Capability Statement page access is included with every rebuild, with no forced subscription. The Always-Current Pass at $79/mo is optional. Cancelling the optional $79/mo Always-Current Pass during the first 12 months leaves your included 12-month live hosted Living Capability Statement page intact. Cancelling only pauses quarterly refreshes; the live page remains active for the full included 12 months before transitioning to the static Verified-As-At Contact Snapshot.",
+      "No. 12 months of hosted Living Capability Statement page access is included with every rebuild, with no forced subscription. The Always-Current Pass at $79/mo is optional. Cancelling the optional $79/mo Always-Current Pass during the first 12 months leaves your included 12-month live hosted Living Capability Statement page intact. Cancelling only pauses quarterly refreshes; the live page remains active for the full included 12 months before transitioning to the static Verified-As-At Contact Snapshot. BidCheck AU is a separate product at $79 for a single assessment or $99/mo.",
   },
   {
     question: "Is the Redbank Civil & Earthmoving example a real client?",
@@ -40,9 +40,9 @@ export const CIVIL_FAQS = [
       "No. Redbank Civil & Earthmoving is an illustrative fictional composite built by Anaxa to show a before and after from the same 2026 evidence pack.",
   },
   {
-    question: "What does the free 10-minute check include?",
+    question: "What does the Free 10-Min Scope Check include?",
     answer:
-      "Send your current capability statement or website. Within 2 business days you receive a 1-page scorecard with 3 concrete shortcomings and 1 commercial improvement. It is buyer-side feedback, not a free redesign.",
+      "Send your current capability statement or website. Within 2 business days you receive a 1-page scorecard with 3 concrete shortcomings and 1 commercial improvement. It is buyer-side feedback, not a free redesign. When you are ready to proceed, the primary next step is Start my capability statement.",
   },
 ] as const;
 
@@ -127,22 +127,22 @@ export const civilEarthmovingJsonLd = {
       offers: [
         {
           "@type": "Offer",
-          name: "WA paid pilot (first 3 WA spots)",
+          name: "Founding Client Offer (first 3 clients)",
           price: "1500",
           priceCurrency: "AUD",
           url: "https://anaxabids.com.au/#pricing",
-          availability: "https://schema.org/LimitedAvailability",
+          availability: "https://schema.org/InStock",
           description:
-            "First 3 WA paid pilots. $750 deposit, $750 on delivery. Includes 12 months hosted Living Capability Statement page. 1 complimentary BidCheck AU tender scan (https://bidcheck.au) is included with the first 3 Paid Pilots ($1,500). This complimentary scan is not bundled by default in the $1,750 Standard rebuild. No GST charged.",
+            "First 3 clients. $1,500 AUD, $750 deposit and $750 on final delivery. Includes a 4–6 page capability statement PDF plus editable master, 3–4 evidence-backed case studies, 1 revision round, Tender-Readiness Gap Checklist, 12 months hosted Living Capability Statement page, and 1 complimentary BidCheck AU assessment (https://bidcheck.au). No GST charged.",
         },
         {
           "@type": "Offer",
-          name: "Standard capability statement rebuild",
+          name: "Standard capability statement package",
           price: "1750",
           priceCurrency: "AUD",
           url: "https://anaxabids.com.au/#pricing",
           description:
-            "Fixed-price capability statement rebuild after the first 3 Paid Pilots. 1 complimentary BidCheck AU tender scan is not bundled by default in the $1,750 Standard rebuild. No GST charged.",
+            "Fixed-price capability statement package after the first 3 Founding Client Offer places. 1 complimentary BidCheck AU assessment is not bundled by default in the $1,750 standard package. No GST charged.",
         },
         {
           "@type": "Offer",

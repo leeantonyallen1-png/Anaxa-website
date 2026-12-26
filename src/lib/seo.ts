@@ -5,7 +5,7 @@ export const OG_IMAGE_URL = "https://anaxabids.com.au/og.jpg";
 
 export const HOME_TITLE = "Anaxa | Capability Statements for WA Subcontractors";
 export const HOME_DESCRIPTION =
-  "Fixed-price capability statements for WA civil, earthmoving, electrical, trade and engineering subcontractors. Perth. Free 10-minute check.";
+  "Evidence-backed, always-ready capability statements for WA and Australian civil, earthmoving, trade, electrical, and engineering contractors. Perth. Founding Client Offer.";
 
 export const OG_IMAGE = {
   url: OG_IMAGE_URL,

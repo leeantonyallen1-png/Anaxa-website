@@ -5,7 +5,7 @@ import { AssessmentForm } from "@/components/AssessmentForm";
 import { BeforeAfter } from "@/components/BeforeAfter";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
-import { BUYER_QUESTIONS, COMPANY, INCLUDED, PILOT_TERMS } from "@/lib/content";
+import { BUYER_QUESTIONS, COMPANY, INCLUDED, OFFER_TERMS } from "@/lib/content";
 import { HOME_DESCRIPTION, HOME_TITLE, SITE_URL, pageSocialMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -58,18 +58,19 @@ export default function Home() {
           <div className="wrap hero-grid">
             <div className="hero-copy">
               <p className="eyebrow ochre">Perth, Western Australia</p>
-              <h1>Your business might be ready for bigger contracts. Does your capability statement prove it?</h1>
+              <h1>An evidence-backed capability statement, ready when the next tender lands.</h1>
               <p className="lede">
-                Anaxa turns your existing experience, equipment and credentials into a professional capability
-                statement designed for the people deciding who gets invited to quote.
+                Anaxa turns the credentials, plant and project proof you already have into an always-ready
+                capability statement for WA and Australian civil, earthmoving, trade, electrical, and
+                engineering contractors.
               </p>
               <div className="hero-actions">
                 <a className="btn btn-ochre" href="#assessment">
-                  Get a Free 10-Min Check
+                  Start my capability statement
                 </a>
-                <Link className="btn btn-ghost-light" href="/live/redbank-civil">
-                  See Live Demo
-                </Link>
+                <a className="btn btn-ghost-light" href="#scope-check">
+                  Free 10-Min Scope Check
+                </a>
               </div>
             </div>
             <aside className="hero-preview">
@@ -85,7 +86,8 @@ export default function Home() {
                 />
               </Link>
               <p className="hero-preview-caption">
-                Page 1 QR opens the live verification companion at anaxabids.com.au/live/redbank-civil
+                Fictional Redbank demo. Page 1 QR opens the live verification companion at
+                anaxabids.com.au/live/redbank-civil
               </p>
             </aside>
           </div>
@@ -93,7 +95,7 @@ export default function Home() {
             <div className="wrap trust-inner">
               <span>Perth, WA</span>
               <span>Fixed-Price Delivery</span>
-              <span>Built for WA Civil, Electrical, Earthmoving & Trade Subcontractors</span>
+              <span>Built for WA & Australian Civil, Earthmoving, Trade, Electrical & Engineering Contractors</span>
               <span>
                 <Link href="/civil-earthmoving-capability-statement">
                   Civil & Earthmoving Capability Statements (WA)
@@ -111,7 +113,8 @@ export default function Home() {
               <h2>Redbank Civil & Earthmoving — Before & After</h2>
               <p className="section-copy">
                 Same business. Same 2026 evidence pack. The After specimen surfaces proof that was already
-                there and flags missing items as gaps.
+                there and flags missing items as gaps. This is a fictional demo, not a verified client case
+                study.
               </p>
             </div>
 
@@ -120,7 +123,8 @@ export default function Home() {
               <p>
                 Illustrative fictional composite built from the exact same 2026 business evidence pack. Anaxa
                 never manufactures credentials — we surface the proof you already have and flag missing items
-                as gaps.
+                as gaps. A capability statement supports initial procurement screening and does not promise a
+                tender win.
               </p>
             </aside>
 
@@ -172,26 +176,24 @@ export default function Home() {
                 </article>
                 <article>
                   <h4>12 months hosted access included</h4>
-                  <p>{PILOT_TERMS.hosting}</p>
+                  <p>{OFFER_TERMS.hosting}</p>
                 </article>
                 <article>
                   <h4>Optional Always-Current Pass · $79/mo</h4>
                   <p>
                     Hosted live verification URL, quarterly CoC, ISO, safety-stat and new-project refreshes,
                     and the 1-click estimator pre-qual copy block. Cancel anytime, no lock-in, flat $79/mo.{" "}
-                    {PILOT_TERMS.passCancellation} {COMPANY.gstNote}. This is Anaxa’s hosted
-                    capability-statement pass — distinct from BidCheck AU’s $99/mo unlimited tender-scan
-                    plan.
+                    {OFFER_TERMS.passCancellation} {COMPANY.gstNote}. {OFFER_TERMS.bidcheckDistinct}
                   </p>
                 </article>
                 <article>
                   <h4>If Always-Current stops</h4>
-                  <p>{PILOT_TERMS.fallback}</p>
+                  <p>{OFFER_TERMS.fallback}</p>
                 </article>
                 <article>
-                  <h4>Bonus for Pilot Clients</h4>
+                  <h4>Founding Client Offer inclusion</h4>
                   <p>
-                    {PILOT_TERMS.bidcheckPilot} Use the scan on{" "}
+                    {OFFER_TERMS.bidcheckFounding} Use the assessment on{" "}
                     <a href={COMPANY.bidcheck} target="_blank" rel="noreferrer">
                       BidCheck AU
                     </a>{" "}
@@ -228,13 +230,13 @@ export default function Home() {
           <div className="wrap">
             <div className="section-head">
               <p className="eyebrow">How it works</p>
-              <h2>A free screening check, then a fixed-price rebuild.</h2>
+              <h2>Start the capability statement, or begin with a free scope check.</h2>
             </div>
 
             <div className="steps">
               <article className="step-card">
                 <p className="step-label">Step 1</p>
-                <h3>Free 10-Minute Capability Statement Assessment</h3>
+                <h3>Free 10-Min Scope Check</h3>
                 <p>
                   Send your current PDF or website. You receive a 1-page scorecard with{" "}
                   <strong>3 concrete shortcomings</strong> and <strong>1 commercial improvement</strong>. This
@@ -243,83 +245,92 @@ export default function Home() {
               </article>
               <article className="step-card">
                 <p className="step-label">Step 2</p>
-                <h3>Paid pilot rebuild</h3>
+                <h3>Founding Client Offer rebuild</h3>
                 <p>
                   A 20-minute discovery interview and credential review, then a 4–6 page written and designed
                   PDF for print and mobile, plus an editable master source, 3–4 evidence-backed case studies,
-                  1 revision round, and a brief Tender-Readiness Gap Checklist.
+                  1 revision round, a Tender-Readiness Gap Checklist, and 12 months hosted Living Capability
+                  Statement page. Delivery is 5–7 business days from complete inputs.
                 </p>
               </article>
             </div>
 
             <div className="pricing" id="pricing">
               <article className="price-card">
-                <p className="eyebrow">Start here</p>
+                <p className="eyebrow">Low-pressure start</p>
                 <p className="price">Free</p>
-                <p className="price-sub">10-Min Check · 1-page scorecard</p>
+                <p className="price-sub">10-Min Scope Check · 1-page scorecard</p>
                 <p className="gst-note">No payment required</p>
                 <div className="price-actions">
                   <a className="btn btn-dark btn-wide" href="#assessment">
-                    Start Free 10-Min Check
+                    Free 10-Min Scope Check
                   </a>
                 </div>
               </article>
               <article className="price-card featured">
-                <p className="eyebrow">First 3 WA paid pilots</p>
+                <p className="eyebrow">First 3 clients</p>
                 <p className="price">$1,500</p>
-                <p className="price-sub">Flat pilot rate · 3 WA spots</p>
+                <p className="price-sub">Founding Client Offer · $750 deposit / $750 on delivery</p>
                 <p className="gst-note">{COMPANY.gstNote}</p>
                 <ul className="pass-list">
-                  <li>{PILOT_TERMS.bidcheckPilot}</li>
+                  <li>Full 4–6 page capability statement PDF plus editable master</li>
+                  <li>3–4 evidence-backed case studies</li>
+                  <li>1 revision round</li>
+                  <li>Tender-Readiness Gap Checklist</li>
+                  <li>12 months hosted Living Capability Statement page</li>
+                  <li>{OFFER_TERMS.bidcheckFounding}</li>
                 </ul>
-                <aside className="pilot-terms" id="pilot-terms">
-                  <p className="eyebrow">Pilot terms at a glance</p>
+                <aside className="offer-terms" id="offer-terms">
+                  <p className="eyebrow">Founding Client Offer terms at a glance</p>
                   <ul>
                     <li>
-                      <strong>Delivery.</strong> {PILOT_TERMS.delivery}
+                      <strong>Delivery.</strong> {OFFER_TERMS.delivery}
                     </li>
                     <li>
-                      <strong>Payment.</strong> {PILOT_TERMS.payment}
+                      <strong>Payment.</strong> {OFFER_TERMS.payment}
                     </li>
                     <li>
-                      <strong>Cancellation.</strong> {PILOT_TERMS.cancellation}
+                      <strong>Cancellation.</strong> {OFFER_TERMS.cancellation}
                     </li>
                     <li>
-                      <strong>Evidence.</strong> {PILOT_TERMS.insufficientEvidence}
+                      <strong>Evidence.</strong> {OFFER_TERMS.insufficientEvidence}
                     </li>
                   </ul>
-                  <p className="pilot-terms-link">
-                    Full wording is on the <Link href="/terms">Service &amp; Pilot Terms</Link> page.
+                  <p className="offer-terms-link">
+                    Full wording is on the <Link href="/terms">Service &amp; Founding Client Terms</Link> page.
                   </p>
                 </aside>
                 <div className="price-actions">
+                  <a className="btn btn-ochre btn-wide" href="#assessment">
+                    Start my capability statement
+                  </a>
                   <a
-                    className="btn btn-ochre btn-wide"
-                    href={COMPANY.stripePilot}
+                    className="text-link"
+                    href={COMPANY.stripeFounding}
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Book Paid Pilot ($750 Deposit)
-                  </a>
-                  <a className="text-link" href="#assessment">
-                    Or start with the free check
+                    Pay the $750 deposit
                   </a>
                 </div>
               </article>
               <article className="price-card">
-                <p className="eyebrow">Standard rate</p>
+                <p className="eyebrow">Thereafter</p>
                 <p className="price">$1,750</p>
-                <p className="price-sub">Fixed-price capability statement</p>
+                <p className="price-sub">Standard package · fixed price</p>
                 <p className="gst-note">{COMPANY.gstNote}</p>
                 <ul className="pass-list">
                   <li>
-                    The complimentary BidCheck AU tender scan is not bundled by default in the $1,750
-                    Standard rebuild.
+                    The same capability statement rebuild after the first 3 Founding Client Offer places.
+                  </li>
+                  <li>
+                    The complimentary BidCheck AU assessment is not bundled by default in the $1,750
+                    standard package.
                   </li>
                 </ul>
                 <div className="price-actions">
                   <a className="btn btn-dark btn-wide" href="#assessment">
-                    Enquire / Start With Free Check
+                    Start my capability statement
                   </a>
                 </div>
               </article>
@@ -330,15 +341,16 @@ export default function Home() {
                 <p className="gst-note">{COMPANY.gstNote}</p>
                 <ul className="pass-list">
                   <li>12 months hosted Living Capability Statement access included with every rebuild</li>
+                  <li>No forced recurring plan</li>
                   <li>Hosted live verification URL</li>
                   <li>Quarterly CoC, ISO, safety and project refreshes</li>
                   <li>1-click estimator pre-qual copy block</li>
                   <li>Cancel anytime · no lock-in · flat $79/mo</li>
-                  <li>{PILOT_TERMS.passCancellation}</li>
+                  <li>{OFFER_TERMS.passCancellation}</li>
                 </ul>
                 <div className="price-actions">
                   <a className="btn btn-dark btn-wide" href="#assessment">
-                    Enquire / Start With Free Check
+                    Enquire about the Always-Current Pass
                   </a>
                 </div>
               </article>
@@ -346,16 +358,16 @@ export default function Home() {
 
             <aside className="pass-note">
               <p className="eyebrow">Hosted page inclusion and Always-Current Pass</p>
-              <p>{PILOT_TERMS.hosting}</p>
-              <p>{PILOT_TERMS.passCancellation}</p>
-              <p>{PILOT_TERMS.fallback}</p>
+              <p>{OFFER_TERMS.hosting}</p>
+              <p>{OFFER_TERMS.passCancellation}</p>
+              <p>{OFFER_TERMS.fallback}</p>
               <p>
-                Anaxa’s Always-Current Pass is a flat $79/mo hosted living capability page. BidCheck AU’s
-                unlimited monthly plan is $99/mo and is a separate tender-scan product at{" "}
+                Anaxa’s Always-Current Pass is a flat $79/mo hosted living capability page.{" "}
+                {OFFER_TERMS.bidcheckDistinct} BidCheck AU is at{" "}
                 <a href={COMPANY.bidcheck} target="_blank" rel="noreferrer">
                   https://bidcheck.au
                 </a>
-                . {PILOT_TERMS.bidcheckPilot} {COMPANY.gstNote} under {COMPANY.legalName}, ABN{" "}
+                . {OFFER_TERMS.bidcheckFounding} {COMPANY.gstNote} under {COMPANY.legalName}, ABN{" "}
                 {COMPANY.abn}, ACN {COMPANY.acn}.
               </p>
             </aside>
@@ -385,21 +397,42 @@ export default function Home() {
         <section className="section section-dark" id="assessment">
           <div className="wrap assessment-grid">
             <div>
-              <p className="eyebrow ochre">Free assessment</p>
-              <h2>Get a Free 10-Min Check</h2>
+              <p className="eyebrow ochre">Kickoff</p>
+              <h2>Start my capability statement</h2>
               <p className="section-copy light">
-                Send your current capability statement or website. Within 2 business days you receive a
-                1-page scorecard with 3 concrete shortcomings and 1 commercial improvement.
+                The first 3 clients start the Founding Client Offer with a $750 deposit. Thereafter the
+                standard package is $1,750. Delivery is 5–7 business days from complete inputs. Prefer a
+                low-pressure first step? Use the Free 10-Min Scope Check form.
               </p>
               <ul className="assessment-points">
-                <li>Name, email, and a website URL or PDF are enough to start.</li>
-                <li>No website or capability statement yet? Tick the greenfield option and add your trade and WA region.</li>
-                <li>No pitch deck and no free redesign.</li>
-                <li>Straight buyer-side feedback for WA procurement screening.</li>
+                <li>
+                  Founding Client Offer: $1,500 AUD, $750 deposit and $750 on final delivery. {COMPANY.gstNote}.
+                </li>
+                <li>
+                  Includes the 4–6 page PDF, editable master, 3–4 case studies, 1 revision round,
+                  Tender-Readiness Gap Checklist, 12 months hosted Living page, and 1 complimentary BidCheck
+                  AU assessment.
+                </li>
+                <li>No forced Always-Current Pass. The optional pass is $79/mo and can be cancelled anytime.</li>
                 <li>Direct fallback: {COMPANY.email}</li>
               </ul>
+              <div className="hero-actions">
+                <a
+                  className="btn btn-ochre"
+                  href={COMPANY.stripeFounding}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Pay the $750 deposit
+                </a>
+                <a className="btn btn-ghost-light" href="#scope-check">
+                  Free 10-Min Scope Check
+                </a>
+              </div>
             </div>
-            <AssessmentForm />
+            <div id="scope-check">
+              <AssessmentForm />
+            </div>
           </div>
         </section>
       </main>

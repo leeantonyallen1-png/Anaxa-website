@@ -50,7 +50,7 @@ export function AssessmentForm() {
     return (
       <div className="form-success" role="status">
         <p className="eyebrow">Request received</p>
-        <h3>Your 10-minute screening review is in the queue.</h3>
+        <h3>Your Free 10-Min Scope Check is in the queue.</h3>
         <p>
           We will return a 1-page scorecard within 2 business days: 3 concrete shortcomings holding the
           current statement back in procurement screening, and 1 commercial improvement. This is buyer-side
@@ -185,7 +185,7 @@ export function AssessmentForm() {
         ) : null}
 
         <button className="btn btn-ochre btn-wide" type="submit" disabled={status === "submitting"}>
-          {status === "submitting" ? "Sending…" : "Get a Free 10-Min Check"}
+          {status === "submitting" ? "Sending…" : "Request Free 10-Min Scope Check"}
         </button>
         <p className="form-note">
           We use these details only to complete your assessment. See our{" "}

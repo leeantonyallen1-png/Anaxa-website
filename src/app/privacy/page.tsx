@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalShell eyebrow="Legal" title="Privacy Policy" updated="Last updated: 24 December 2026">
+    <LegalShell eyebrow="Legal" title="Privacy Policy" updated="Last updated: 26 December 2026">
       <p>
         This policy explains how {COMPANY.legalName}, trading as {COMPANY.tradingName} (ABN {COMPANY.abn},
         ACN {COMPANY.acn}), handles personal information. We aim to follow the Australian Privacy Principles
@@ -29,8 +29,10 @@ export default function PrivacyPage() {
 
       <h2>Who we are</h2>
       <p>
-        Anaxa prepares capability statements and related tender-readiness materials for Western Australian
-        subcontractors. Contact: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>.
+        Anaxa prepares evidence-backed capability statements and related tender-readiness materials for
+        Western Australian and Australian civil, earthmoving, trade, electrical, and engineering
+        contractors. Paid work is offered as the Founding Client Offer for the first 3 clients, then as
+        the standard package. Contact: <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>.
       </p>
 
       <h2>What we collect</h2>
@@ -38,7 +40,10 @@ export default function PrivacyPage() {
       <ul>
         <li>Your name and email address</li>
         <li>Optional company, trade, WA location and phone details</li>
-        <li>A website URL and/or capability statement PDF you upload for a free check or paid engagement</li>
+        <li>
+          A website URL and/or capability statement PDF you upload for a Free 10-Min Scope Check, Founding
+          Client Offer, or standard package
+        </li>
         <li>
           If you do not yet have a website or capability statement, a short note of your trade and WA
           region
@@ -52,8 +57,11 @@ export default function PrivacyPage() {
 
       <h2>How we use it</h2>
       <ul>
-        <li>To complete a free 10-minute screening check and reply to you</li>
-        <li>To deliver a paid capability statement, living page, or Always-Current Pass</li>
+        <li>To complete a Free 10-Min Scope Check and reply to you</li>
+        <li>
+          To deliver a Founding Client Offer or standard-package capability statement, living page, or
+          optional Always-Current Pass
+        </li>
         <li>To keep records of the engagement, invoices and client sign-off</li>
         <li>To meet legal obligations</li>
       </ul>
@@ -64,7 +72,9 @@ export default function PrivacyPage() {
         Anaxa may use AI tools to help draft, structure or check wording. A person remains responsible for
         the delivered work. By sending source documents for a free check or paid rebuild, you consent to
         those documents being processed with AI assistance for that engagement. We do not use your private
-        tender documents to train public models, and we do not publish private tender files.
+        tender documents to train public models, and we do not publish private tender files. BidCheck AU
+        assessments, including any complimentary Founding Client Offer assessment, are a separate product
+        at bidcheck.au and are not Anaxa’s hosted capability-statement service.
       </p>
 
       <h2>Client confidentiality</h2>

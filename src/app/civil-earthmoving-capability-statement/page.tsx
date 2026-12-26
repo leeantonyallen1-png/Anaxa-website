@@ -14,7 +14,7 @@ import {
   CIVIL_URL,
   civilEarthmovingJsonLd,
 } from "@/lib/civil-earthmoving";
-import { COMPANY, PILOT_TERMS } from "@/lib/content";
+import { COMPANY, OFFER_TERMS } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: CIVIL_TITLE,
@@ -86,20 +86,26 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               <p className="lede">
                 Anaxa rebuilds that document from the evidence your business already has: your ABN,
                 licences, insurance limits, plant and fleet, project values, referees and safety
-                systems. We put it where a buyer can find it quickly. We don&apos;t invent credentials,
-                and where proof is missing we flag it as a gap.
+                systems. The result is an evidence-backed, always-ready capability statement a buyer
+                can check quickly. We don&apos;t invent credentials, and where proof is missing we flag
+                it as a gap.
               </p>
               <div className="hero-actions">
                 <Link className="btn btn-ochre" href="/#assessment">
-                  Get a Free 10-Min Check
+                  Start my capability statement
                 </Link>
-                <Link className="text-link seo-hero-link" href="/live/redbank-civil">
-                  See the fictional before-and-after demo
+                <Link className="btn btn-ghost-light" href="/#scope-check">
+                  Free 10-Min Scope Check
                 </Link>
               </div>
               <p className="seo-hero-note">
-                Fixed-price civil capability statements for WA subcontractors, built in Perth. No GST
-                charged.
+                <Link className="text-link seo-hero-link" href="/live/redbank-civil">
+                  See the fictional before-and-after demo
+                </Link>
+              </p>
+              <p className="seo-hero-note">
+                Fixed-price civil capability statements for WA subcontractors, built in Perth. Founding
+                Client Offer $1,500 for the first 3 clients. No GST charged.
               </p>
             </div>
             <aside className="hero-preview">
@@ -239,14 +245,18 @@ export default function CivilEarthmovingCapabilityStatementPage() {
                 <strong>Editable master plus print and digital PDF.</strong> Yours to own and update.
               </li>
               <li>
-                <strong>Brief Tender-Readiness Gap Checklist.</strong> Plain-English notes on missing
+                <strong>Tender-Readiness Gap Checklist.</strong> Plain-English notes on missing
                 evidence or compliance gaps found in review.
               </li>
               <li>
                 <strong>12 months hosted Living Capability Statement page.</strong> A QR code on page
                 1 opens a live verification page showing credentials and insurance details with a
                 last-checked date. Included with every rebuild, no forced subscription.{" "}
-                {PILOT_TERMS.passCancellation}
+                {OFFER_TERMS.passCancellation}
+              </li>
+              <li>
+                <strong>Founding Client Offer BidCheck AU assessment.</strong>{" "}
+                {OFFER_TERMS.bidcheckFounding}
               </li>
             </ul>
             <aside className="pass-note">
@@ -254,7 +264,7 @@ export default function CivilEarthmovingCapabilityStatementPage() {
                 <strong>Optional Always-Current Pass, $79/mo.</strong> Hosted live verification URL,
                 quarterly certificate of currency, ISO, safety-stat and project refreshes, and a
                 1-click estimator pre-qual copy block. Cancel anytime, no lock-in.{" "}
-                {PILOT_TERMS.passCancellation} After those 12 months, or if the pass is not renewed
+                {OFFER_TERMS.passCancellation} After those 12 months, or if the pass is not renewed
                 after that included period, the QR code and URL stay live as a Verified-As-At Contact
                 Snapshot, and live &quot;current&quot; ticks on time-sensitive items such as insurance
                 certificates are paused so nothing out of date is shown as current.
@@ -359,35 +369,36 @@ export default function CivilEarthmovingCapabilityStatementPage() {
                 </thead>
                 <tbody>
                   <tr>
-                    <th scope="row">WA Pilot (first 3 WA spots)</th>
+                    <th scope="row">Founding Client Offer (first 3 clients)</th>
                     <td data-label="Price">$1,500</td>
                     <td data-label="What's included">
-                      $750 deposit to lock in your slot, $750 on delivery. 20-minute discovery
-                      interview and credential review, 4–6 page capability statement, editable
-                      master, 3–4 case studies, 1 revision round, Tender-Readiness Gap Checklist, 12
-                      months hosted Living page. {PILOT_TERMS.bidcheckPilot} Delivery 5–7 business
-                      days from complete inputs.
+                      $750 deposit to start, $750 on final delivery. 20-minute discovery interview
+                      and credential review, full 4–6 page capability statement PDF, editable
+                      master, 3–4 evidence-backed case studies, 1 revision round, Tender-Readiness
+                      Gap Checklist, 12 months hosted Living Capability Statement page.{" "}
+                      {OFFER_TERMS.bidcheckFounding} Delivery 5–7 business days from complete inputs.
                     </td>
                   </tr>
                   <tr>
-                    <th scope="row">Standard rebuild</th>
+                    <th scope="row">Standard package</th>
                     <td data-label="Price">$1,750</td>
                     <td data-label="What's included">
-                      The same fixed-price rebuild after the first 3 Paid Pilots. The complimentary
-                      BidCheck AU tender scan is not bundled by default in the $1,750 Standard
-                      rebuild.
+                      The same fixed-price rebuild after the first 3 Founding Client Offer places.
+                      The complimentary BidCheck AU assessment is not bundled by default in the
+                      $1,750 standard package.
                     </td>
                   </tr>
                   <tr>
                     <th scope="row">Always-Current Pass (optional)</th>
                     <td data-label="Price">$79/mo</td>
                     <td data-label="What's included">
-                      Quarterly refreshes and the live verification page kept current. Cancel
-                      anytime. {PILOT_TERMS.passCancellation}
+                      Quarterly refreshes and the live verification page kept current. No forced
+                      recurring plan. Cancel anytime. {OFFER_TERMS.passCancellation}{" "}
+                      {OFFER_TERMS.bidcheckDistinct}
                     </td>
                   </tr>
                   <tr>
-                    <th scope="row">Free 10-Min Check</th>
+                    <th scope="row">Free 10-Min Scope Check</th>
                     <td data-label="Price">Free</td>
                     <td data-label="What's included">
                       Send your current PDF or website. Within 2 business days you get a 1-page
@@ -402,20 +413,20 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               {COMPANY.legalName} · ABN {COMPANY.abn} · ACN {COMPANY.acn} · {COMPANY.email}
             </p>
             <p className="seo-copy">
-              Pilot cancellation: full $750 deposit refund if cancelled before discovery begins. If
-              cancelled after discovery or drafting starts, work completed to date is retained and
-              any unused portion is handled fairly in writing. Full wording is on the{" "}
+              Cancellation: full deposit refund if cancelled before discovery begins. If cancelled
+              after discovery or drafting starts, work completed to date is retained and any unused
+              portion is handled fairly in writing. Full wording is on the{" "}
               <Link className="text-link" href="/terms">
-                Service & Pilot Terms
+                Service & Founding Client Terms
               </Link>
               .
             </p>
             <div className="hero-actions">
-              <a className="btn btn-ochre" href={COMPANY.stripePilot} target="_blank" rel="noreferrer">
-                Book the WA Pilot ($750 deposit)
-              </a>
-              <Link className="btn btn-dark" href="/#assessment">
-                Start with the Free 10-Min Check
+              <Link className="btn btn-ochre" href="/#assessment">
+                Start my capability statement
+              </Link>
+              <Link className="btn btn-dark" href="/#scope-check">
+                Free 10-Min Scope Check
               </Link>
             </div>
           </div>
@@ -440,17 +451,22 @@ export default function CivilEarthmovingCapabilityStatementPage() {
         <section className="section section-dark" id="assessment">
           <div className="wrap">
             <div className="section-head">
-              <p className="eyebrow ochre">Free assessment</p>
-              <h2>Check your current capability statement</h2>
+              <p className="eyebrow ochre">Kickoff</p>
+              <h2>Start my capability statement</h2>
             </div>
             <p className="section-copy light">
-              Send your current capability statement or website. Within 2 business days you&apos;ll
-              get a 1-page scorecard with 3 concrete shortcomings and 1 commercial improvement,
-              written from the buyer&apos;s side. No pitch deck and no free redesign.
+              The first 3 clients start with a $750 Founding Client Offer deposit. Prefer a
+              low-pressure first step? Send your current capability statement or website for a Free
+              10-Min Scope Check. Within 2 business days you&apos;ll get a 1-page scorecard with 3
+              concrete shortcomings and 1 commercial improvement, written from the buyer&apos;s side.
+              No pitch deck and no free redesign.
             </p>
             <div className="hero-actions">
               <Link className="btn btn-ochre" href="/#assessment">
-                Get a Free 10-Min Check
+                Start my capability statement
+              </Link>
+              <Link className="btn btn-ghost-light" href="/#scope-check">
+                Free 10-Min Scope Check
               </Link>
             </div>
             <p className="seo-email">

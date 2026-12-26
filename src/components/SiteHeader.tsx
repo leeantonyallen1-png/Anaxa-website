@@ -28,7 +28,7 @@ export function SiteHeader() {
           ))}
         </nav>
         <Link className="btn btn-ochre header-cta" href="/#assessment">
-          Free 10-Min Check
+          Start my capability statement
         </Link>
         <button
           className="nav-toggle"
@@ -50,7 +50,10 @@ export function SiteHeader() {
             </Link>
           ))}
           <Link className="btn btn-ochre" href="/#assessment" onClick={() => setOpen(false)}>
-            Free 10-Min Check
+            Start my capability statement
+          </Link>
+          <Link href="/#scope-check" onClick={() => setOpen(false)}>
+            Free 10-Min Scope Check
           </Link>
         </nav>
       ) : null}

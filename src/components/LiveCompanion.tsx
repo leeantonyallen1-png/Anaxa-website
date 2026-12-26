@@ -265,15 +265,19 @@ export function LiveCompanion() {
               Welshpool WA
             </p>
           </div>
-          <aside className="pilot-card">
+          <aside className="offer-card">
             <Logo tone="light" />
             <p>
-              Want a Living Capability Statement like this for your WA business? Built by Anaxa — $1,500
-              Paid Pilot
+              Want a Living Capability Statement like this for your WA business? Built by Anaxa —
+              Founding Client Offer $1,500 for the first 3 clients. This Redbank page is a fictional
+              demo, not a verified client case study.
             </p>
             <p className="gst-note">{COMPANY.gstNote}</p>
             <Link className="btn btn-ochre" href="/#assessment">
-              Get a Free 10-Min Check
+              Start my capability statement
+            </Link>
+            <Link className="btn btn-dark" href="/#scope-check">
+              Free 10-Min Scope Check
             </Link>
           </aside>
         </div>

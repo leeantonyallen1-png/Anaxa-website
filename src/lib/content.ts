@@ -6,19 +6,21 @@ export const COMPANY = {
   email: "hello@anaxabids.com.au",
   site: "https://anaxabids.com.au",
   bidcheck: "https://bidcheck.au",
-  stripePilot: "https://buy.stripe.com/00w6oGcHKeVV95Wenx0ZW00",
+  stripeFounding: "https://buy.stripe.com/00w6oGcHKeVV95Wenx0ZW00",
   gstNote: "No GST charged — not currently registered for GST",
 } as const;
 
 export const LAST_CHECKED = "24 Dec 2026 (Illustrative)";
 
-export const PILOT_TERMS = {
+export const OFFER_TERMS = {
   delivery:
     "5–7 business days from receipt of complete client inputs (discovery call + evidence pack).",
   payment:
-    "50% deposit ($750) to lock in your pilot slot and kick off discovery; 50% balance ($750) on final delivery. Flat pricing, no GST charged while unregistered.",
+    "50% deposit ($750) to start the Founding Client Offer and kick off discovery; 50% balance ($750) on final delivery. Flat pricing, no GST charged while unregistered.",
+  standardPayment:
+    "The standard package is $1,750, paid as a $875 deposit to start and $875 on final delivery, unless we agree a different written schedule.",
   cancellation:
-    "Full $750 deposit refund if cancelled before discovery begins. If cancelled after discovery or drafting starts, work completed to date is retained and any unused portion is handled fairly in writing.",
+    "Full deposit refund if cancelled before discovery begins. If cancelled after discovery or drafting starts, work completed to date is retained and any unused portion is handled fairly in writing.",
   insufficientEvidence:
     "Anaxa never invents credentials, safety metrics, or project claims. If key proof (e.g. CoCs, licences, project values) is missing, we either pause the delivery clock at no extra cost until you supply it, or deliver the statement with verified facts only and flag missing items on your Tender-Readiness Gap Checklist.",
   hosting:
@@ -27,8 +29,10 @@ export const PILOT_TERMS = {
     "Cancelling the optional $79/mo Always-Current Pass during the first 12 months leaves your included 12-month live hosted Living Capability Statement page intact. Cancelling only pauses quarterly refreshes; the live page remains active for the full included 12 months before transitioning to the static Verified-As-At Contact Snapshot.",
   fallback:
     "If the optional $79/mo Always-Current Pass is cancelled during the first 12 months, quarterly refreshes pause and the included live hosted Living Capability Statement page remains active for the full included 12 months. After those 12 months, or if the pass is not renewed after that included period, the QR code and URL never break or 404. The page switches cleanly to a static Verified-As-At Contact Snapshot showing the original last-checked date, estimating desk contact details, and PDF download, while pausing live Current status ticks on time-sensitive credentials such as insurance CoCs so nothing stale is ever misrepresented as current.",
-  bidcheckPilot:
-    "1 complimentary BidCheck AU tender scan (https://bidcheck.au) is included with the first 3 Paid Pilots ($1,500). This complimentary scan is not bundled by default in the $1,750 Standard rebuild.",
+  bidcheckFounding:
+    "1 complimentary BidCheck AU assessment (https://bidcheck.au) is included with the first 3 Founding Client Offer places ($1,500). This complimentary assessment is not bundled by default in the $1,750 standard package.",
+  bidcheckDistinct:
+    "BidCheck AU is a separate tender-assessment product: $79 for a single assessment, or $99/mo for unlimited scans. Anaxa’s optional Always-Current Pass is $79/mo and keeps a hosted Living Capability Statement page current.",
 } as const;
 
 export const PRIVACY_RETENTION_NOTE =
@@ -102,8 +106,8 @@ export const INCLUDED = [
     body: "A structured evidence-pack intake so every claim is checked against your actual 2026 projects, insurances, licences, plant and HSEQ systems.",
   },
   {
-    title: "4–6 page written and designed capability statement",
-    body: "Executive A4 layout engineered for initial procurement screening and comfortable reading on a phone.",
+    title: "4–6 page written and designed capability statement PDF plus editable master",
+    body: "Executive A4 layout engineered for initial procurement screening and comfortable reading on a phone. You keep the editable master.",
   },
   {
     title: "3–4 evidence-backed case studies",
@@ -114,11 +118,7 @@ export const INCLUDED = [
     body: "A tight pass to finalise wording, figures and sign-off.",
   },
   {
-    title: "Editable master plus print and digital PDF",
-    body: "Yours to own and update as the business grows.",
-  },
-  {
-    title: "Brief tender-readiness gap checklist",
+    title: "Tender-Readiness Gap Checklist",
     body: "Plain-English notes on missing evidence, compliance gaps or documentation upgrades spotted in review. Deeper tender-readiness consulting is priced separately.",
   },
   {
