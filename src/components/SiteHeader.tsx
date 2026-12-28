@@ -27,7 +27,12 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <Link className="btn btn-ochre header-cta" href="/#assessment">
+        <Link
+          className="btn btn-ochre header-cta"
+          href="/#assessment"
+          data-track-event="cta_start_statement"
+          data-track-label="Start my capability statement"
+        >
           Start my capability statement
         </Link>
         <button
@@ -49,10 +54,21 @@ export function SiteHeader() {
               {link.label}
             </Link>
           ))}
-          <Link className="btn btn-ochre" href="/#assessment" onClick={() => setOpen(false)}>
+          <Link
+            className="btn btn-ochre"
+            href="/#assessment"
+            onClick={() => setOpen(false)}
+            data-track-event="cta_start_statement"
+            data-track-label="Start my capability statement"
+          >
             Start my capability statement
           </Link>
-          <Link href="/#scope-check" onClick={() => setOpen(false)}>
+          <Link
+            href="/#scope-check"
+            onClick={() => setOpen(false)}
+            data-track-event="cta_free_scope_check"
+            data-track-label="Free 10-Min Scope Check"
+          >
             Free 10-Min Scope Check
           </Link>
         </nav>

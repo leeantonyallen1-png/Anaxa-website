@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Sans } from "next/font/google";
+import { AnalyticsTracker } from "@/components/AnalyticsTracker";
 import { HOME_DESCRIPTION, HOME_TITLE, SITE_URL, pageSocialMetadata } from "@/lib/seo";
 import "./globals.css";
 
@@ -21,6 +22,9 @@ export const metadata: Metadata = {
     ],
     apple: "/apple-touch-icon.png",
   },
+  verification: {
+    google: "GDYMt3uOiIvB71nrfjfzs4WmXjDlrn7lzZiDhyLa5hw",
+  },
   ...pageSocialMetadata({
     title: HOME_TITLE,
     description: HOME_DESCRIPTION,
@@ -34,7 +38,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-AU">
-      <body className={plex.variable}>{children}</body>
+      <body className={plex.variable}>
+        {children}
+        <AnalyticsTracker />
+      </body>
     </html>
   );
 }
