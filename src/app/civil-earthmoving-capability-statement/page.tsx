@@ -91,15 +91,30 @@ export default function CivilEarthmovingCapabilityStatementPage() {
                 it as a gap.
               </p>
               <div className="hero-actions">
-                <Link className="btn btn-ochre" href="/#assessment">
+                <Link
+                  className="btn btn-ochre"
+                  href="/#assessment"
+                  data-track-event="cta_start_statement"
+                  data-track-label="Start my capability statement"
+                >
                   Start my capability statement
                 </Link>
-                <Link className="btn btn-ghost-light" href="/#scope-check">
+                <Link
+                  className="btn btn-ghost-light"
+                  href="/#scope-check"
+                  data-track-event="cta_free_scope_check"
+                  data-track-label="Free 10-Min Scope Check"
+                >
                   Free 10-Min Scope Check
                 </Link>
               </div>
               <p className="seo-hero-note">
-                <Link className="text-link seo-hero-link" href="/live/redbank-civil">
+                <Link
+                  className="text-link seo-hero-link"
+                  href="/live/redbank-civil"
+                  data-track-event="cta_live_demo"
+                  data-track-label="See the fictional before-and-after demo"
+                >
                   See the fictional before-and-after demo
                 </Link>
               </p>
@@ -110,7 +125,12 @@ export default function CivilEarthmovingCapabilityStatementPage() {
             </div>
             <aside className="hero-preview">
               <p className="live-companion-badge">Fictional 2026 composite</p>
-              <Link href="/live/redbank-civil" className="hero-preview-link">
+              <Link
+                href="/live/redbank-civil"
+                className="hero-preview-link"
+                data-track-event="cta_live_demo"
+                data-track-label="Redbank live demo preview"
+              >
                 <Image
                   src="/after-1.png"
                   alt="After cover of the fictional Redbank Civil & Earthmoving capability statement, built from the same 2026 evidence pack."
@@ -303,15 +323,30 @@ export default function CivilEarthmovingCapabilityStatementPage() {
             </ul>
             <BeforeAfter />
             <div className="hero-actions">
-              <Link className="btn btn-ochre" href="/live/redbank-civil">
+              <Link
+                className="btn btn-ochre"
+                href="/live/redbank-civil"
+                data-track-event="cta_live_demo"
+                data-track-label="Open the live demo"
+              >
                 Open the live demo
               </Link>
             </div>
             <p className="seo-copy seo-download-links">
-              <a className="text-link" href="/Redbank-Civil-Before.pdf">
+              <a
+                className="text-link"
+                href="/Redbank-Civil-Before.pdf"
+                data-track-event="cta_pdf_download"
+                data-track-label="Download the Before PDF"
+              >
                 Download the Before PDF
               </a>
-              <a className="text-link" href="/Redbank-Civil-After.pdf">
+              <a
+                className="text-link"
+                href="/Redbank-Civil-After.pdf"
+                data-track-event="cta_pdf_download"
+                data-track-label="Download the After PDF"
+              >
                 Download the After PDF
               </a>
             </p>
@@ -422,10 +457,20 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               .
             </p>
             <div className="hero-actions">
-              <Link className="btn btn-ochre" href="/#assessment">
+              <Link
+                className="btn btn-ochre"
+                href="/#assessment"
+                data-track-event="cta_start_statement"
+                data-track-label="Start my capability statement"
+              >
                 Start my capability statement
               </Link>
-              <Link className="btn btn-dark" href="/#scope-check">
+              <Link
+                className="btn btn-dark"
+                href="/#scope-check"
+                data-track-event="cta_free_scope_check"
+                data-track-label="Free 10-Min Scope Check"
+              >
                 Free 10-Min Scope Check
               </Link>
             </div>
@@ -462,10 +507,20 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               No pitch deck and no free redesign.
             </p>
             <div className="hero-actions">
-              <Link className="btn btn-ochre" href="/#assessment">
+              <Link
+                className="btn btn-ochre"
+                href="/#assessment"
+                data-track-event="cta_start_statement"
+                data-track-label="Start my capability statement"
+              >
                 Start my capability statement
               </Link>
-              <Link className="btn btn-ghost-light" href="/#scope-check">
+              <Link
+                className="btn btn-ghost-light"
+                href="/#scope-check"
+                data-track-event="cta_free_scope_check"
+                data-track-label="Free 10-Min Scope Check"
+              >
                 Free 10-Min Scope Check
               </Link>
             </div>

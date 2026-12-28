@@ -65,17 +65,32 @@ export default function Home() {
                 engineering contractors.
               </p>
               <div className="hero-actions">
-                <a className="btn btn-ochre" href="#assessment">
+                <a
+                  className="btn btn-ochre"
+                  href="#assessment"
+                  data-track-event="cta_start_statement"
+                  data-track-label="Start my capability statement"
+                >
                   Start my capability statement
                 </a>
-                <a className="btn btn-ghost-light" href="#scope-check">
+                <a
+                  className="btn btn-ghost-light"
+                  href="#scope-check"
+                  data-track-event="cta_free_scope_check"
+                  data-track-label="Free 10-Min Scope Check"
+                >
                   Free 10-Min Scope Check
                 </a>
               </div>
             </div>
             <aside className="hero-preview">
               <p className="live-companion-badge">Live Verification Companion</p>
-              <Link href="/live/redbank-civil" className="hero-preview-link">
+              <Link
+                href="/live/redbank-civil"
+                className="hero-preview-link"
+                data-track-event="cta_live_demo"
+                data-track-label="Redbank live demo preview"
+              >
                 <Image
                   src="/after-1.png"
                   alt="Redbank Civil After cover with Page 1 QR code and Key Credentials strip"
@@ -131,26 +146,57 @@ export default function Home() {
             <BeforeAfter />
 
             <div className="download-row">
-              <a className="btn btn-dark" href="/Redbank-Civil-Before.pdf" download="Redbank-Civil-Before.pdf">
+              <a
+                className="btn btn-dark"
+                href="/Redbank-Civil-Before.pdf"
+                download="Redbank-Civil-Before.pdf"
+                data-track-event="cta_pdf_download"
+                data-track-label="Download Before PDF"
+              >
                 Download Before PDF
               </a>
-              <a className="btn btn-ochre" href="/Redbank-Civil-After.pdf" download="Redbank-Civil-After.pdf">
+              <a
+                className="btn btn-ochre"
+                href="/Redbank-Civil-After.pdf"
+                download="Redbank-Civil-After.pdf"
+                data-track-event="cta_pdf_download"
+                data-track-label="Download After PDF"
+              >
                 Download After PDF
               </a>
-              <Link className="btn btn-dark" href="/live/redbank-civil">
+              <Link
+                className="btn btn-dark"
+                href="/live/redbank-civil"
+                data-track-event="cta_live_demo"
+                data-track-label="Open Living Demo"
+              >
                 Open Living Demo
               </Link>
             </div>
             <p className="download-meta">
               <span>
                 Before · 6 pages ·{" "}
-                <a className="text-link" href="/Redbank-Civil-Before.pdf" target="_blank" rel="noreferrer">
+                <a
+                  className="text-link"
+                  href="/Redbank-Civil-Before.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                  data-track-event="cta_pdf_download"
+                  data-track-label="View Before PDF"
+                >
                   View
                 </a>
               </span>
               <span>
                 After · 5 pages with Page 1 QR ·{" "}
-                <a className="text-link" href="/Redbank-Civil-After.pdf" target="_blank" rel="noreferrer">
+                <a
+                  className="text-link"
+                  href="/Redbank-Civil-After.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                  data-track-event="cta_pdf_download"
+                  data-track-label="View After PDF"
+                >
                   View
                 </a>
               </span>
@@ -262,7 +308,12 @@ export default function Home() {
                 <p className="price-sub">10-Min Scope Check · 1-page scorecard</p>
                 <p className="gst-note">No payment required</p>
                 <div className="price-actions">
-                  <a className="btn btn-dark btn-wide" href="#assessment">
+                  <a
+                    className="btn btn-dark btn-wide"
+                    href="#assessment"
+                    data-track-event="cta_free_scope_check"
+                    data-track-label="Free 10-Min Scope Check"
+                  >
                     Free 10-Min Scope Check
                   </a>
                 </div>
@@ -301,7 +352,12 @@ export default function Home() {
                   </p>
                 </aside>
                 <div className="price-actions">
-                  <a className="btn btn-ochre btn-wide" href="#assessment">
+                  <a
+                    className="btn btn-ochre btn-wide"
+                    href="#assessment"
+                    data-track-event="cta_start_statement"
+                    data-track-label="Start my capability statement"
+                  >
                     Start my capability statement
                   </a>
                   <a
@@ -309,6 +365,8 @@ export default function Home() {
                     href={COMPANY.stripeFounding}
                     target="_blank"
                     rel="noreferrer"
+                    data-track-event="cta_stripe_deposit"
+                    data-track-label="Pay the $750 deposit"
                   >
                     Pay the $750 deposit
                   </a>
@@ -329,7 +387,12 @@ export default function Home() {
                   </li>
                 </ul>
                 <div className="price-actions">
-                  <a className="btn btn-dark btn-wide" href="#assessment">
+                  <a
+                    className="btn btn-dark btn-wide"
+                    href="#assessment"
+                    data-track-event="cta_start_statement"
+                    data-track-label="Start my capability statement"
+                  >
                     Start my capability statement
                   </a>
                 </div>
@@ -422,10 +485,17 @@ export default function Home() {
                   href={COMPANY.stripeFounding}
                   target="_blank"
                   rel="noreferrer"
+                  data-track-event="cta_stripe_deposit"
+                  data-track-label="Pay the $750 deposit"
                 >
                   Pay the $750 deposit
                 </a>
-                <a className="btn btn-ghost-light" href="#scope-check">
+                <a
+                  className="btn btn-ghost-light"
+                  href="#scope-check"
+                  data-track-event="cta_free_scope_check"
+                  data-track-label="Free 10-Min Scope Check"
+                >
                   Free 10-Min Scope Check
                 </a>
               </div>

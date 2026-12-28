@@ -54,6 +54,11 @@ export default function PrivacyPage() {
         We do not ask for sensitive information unless it is needed for the work, such as licence or
         insurance details you want shown on a capability statement.
       </p>
+      <p>
+        anaxabids.com.au records cookieless, aggregate page-view and button-click counts (plus campaign
+        UTM parameters) directly on its own server with no cookies, no IP address storage, and no
+        third-party ad trackers.
+      </p>
 
       <h2>How we use it</h2>
       <ul>

@@ -90,10 +90,22 @@ export function LiveCompanion() {
           </p>
           <p className="live-pill">Last Checked: 24 Dec 2026 (Illustrative)</p>
           <div className="hero-actions">
-            <button className="btn btn-ochre" type="button" onClick={copyPrequal}>
+            <button
+              className="btn btn-ochre"
+              type="button"
+              onClick={copyPrequal}
+              data-track-event="cta_copy_prequal"
+              data-track-label="Copy Pre-Qual Data"
+            >
               Copy Pre-Qual Data
             </button>
-            <a className="btn btn-ghost-light" href="/Redbank-Civil-After.pdf" download="Redbank-Civil-After.pdf">
+            <a
+              className="btn btn-ghost-light"
+              href="/Redbank-Civil-After.pdf"
+              download="Redbank-Civil-After.pdf"
+              data-track-event="cta_pdf_download"
+              data-track-label="Download 5-Page PDF"
+            >
               Download 5-Page PDF
             </a>
           </div>
@@ -273,10 +285,20 @@ export function LiveCompanion() {
               demo, not a verified client case study.
             </p>
             <p className="gst-note">{COMPANY.gstNote}</p>
-            <Link className="btn btn-ochre" href="/#assessment">
+            <Link
+              className="btn btn-ochre"
+              href="/#assessment"
+              data-track-event="cta_start_statement"
+              data-track-label="Start my capability statement"
+            >
               Start my capability statement
             </Link>
-            <Link className="btn btn-dark" href="/#scope-check">
+            <Link
+              className="btn btn-dark"
+              href="/#scope-check"
+              data-track-event="cta_free_scope_check"
+              data-track-label="Free 10-Min Scope Check"
+            >
               Free 10-Min Scope Check
             </Link>
           </aside>

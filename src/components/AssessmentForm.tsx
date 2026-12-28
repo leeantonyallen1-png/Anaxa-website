@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import Link from "next/link";
+import { trackEvent } from "@/lib/analytics-client";
 import { PRIVACY_RETENTION_NOTE, TRADE_SECTORS } from "@/lib/content";
 
 type Status = "idle" | "submitting" | "success" | "error";
@@ -40,6 +41,7 @@ export function AssessmentForm() {
       form.reset();
       setFileName("");
       setGreenfield(false);
+      trackEvent("assessment_submitted", { cta_label: "Request Free 10-Min Scope Check" });
     } catch {
       setStatus("error");
       setError("The request could not be sent. Please email hello@anaxabids.com.au.");
