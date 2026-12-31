@@ -104,6 +104,43 @@ export const SECTOR_LABELS: Record<string, string> = {
 };
 
 const CONTENT_ROOT = path.join(process.cwd(), "src/content/portfolios");
+const PUBLIC_ROOT = path.join(process.cwd(), "public/portfolios");
+
+function pageNumber(name: string): number {
+  const match = name.match(/(\d+)/);
+  return match ? Number(match[1]) : 0;
+}
+
+async function discoverPortfolioAssets(slug: string) {
+  const root = path.join(PUBLIC_ROOT, slug);
+  const pagesDir = path.join(root, "pages");
+  const photosDir = path.join(root, "photos");
+  const brandDir = path.join(root, "brand");
+  const pageFiles = (await readdir(pagesDir).catch(() => []))
+    .filter((name) => name.toLowerCase().endsWith(".png"))
+    .sort((a, b) => {
+      const beforeA = /before/i.test(a) ? 0 : 1;
+      const beforeB = /before/i.test(b) ? 0 : 1;
+      return beforeA - beforeB || pageNumber(a) - pageNumber(b) || a.localeCompare(b);
+    });
+  const photoFiles = (await readdir(photosDir).catch(() => [])).filter((name) =>
+    /\.(jpe?g|png|webp)$/i.test(name),
+  );
+  const brandFiles = await readdir(brandDir).catch(() => []);
+  const logo =
+    brandFiles.find((name) => /logo/i.test(name) && name.endsWith(".svg") && !/light/i.test(name)) ??
+    brandFiles.find((name) => name.endsWith(".svg") && !/qr/i.test(name));
+  const credits = await readFile(path.join(photosDir, "CREDITS.md"), "utf8").catch(() => "");
+  return {
+    beforePdf: `/portfolios/${slug}/before.pdf`,
+    afterPdf: `/portfolios/${slug}/after.pdf`,
+    masterZip: `/portfolios/${slug}/master.zip`,
+    pagePngs: pageFiles.map((name) => `/portfolios/${slug}/pages/${name}`),
+    photos: photoFiles.map((name) => `/portfolios/${slug}/photos/${name}`),
+    photoCredits: credits || undefined,
+    logoSvgPath: logo ? `/portfolios/${slug}/brand/${logo}` : undefined,
+  };
+}
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return Boolean(value) && typeof value === "object" && !Array.isArray(value);
@@ -258,7 +295,22 @@ export async function loadPortfolio(slug: string): Promise<PortfolioContent | nu
     const raw = JSON.parse(await readFile(path.join(CONTENT_ROOT, slug, "content.json"), "utf8")) as unknown;
     const content = parsePortfolioContent(raw);
     if (content.slug !== slug) return null;
-    return content;
+    const discovered = await discoverPortfolioAssets(slug);
+    return {
+      ...content,
+      brand: {
+        ...content.brand,
+        logoSvgPath: discovered.logoSvgPath ?? content.brand.logoSvgPath,
+      },
+      files: {
+        beforePdf: discovered.beforePdf,
+        afterPdf: discovered.afterPdf,
+        masterZip: discovered.masterZip,
+        pagePngs: discovered.pagePngs.length > 0 ? discovered.pagePngs : content.files.pagePngs,
+      },
+      photos: discovered.photos.length > 0 ? discovered.photos : content.photos,
+      photoCredits: discovered.photoCredits ?? content.photoCredits,
+    };
   } catch {
     return null;
   }

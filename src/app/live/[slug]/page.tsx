@@ -4,15 +4,12 @@ import { notFound } from "next/navigation";
 import { LivingPortfolio } from "@/components/LivingPortfolio";
 import { Logo } from "@/components/Logo";
 import { SiteFooter } from "@/components/SiteFooter";
-import { FICTIONAL_NOTICE, listPortfolioSlugs, loadPortfolio } from "@/lib/portfolios";
+import { FICTIONAL_NOTICE, loadPortfolio } from "@/lib/portfolios";
 import { SITE_URL, pageSocialMetadata } from "@/lib/seo";
 
-type PageProps = { params: Promise<{ slug: string }> };
+export const dynamic = "force-dynamic";
 
-export async function generateStaticParams() {
-  const slugs = await listPortfolioSlugs();
-  return slugs.map((slug) => ({ slug }));
-}
+type PageProps = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
@@ -23,6 +20,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description,
+    robots: { index: false, follow: false },
     ...pageSocialMetadata({
       title,
       description,

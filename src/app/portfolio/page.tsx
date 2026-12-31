@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { splitPagePngs } from "@/lib/portfolio-pages";
 import { FICTIONAL_NOTICE, listPortfolios, sectorLabel } from "@/lib/portfolios";
 import { SITE_URL, pageSocialMetadata } from "@/lib/seo";
 
@@ -10,9 +12,12 @@ const description =
   "Inspect fictional before-and-after capability statements and living credentials pages. Illustrative deliverables only — no real client data.";
 const url = `${SITE_URL}/portfolio`;
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title,
   description,
+  robots: { index: false, follow: false },
   ...pageSocialMetadata({ title, description, url }),
 };
 
@@ -32,48 +37,95 @@ export default async function PortfolioIndexPage() {
             <h1>See the work before you enquire.</h1>
             <p className="lede">
               These pages show how an evidence-backed capability statement and living credentials page are
-              structured. Every specimen is fictional.
+              structured. Every specimen is fictional. The current documents are provisional.
             </p>
           </div>
         </section>
         <section className="section">
-          <div className="wrap">
+          <div className="wrap editorial-gallery">
             <p className="fictional-banner">{FICTIONAL_NOTICE}</p>
-            <div className="portfolio-grid">
-              {portfolios.map((item) => (
-                <article key={item.slug} className="callout-card">
-                  <p className="badge">{item.slug === "placeholder-demo" ? "Placeholder fixture" : sectorLabel(item.sectorKey)}</p>
+            {portfolios.map((item) => {
+              const pages = splitPagePngs(item.files.pagePngs);
+              return (
+                <article key={item.slug} className="editorial-specimen">
+                  <p className="eyebrow">{sectorLabel(item.sectorKey)}</p>
                   <h2>{item.companyName}</h2>
-                  <p>{item.tagline}</p>
+                  <p className="section-copy">{item.tagline}</p>
                   <p className="gst-note">{item.fictionalNotice}</p>
+                  <div className="editorial-spreads">
+                    <figure>
+                      <Image
+                        src={pages.before[0]}
+                        alt={`${item.companyName} before capability statement cover`}
+                        width={900}
+                        height={1270}
+                        sizes="(min-width: 900px) 420px, 92vw"
+                      />
+                      <figcaption>Before · page 1</figcaption>
+                    </figure>
+                    <figure>
+                      <Image
+                        src={pages.after[0]}
+                        alt={`${item.companyName} after capability statement cover`}
+                        width={900}
+                        height={1270}
+                        sizes="(min-width: 900px) 420px, 92vw"
+                      />
+                      <figcaption>After · page 1</figcaption>
+                    </figure>
+                  </div>
                   <div className="hero-actions">
                     <Link className="btn btn-dark" href={`/portfolio/${item.slug}`}>
-                      Inspect the documents
+                      Inspect every page
                     </Link>
-                    <Link className="btn btn-ochre" href={`/live/${item.slug}`} data-track-event="cta_live_demo" data-track-label={`Living page ${item.slug}`}>
+                    <Link
+                      className="btn btn-ochre"
+                      href={`/live/${item.slug}`}
+                      data-track-event="cta_live_demo"
+                      data-track-label={`Living page ${item.slug}`}
+                    >
                       Open living page
                     </Link>
                   </div>
                 </article>
-              ))}
-              <article className="callout-card">
-                <p className="badge">Earlier specimen</p>
-                <h2>Redbank Civil & Earthmoving</h2>
-                <p>
-                  The original fictional WA civil before-and-after, kept at its existing URL. Illustrative
-                  composite, not a verified client case study.
-                </p>
-                <p className="gst-note">{FICTIONAL_NOTICE}</p>
-                <div className="hero-actions">
-                  <Link className="btn btn-dark" href="/live/redbank-civil" data-track-event="cta_live_demo" data-track-label="Redbank earlier specimen">
-                    Open Redbank living demo
-                  </Link>
-                  <Link className="btn btn-ochre" href="/#before-after">
-                    See the homepage before and after
-                  </Link>
-                </div>
-              </article>
-            </div>
+              );
+            })}
+            <article className="editorial-specimen">
+              <p className="eyebrow">Earlier specimen</p>
+              <h2>Redbank Civil & Earthmoving</h2>
+              <p className="section-copy">
+                The original fictional WA civil before-and-after, kept at its existing URL. Illustrative
+                composite, not a verified client case study.
+              </p>
+              <p className="gst-note">{FICTIONAL_NOTICE}</p>
+              <div className="editorial-spreads">
+                <figure>
+                  <Image
+                    src="/before-1.png"
+                    alt="Redbank Civil before capability statement cover"
+                    width={900}
+                    height={1270}
+                    sizes="(min-width: 900px) 420px, 92vw"
+                  />
+                  <figcaption>Before · page 1</figcaption>
+                </figure>
+                <figure>
+                  <Image
+                    src="/after-1.png"
+                    alt="Redbank Civil after capability statement cover"
+                    width={900}
+                    height={1270}
+                    sizes="(min-width: 900px) 420px, 92vw"
+                  />
+                  <figcaption>After · page 1</figcaption>
+                </figure>
+              </div>
+              <div className="hero-actions">
+                <Link className="btn btn-dark" href="/live/redbank-civil" data-track-event="cta_live_demo" data-track-label="Redbank earlier specimen">
+                  Open Redbank living demo
+                </Link>
+              </div>
+            </article>
           </div>
         </section>
       </main>

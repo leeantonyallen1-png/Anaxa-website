@@ -447,17 +447,27 @@ export function scoreReadiness(answers: ReadinessAnswers): ReadinessResult {
   const band =
     score < 45 ? "Needs work before screening" : score < 72 ? "Partial — gaps a buyer will notice" : "Mostly ready — tighten the proof";
 
-  const recommendedSlug =
-    answers.sector === "mining-services"
-      ? "placeholder-demo"
-      : answers.sector === "industrial-maintenance"
-        ? "placeholder-demo"
-        : "placeholder-demo";
+  const recommendedSlug = recommendedPortfolioSlug(answers.sector);
 
   return { score, band, weaknesses, recommendedSlug };
 }
 
+export function recommendedPortfolioSlug(sector: string): string {
+  if (sector === "mining-services") return "banded-ridge-mining";
+  if (sector === "industrial-maintenance") return "vernier-mechanical";
+  return "mardella-civil";
+}
+
 export function recommendedPortfolioPath(sector: string): string {
-  if (sector === "civil-earthworks") return "/portfolio/placeholder-demo";
-  return "/portfolio/placeholder-demo";
+  return `/portfolio/${recommendedPortfolioSlug(sector)}`;
+}
+
+export function readinessBandMeaning(band: ReadinessResult["band"]): string {
+  if (band === "Needs work before screening") {
+    return "A buyer would struggle to find the pre-qual answers, evidence and project proof they need.";
+  }
+  if (band === "Partial — gaps a buyer will notice") {
+    return "Some screening answers are present, but the gaps below are likely to slow a reviewer.";
+  }
+  return "Most of the screening pack is in place. Tighten the remaining proof before the next tender.";
 }

@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
+import { formatStatusHeading } from "@/lib/orders/constants";
 
 export function OpsOrderActions({
   orderId,
@@ -52,7 +53,7 @@ export function OpsOrderActions({
   return (
     <section className="portal-card">
       <h2>Operator actions</h2>
-      <p className="muted">Current stage: {status.replaceAll("_", " ")}</p>
+      <p className="muted">Current stage: {formatStatusHeading(status)}</p>
       <div className="row-actions">
         <button className="btn btn-dark" type="button" onClick={() => void act({ action: "qualify" })}>
           Re-score fit

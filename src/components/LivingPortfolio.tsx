@@ -1,12 +1,18 @@
 import Link from "next/link";
 import { COMPANY } from "@/lib/content";
-import { FICTIONAL_NOTICE, googleFontsHref, type PortfolioContent } from "@/lib/portfolios";
+import { FICTIONAL_NOTICE, type PortfolioContent } from "@/lib/portfolios";
+
+function fontStack(name: string, fallback: string) {
+  if (name === "Barlow Condensed") return `var(--font-barlow), ${fallback}`;
+  if (name === "Plus Jakarta Sans") return `var(--font-jakarta), ${fallback}`;
+  if (name === "Space Grotesk") return `var(--font-grotesk), ${fallback}`;
+  if (name === "IBM Plex Sans") return `var(--font-plex), ${fallback}`;
+  return `"${name}", ${fallback}`;
+}
 
 export function LivingPortfolio({ portfolio }: { portfolio: PortfolioContent }) {
   const { brand } = portfolio;
   return (
-    <>
-      <link rel="stylesheet" href={googleFontsHref(brand)} />
       <div
         className="living-portfolio"
         style={{
@@ -14,8 +20,8 @@ export function LivingPortfolio({ portfolio }: { portfolio: PortfolioContent }) 
           ["--live-secondary" as string]: brand.secondary,
           ["--live-accent" as string]: brand.accent,
           ["--live-background" as string]: brand.background,
-          ["--live-heading" as string]: `"${brand.headingFont}", Georgia, serif`,
-          ["--live-body" as string]: `"${brand.bodyFont}", "Segoe UI", sans-serif`,
+          ["--live-heading" as string]: fontStack(brand.headingFont, "Georgia, serif"),
+          ["--live-body" as string]: fontStack(brand.bodyFont, '"Segoe UI", sans-serif'),
         }}
       >
         <div className="live-banner living-banner">
@@ -145,11 +151,25 @@ export function LivingPortfolio({ portfolio }: { portfolio: PortfolioContent }) 
 
         <section className="living-desk">
           <div className="wrap">
-            <p className="eyebrow">{portfolio.contact.desk}</p>
+            {portfolio.contact.desk ? <p className="eyebrow">{portfolio.contact.desk}</p> : null}
             <h2>Estimating contact</h2>
             <p>
               {portfolio.contact.email} · {portfolio.contact.phone} · {portfolio.contact.location}
             </p>
+            {portfolio.photos && portfolio.photos.length > 0 ? (
+              <div className="living-photos">
+                {portfolio.photos.slice(0, 4).map((src) => (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img key={src} src={src} alt="" />
+                ))}
+              </div>
+            ) : null}
+            {portfolio.photoCredits ? (
+              <details className="photo-credits">
+                <summary>Photo credits</summary>
+                <pre>{portfolio.photoCredits}</pre>
+              </details>
+            ) : null}
             <p className="fictional-line">{FICTIONAL_NOTICE}</p>
             <p>
               Want a living capability page like this for your business? Founding Client Offer $1,500 for the first 3
@@ -161,6 +181,5 @@ export function LivingPortfolio({ portfolio }: { portfolio: PortfolioContent }) 
           </div>
         </section>
       </div>
-    </>
   );
 }

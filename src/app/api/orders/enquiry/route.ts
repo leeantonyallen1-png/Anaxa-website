@@ -25,11 +25,11 @@ export async function POST(request: Request) {
       trade_sector: clean(body.trade_sector, 80) || null,
       wa_location: clean(body.wa_location, 80) || null,
       website_url: clean(body.website_url, 300) || null,
-      intake_note: clean(body.intake_note, 400) || null,
+      intake_note: clean(body.intake_note, body.source === "readiness" ? 4000 : 400) || null,
       has_existing_materials:
         body.has_existing_materials == null ? null : Boolean(body.has_existing_materials),
       unusual_requirements: clean(body.unusual_requirements, 400) || null,
-      source: "direct",
+      source: body.source === "readiness" ? "readiness" : "direct",
       actor: "customer",
     });
     return json({

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { CHECKLIST_SECTIONS, FACT_SECTIONS } from "@/lib/orders/constants";
+import { CHECKLIST_SECTIONS, FACT_SECTIONS, formatStatusHeading } from "@/lib/orders/constants";
 import { emptyEvidence, emptyProject } from "@/lib/orders/evidence";
 import type { EvidencePack } from "@/lib/orders/types";
 
@@ -162,7 +162,7 @@ export function PortalApp({ token }: { token: string }) {
         {order.is_demo ? <p className="demo-banner">Fictional demo order — not a real client.</p> : null}
         <section className="portal-card">
           <p className="portal-kicker">Status</p>
-          <h1>{order.status.replaceAll("_", " ")}</h1>
+          <h1>{formatStatusHeading(order.status)}</h1>
           <p className="muted">
             Checklist {data.checklist.completed}/{data.checklist.total} · {saving ? "Saving…" : savedAt ? `Saved ${savedAt}` : "Save as you go"}
           </p>

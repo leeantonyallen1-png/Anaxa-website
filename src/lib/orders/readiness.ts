@@ -22,12 +22,20 @@ export async function findReadinessByEmail(email: string): Promise<ReadinessLink
     if (!(await tableExists(table))) continue;
     if (!(await columnExists(table, "email"))) continue;
     const hasId = await columnExists(table, "id");
-    const hasSector = await columnExists(table, "trade_sector");
+    const hasSector = (await columnExists(table, "trade_sector")) || (await columnExists(table, "sector"));
+    const sectorCol = (await columnExists(table, "trade_sector")) ? "trade_sector" : "sector";
     const hasLocation = (await columnExists(table, "wa_location")) || (await columnExists(table, "location"));
     const locationCol = (await columnExists(table, "wa_location")) ? "wa_location" : "location";
     const hasCompany = await columnExists(table, "company_name");
-    const hasNote = (await columnExists(table, "intake_note")) || (await columnExists(table, "summary"));
-    const noteCol = (await columnExists(table, "intake_note")) ? "intake_note" : "summary";
+    const hasNote =
+      (await columnExists(table, "intake_note")) ||
+      (await columnExists(table, "summary")) ||
+      (await columnExists(table, "answers"));
+    const noteCol = (await columnExists(table, "intake_note"))
+      ? "intake_note"
+      : (await columnExists(table, "summary"))
+        ? "summary"
+        : "answers";
     const created = (await columnExists(table, "created_at")) ? "created_at" : hasId ? "id" : "email";
     const rows = await sql<Record<string, unknown>>(
       `select * from ${table} where lower(email) = $1 order by ${created} desc limit 1`,
@@ -38,10 +46,16 @@ export async function findReadinessByEmail(email: string): Promise<ReadinessLink
     return {
       table,
       ref: hasId ? String(row.id) : email,
-      trade_sector: hasSector ? ((row.trade_sector as string | null) ?? null) : null,
+      trade_sector: hasSector ? ((row[sectorCol] as string | null) ?? null) : null,
       wa_location: hasLocation ? ((row[locationCol] as string | null) ?? null) : null,
       company_name: hasCompany ? ((row.company_name as string | null) ?? null) : null,
-      intake_note: hasNote ? ((row[noteCol] as string | null) ?? null) : null,
+      intake_note: hasNote
+        ? typeof row[noteCol] === "string"
+          ? (row[noteCol] as string)
+          : row[noteCol]
+            ? JSON.stringify(row[noteCol])
+            : null
+        : null,
     };
   }
   return null;

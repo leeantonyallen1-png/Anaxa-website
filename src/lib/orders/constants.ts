@@ -124,3 +124,9 @@ export const SUPERLATIVES = [
 export const STAGE_LABELS: Record<OrderStatus, string> = Object.fromEntries(
   PIPELINE_STAGES.map((stage) => [stage.id, stage.label]),
 ) as Record<OrderStatus, string>;
+
+export function formatStatusHeading(status: string): string {
+  const spaced = status.replaceAll("_", " ").trim();
+  if (!spaced) return status;
+  return spaced.charAt(0).toUpperCase() + spaced.slice(1);
+}

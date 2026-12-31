@@ -5,11 +5,8 @@ const payload = {
   urlList: [
     "https://anaxabids.com.au/",
     "https://anaxabids.com.au/readiness-check",
-    "https://anaxabids.com.au/portfolio",
-    "https://anaxabids.com.au/portfolio/placeholder-demo",
     "https://anaxabids.com.au/civil-earthmoving-capability-statement",
     "https://anaxabids.com.au/live/redbank-civil",
-    "https://anaxabids.com.au/live/placeholder-demo",
   ],
 };
 

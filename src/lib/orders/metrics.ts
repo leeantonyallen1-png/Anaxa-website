@@ -41,7 +41,13 @@ export async function loadMetrics(days: number) {
 
   let diagnosticCompletions = 0;
   let diagnosticSource = "page_events.diagnostic_completed";
-  if (await tableExists("readiness_checks")) {
+  if (await tableExists("page_events")) {
+    const rows = await sql<{ count: string }>(
+      `select count(*)::text as count from page_events
+       where event_type = 'diagnostic_completed' and created_at >= ${since}`,
+    );
+    diagnosticCompletions = Number(rows[0]?.count ?? 0);
+  } else if (await tableExists("readiness_checks")) {
     const created = (await columnExists("readiness_checks", "created_at"))
       ? `created_at >= ${since}`
       : "true";
@@ -50,12 +56,6 @@ export async function loadMetrics(days: number) {
     );
     diagnosticCompletions = Number(rows[0]?.count ?? 0);
     diagnosticSource = "readiness_checks";
-  } else if (await tableExists("page_events")) {
-    const rows = await sql<{ count: string }>(
-      `select count(*)::text as count from page_events
-       where event_type = 'diagnostic_completed' and created_at >= ${since}`,
-    );
-    diagnosticCompletions = Number(rows[0]?.count ?? 0);
   }
 
   const traffic = (await tableExists("page_events"))

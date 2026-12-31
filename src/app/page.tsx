@@ -69,7 +69,7 @@ const FAQS = [
   {
     question: "Can I see an example first?",
     answer:
-      "Yes. The portfolio pages show fictional before-and-after documents and living credentials pages. They are illustrative deliverables with no real client data.",
+      "Yes. The earlier Redbank Civil specimen on this page is a fictional before-and-after. Further sector demos will be published when the redesigned documents are ready.",
   },
 ];
 
@@ -107,9 +107,9 @@ export default function Home() {
                 >
                   Free 3-minute readiness check
                 </Link>
-                <Link className="btn btn-ghost-light" href="/portfolio" data-track-event="cta_live_demo" data-track-label="View portfolios">
-                  View demo portfolios
-                </Link>
+                <a className="btn btn-ghost-light" href="#before-after" data-track-event="cta_live_demo" data-track-label="See Redbank specimen">
+                  See the earlier specimen
+                </a>
                 <a className="btn btn-ghost-light" href="#pricing" data-track-event="cta_start_statement" data-track-label="Founding Client Offer">
                   Founding Client Offer
                 </a>
@@ -243,8 +243,8 @@ export default function Home() {
               <a className="btn btn-ochre" href="/Redbank-Civil-After.pdf" download data-track-event="cta_pdf_download" data-track-label="Download After PDF">
                 Download After PDF
               </a>
-              <Link className="btn btn-dark" href="/portfolio" data-track-event="cta_live_demo" data-track-label="Open portfolio gallery">
-                Open portfolio gallery
+              <Link className="btn btn-dark" href="/live/redbank-civil" data-track-event="cta_live_demo" data-track-label="Open Living Demo">
+                Open Living Demo
               </Link>
             </div>
           </div>

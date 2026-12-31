@@ -4,15 +4,12 @@ import { notFound } from "next/navigation";
 import { PortfolioViewer } from "@/components/PortfolioViewer";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
-import { FICTIONAL_NOTICE, listPortfolioSlugs, loadPortfolio, sectorLabel } from "@/lib/portfolios";
+import { FICTIONAL_NOTICE, loadPortfolio, sectorLabel } from "@/lib/portfolios";
 import { SITE_URL, pageSocialMetadata } from "@/lib/seo";
 
-type PageProps = { params: Promise<{ slug: string }> };
+export const dynamic = "force-dynamic";
 
-export async function generateStaticParams() {
-  const slugs = await listPortfolioSlugs();
-  return slugs.map((slug) => ({ slug }));
-}
+type PageProps = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
@@ -23,6 +20,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description,
+    robots: { index: false, follow: false },
     ...pageSocialMetadata({
       title,
       description,
@@ -98,6 +96,12 @@ export default async function PortfolioDetailPage({ params }: PageProps) {
               ))}
             </div>
             <p className="fictional-banner">{FICTIONAL_NOTICE}</p>
+            {portfolio.photoCredits ? (
+              <details className="photo-credits">
+                <summary>Photo credits</summary>
+                <pre>{portfolio.photoCredits}</pre>
+              </details>
+            ) : null}
           </div>
         </section>
       </main>

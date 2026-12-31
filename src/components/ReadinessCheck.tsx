@@ -7,6 +7,8 @@ import {
   READINESS_QUESTIONS,
   REGISTER_OPTIONS,
   parseReadinessAnswers,
+  readinessBandMeaning,
+  recommendedPortfolioPath,
   scoreReadiness,
   type ReadinessAnswers,
   type ReadinessResult,
@@ -29,7 +31,7 @@ const EMPTY: ReadinessAnswers = {
   statementUrl: "",
 };
 
-export function ReadinessCheck({ portfolioHref }: { portfolioHref: string }) {
+export function ReadinessCheck() {
   const [step, setStep] = useState<Step>("intro");
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<ReadinessAnswers>(EMPTY);
@@ -38,6 +40,11 @@ export function ReadinessCheck({ portfolioHref }: { portfolioHref: string }) {
   const [submissionId, setSubmissionId] = useState<string | null>(null);
   const [email, setEmail] = useState("");
   const [emailStatus, setEmailStatus] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  const [enquiryName, setEnquiryName] = useState("");
+  const [enquiryEmail, setEnquiryEmail] = useState("");
+  const [enquiryCompany, setEnquiryCompany] = useState("");
+  const [enquiryStatus, setEnquiryStatus] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  const [enquiryMessage, setEnquiryMessage] = useState("");
   const [error, setError] = useState("");
   const [started, setStarted] = useState(false);
 
@@ -126,6 +133,50 @@ export function ReadinessCheck({ portfolioHref }: { portfolioHref: string }) {
     }
   }
 
+  async function startStatement(event: FormEvent) {
+    event.preventDefault();
+    setEnquiryStatus("saving");
+    setEnquiryMessage("");
+    try {
+      const response = await fetch("/api/orders/enquiry", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          contact_name: enquiryName,
+          email: enquiryEmail,
+          company_name: enquiryCompany,
+          trade_sector:
+            answers.sector === "civil-earthworks"
+              ? "Civil & Earthmoving"
+              : answers.sector === "industrial-maintenance"
+                ? "Plumbing & Mechanical"
+                : answers.sector === "mining-services"
+                  ? "Commercial Construction"
+                  : answers.sector,
+          source: "readiness",
+          intake_note: JSON.stringify({
+            readiness_id: submissionId,
+            score: result?.score,
+            band: result?.band,
+            answers,
+            weaknesses: result?.weaknesses.map((item) => item.id),
+          }),
+        }),
+      });
+      const payload = (await response.json()) as { ok?: boolean; error?: string; message?: string };
+      if (!response.ok || !payload.ok) {
+        setEnquiryStatus("error");
+        setEnquiryMessage(payload.error || "The enquiry could not be stored.");
+        return;
+      }
+      setEnquiryStatus("saved");
+      setEnquiryMessage(payload.message || "Thank you. Anaxa will review the enquiry.");
+    } catch {
+      setEnquiryStatus("error");
+      setEnquiryMessage("The enquiry could not be sent. Please email hello@anaxabids.com.au.");
+    }
+  }
+
   const progressLabel = useMemo(() => {
     if (step === "optional") return "Optional extras";
     if (step === "results") return "Your result";
@@ -160,15 +211,18 @@ export function ReadinessCheck({ portfolioHref }: { portfolioHref: string }) {
     return (
       <div className="readiness-results">
         <p className="eyebrow">Your readiness score</p>
-        <p className="readiness-score">{result.score}</p>
+        <p className="readiness-score">
+          {result.score} <span>/ 100</span>
+        </p>
         <p className="readiness-band">{result.band}</p>
+        <p className="section-copy">{readinessBandMeaning(result.band)}</p>
         <p className="section-copy">
           This score is a screening check, not a tender prediction. The three items below are the gaps most
           likely to slow a buyer who is comparing subcontractors.
         </p>
         <div className="readiness-weaknesses">
           {result.weaknesses.map((item, weaknessIndex) => (
-            <article key={item.id} className="callout-card">
+            <article key={item.id} className="readiness-weakness">
               <p className="callout-number">0{weaknessIndex + 1}</p>
               <h2>{item.title}</h2>
               <p>{item.finding}</p>
@@ -179,14 +233,43 @@ export function ReadinessCheck({ portfolioHref }: { portfolioHref: string }) {
           ))}
         </div>
         <div className="hero-actions">
-          <Link className="btn btn-dark" href={portfolioHref} data-track-event="cta_live_demo" data-track-label="View portfolio from readiness result">
-            View a demo portfolio
+          <Link
+            className="btn btn-dark"
+            href={recommendedPortfolioPath(answers.sector)}
+            data-track-event="cta_live_demo"
+            data-track-label="View portfolio from readiness result"
+          >
+            View a related demo document
           </Link>
           <Link className="btn btn-ochre" href="/#pricing" data-track-event="cta_start_statement" data-track-label="Founding Client Offer from readiness result">
             See the Founding Client Offer
           </Link>
         </div>
         <p className="gst-note">{COMPANY.gstNote}. First 3 clients $1,500 AUD flat, $750 deposit / $750 on delivery.</p>
+
+        <form className="readiness-email" onSubmit={startStatement}>
+          <h2>Start my capability statement</h2>
+          <p className="section-copy">
+            Optional. This creates an enquiry with your readiness answers attached. Payment links are only shown
+            after a reserved place.
+          </p>
+          <label>
+            Your name
+            <input type="text" value={enquiryName} onChange={(event) => setEnquiryName(event.target.value)} maxLength={120} autoComplete="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" value={enquiryEmail} onChange={(event) => setEnquiryEmail(event.target.value)} maxLength={160} autoComplete="email" required />
+          </label>
+          <label>
+            Company
+            <input type="text" value={enquiryCompany} onChange={(event) => setEnquiryCompany(event.target.value)} maxLength={160} autoComplete="organization" />
+          </label>
+          <button className="btn btn-ochre" type="submit" disabled={enquiryStatus === "saving" || enquiryStatus === "saved"}>
+            {enquiryStatus === "saved" ? "Enquiry received" : enquiryStatus === "saving" ? "Sending…" : "Start my capability statement"}
+          </button>
+          {enquiryMessage ? <p className={enquiryStatus === "error" ? "form-error" : "section-copy"}>{enquiryMessage}</p> : null}
+        </form>
 
         <form className="readiness-email" onSubmit={saveEmail}>
           <h2>Optional: email me this result</h2>

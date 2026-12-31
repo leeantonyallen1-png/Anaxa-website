@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { HUMAN_REVIEW_ITEMS } from "@/lib/orders/constants";
+import { OpsEvidenceView } from "@/components/OpsEvidenceView";
+import { formatStatusHeading, HUMAN_REVIEW_ITEMS } from "@/lib/orders/constants";
 import { formatAwstDate, formatAwstDateTime } from "@/lib/orders/dates";
 import { hasOpsSession } from "@/lib/orders/ops-auth";
 import { orderDetail } from "@/lib/orders/workflow";
@@ -27,7 +28,7 @@ export default async function OpsOrderPage({ params }: { params: Promise<{ id: s
       <main className="ops-wrap portal-main">
         {order.is_demo ? <p className="demo-banner">Fictional demo order — not a real client.</p> : null}
         <section className="portal-card">
-          <h1>{order.status.replaceAll("_", " ")}</h1>
+          <h1>{formatStatusHeading(order.status)}</h1>
           <p>
             {order.contact_name} · {order.email}
           </p>
@@ -81,8 +82,8 @@ export default async function OpsOrderPage({ params }: { params: Promise<{ id: s
         </section>
 
         <section className="portal-card">
-          <h2>Evidence text</h2>
-          <pre style={{ whiteSpace: "pre-wrap", font: "inherit" }}>{JSON.stringify(order.evidence, null, 2)}</pre>
+          <h2>Evidence</h2>
+          <OpsEvidenceView evidence={order.evidence} />
           <div className="file-list">
             {detail.files.map((file) => (
               <a key={file.id} href={`/api/ops/files/${file.id}`}>

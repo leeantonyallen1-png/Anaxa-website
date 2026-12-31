@@ -21,7 +21,6 @@ export function SiteFooter() {
         </p>
         <nav className="footer-links" aria-label="Site">
           <Link href="/readiness-check">Capability Readiness Check</Link>
-          <Link href="/portfolio">Portfolio</Link>
           <Link href="/civil-earthmoving-capability-statement">
             Civil & Earthmoving Capability Statements (WA)
           </Link>

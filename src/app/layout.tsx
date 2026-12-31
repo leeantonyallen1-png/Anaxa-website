@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Sans } from "next/font/google";
+import { Barlow_Condensed, IBM_Plex_Sans, Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
 import { AnalyticsTracker } from "@/components/AnalyticsTracker";
 import { HOME_DESCRIPTION, HOME_TITLE, SITE_URL, pageSocialMetadata } from "@/lib/seo";
 import "./globals.css";
@@ -9,6 +9,27 @@ const plex = IBM_Plex_Sans({
   weight: ["400", "500", "600", "700"],
   display: "swap",
   variable: "--font-plex",
+});
+
+const barlow = Barlow_Condensed({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+  display: "swap",
+  variable: "--font-barlow",
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "600", "700"],
+  display: "swap",
+  variable: "--font-jakarta",
+});
+
+const grotesk = Space_Grotesk({
+  subsets: ["latin"],
+  weight: ["400", "600", "700"],
+  display: "swap",
+  variable: "--font-grotesk",
 });
 
 export const metadata: Metadata = {
@@ -38,7 +59,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-AU">
-      <body className={plex.variable}>
+      <body className={`${plex.variable} ${barlow.variable} ${jakarta.variable} ${grotesk.variable}`}>
         {children}
         <AnalyticsTracker />
       </body>

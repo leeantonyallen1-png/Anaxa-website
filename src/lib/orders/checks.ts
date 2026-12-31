@@ -199,7 +199,7 @@ export function runEvidenceChecks(
         code: `missing_licence_upload_${n}`,
         section: "licences",
         ops_message: `Licence ${n} (${licence.name || "unnamed"}) has no upload.`,
-        customer_message: `Please upload ${licence.name || `licence ${n}`}.`,
+        customer_message: `Please upload a copy of ${licence.name || `licence ${n}`}.`,
       });
     }
     const expiry = licence.expiry ? parseFlexibleDate(licence.expiry) : null;

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { ReadinessCheck } from "@/components/ReadinessCheck";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
-import { listPortfolios, portfolioForSector } from "@/lib/portfolios";
 import { SITE_URL, pageSocialMetadata } from "@/lib/seo";
 
 const title = "Capability Readiness Check | Anaxa";
@@ -16,11 +15,7 @@ export const metadata: Metadata = {
   ...pageSocialMetadata({ title, description, url }),
 };
 
-export default async function ReadinessCheckPage() {
-  const portfolios = await listPortfolios();
-  const recommended = portfolioForSector("civil-earthworks", portfolios);
-  const portfolioHref = recommended ? `/portfolio/${recommended.slug}` : "/portfolio";
-
+export default function ReadinessCheckPage() {
   return (
     <>
       <a className="skip-link" href="#main">
@@ -29,7 +24,7 @@ export default async function ReadinessCheckPage() {
       <SiteHeader />
       <main id="main" className="section">
         <div className="wrap readiness-wrap">
-          <ReadinessCheck portfolioHref={portfolioHref} />
+          <ReadinessCheck />
         </div>
       </main>
       <SiteFooter />

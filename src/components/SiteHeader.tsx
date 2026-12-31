@@ -6,7 +6,6 @@ import { UtmLink } from "./UtmLink";
 
 const LINKS = [
   { href: "/readiness-check", label: "Readiness Check" },
-  { href: "/portfolio", label: "Portfolio" },
   { href: "/#how-it-works", label: "How It Works" },
   { href: "/#pricing", label: "Pricing" },
 ];
