@@ -34,7 +34,7 @@ export default function TermsPage() {
       <h2>Fixed-price scope</h2>
       <p>
         Paid work is a fixed-price capability statement rebuild unless we agree otherwise in writing. The
-        current rates are $1,500 AUD for the Founding Client Offer (first 3 clients) and $1,750 AUD for the
+        current rates are $995 AUD for the Founding Client Offer (first 3 clients) and $1,250 AUD for the
         standard package thereafter. {OFFER_TERMS.bidcheckFounding} {COMPANY.gstNote}. The Free 10-Min
         Scope Check is buyer-side feedback, not a free redesign.
       </p>
@@ -46,15 +46,15 @@ export default function TermsPage() {
           https://bidcheck.au
         </a>
         . The standard package includes the same rebuild deliverables. The complimentary BidCheck AU
-        assessment is not bundled by default in the $1,750 standard package.
+        assessment is not bundled by default in the $1,250 standard package.
       </p>
 
       <h2>Payment split</h2>
       <p>{OFFER_TERMS.payment}</p>
       <p>
-        Paid engagements are 50% deposit to start and 50% on delivery. The Founding Client Offer deposit is
-        $750 and the balance is $750, due on final delivery, unless we agree a different written schedule.{" "}
-        {OFFER_TERMS.standardPayment}
+        Payment details are issued after a place is reserved. The Founding Client Offer deposit is
+        $497.50 and the balance is $497.50, due on final delivery before handover of the final files and
+        hosting, unless we agree a different written schedule. {OFFER_TERMS.standardPayment}
       </p>
 
       <h2>Delivery timeframe</h2>

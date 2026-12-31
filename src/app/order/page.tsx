@@ -47,7 +47,7 @@ export default function OrderStartPage() {
         <section className="portal-card">
           <h1>Start an enquiry</h1>
           <p className="muted">
-            Payment links are shown only after Anaxa reserves a place. We never invent credentials.
+            Request a founding place here. Payment details are issued after a place is reserved. We never invent credentials.
           </p>
           {status === "done" ? (
             <p>Thank you. Anaxa will review the enquiry and contact you at the email supplied.</p>

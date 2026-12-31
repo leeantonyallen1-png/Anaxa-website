@@ -5,6 +5,7 @@ import { formatStatusHeading, HUMAN_REVIEW_ITEMS } from "@/lib/orders/constants"
 import { formatAwstDate, formatAwstDateTime } from "@/lib/orders/dates";
 import { hasOpsSession } from "@/lib/orders/ops-auth";
 import { orderDetail } from "@/lib/orders/workflow";
+import { unresolvedLaunchControls } from "@/lib/orders/payment-links";
 import { OpsOrderActions } from "./OpsOrderActions";
 
 export const dynamic = "force-dynamic";
@@ -27,6 +28,33 @@ export default async function OpsOrderPage({ params }: { params: Promise<{ id: s
       </header>
       <main className="ops-wrap portal-main">
         {order.is_demo ? <p className="demo-banner">Fictional demo order — not a real client.</p> : null}
+        {unresolvedLaunchControls().length > 0 ? (
+          <div className="demo-banner">
+            <p>Launch controls still unresolved:</p>
+            <ul>
+              {unresolvedLaunchControls().map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
+        {detail.payment.visible ? (
+          <section className="portal-card">
+            <h2>Payment</h2>
+            <p>{detail.payment.payment_copy}</p>
+            {detail.payment.held_message ? <p>{detail.payment.held_message}</p> : null}
+            {detail.payment.links_enabled && detail.payment.deposit_link ? (
+              <p>
+                Deposit link: <a href={detail.payment.deposit_link}>{detail.payment.deposit_link}</a>
+              </p>
+            ) : null}
+            {detail.payment.links_enabled && detail.payment.balance_link ? (
+              <p>
+                Balance link: <a href={detail.payment.balance_link}>{detail.payment.balance_link}</a>
+              </p>
+            ) : null}
+          </section>
+        ) : null}
         <section className="portal-card">
           <h1>{formatStatusHeading(order.status)}</h1>
           <p>

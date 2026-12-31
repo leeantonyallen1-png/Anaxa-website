@@ -6,7 +6,6 @@ export const COMPANY = {
   email: "hello@anaxabids.com.au",
   site: "https://anaxabids.com.au",
   bidcheck: "https://bidcheck.au",
-  stripeFounding: "https://buy.stripe.com/00w6oGcHKeVV95Wenx0ZW00",
   gstNote: "No GST charged — not currently registered for GST",
 } as const;
 
@@ -16,9 +15,9 @@ export const OFFER_TERMS = {
   delivery:
     "5–7 business days from receipt of complete client inputs (discovery call + evidence pack).",
   payment:
-    "50% deposit ($750) to start the Founding Client Offer and kick off discovery; 50% balance ($750) on final delivery. Flat pricing, no GST charged while unregistered.",
+    "Payment details are issued after a place is reserved. A deposit is due to start. The balance is due on final delivery, before handover of the final files and hosting. The Founding Client Offer is $995 AUD flat: $497.50 deposit and $497.50 on final delivery. The standard package is $1,250 AUD flat: $625 deposit and $625 on final delivery. Flat pricing, no GST charged while unregistered.",
   standardPayment:
-    "The standard package is $1,750, paid as a $875 deposit to start and $875 on final delivery, unless we agree a different written schedule.",
+    "The standard package is $1,250 AUD flat: $625 deposit and $625 on final delivery. Payment details are issued after a place is reserved.",
   cancellation:
     "Full deposit refund if cancelled before discovery begins. If cancelled after discovery or drafting starts, work completed to date is retained and any unused portion is handled fairly in writing.",
   insufficientEvidence:
@@ -30,7 +29,7 @@ export const OFFER_TERMS = {
   fallback:
     "If the optional $79/mo Always-Current Pass is cancelled during the first 12 months, quarterly refreshes pause and the included live hosted Living Capability Statement page remains active for the full included 12 months. After those 12 months, or if the pass is not renewed after that included period, the QR code and URL never break or 404. The page switches cleanly to a static Verified-As-At Contact Snapshot showing the original last-checked date, estimating desk contact details, and PDF download, while pausing live Current status ticks on time-sensitive credentials such as insurance CoCs so nothing stale is ever misrepresented as current.",
   bidcheckFounding:
-    "1 complimentary BidCheck AU assessment (https://bidcheck.au) is included with the first 3 Founding Client Offer places ($1,500). This complimentary assessment is not bundled by default in the $1,750 standard package.",
+    "1 complimentary BidCheck AU assessment (https://bidcheck.au) is included with the first 3 Founding Client Offer places, subject to BidCheck AU being available for customer use. This complimentary assessment is not bundled by default in the $1,250 standard package.",
   bidcheckDistinct:
     "BidCheck AU is a separate tender-assessment product: $79 for a single assessment, or $99/mo for unlimited scans. Anaxa’s optional Always-Current Pass is $79/mo and keeps a hosted Living Capability Statement page current.",
 } as const;

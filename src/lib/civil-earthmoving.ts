@@ -12,7 +12,7 @@ export const CIVIL_FAQS = [
   {
     question: "How much does a civil or earthmoving capability statement cost?",
     answer:
-      "The Founding Client Offer is $1,500 AUD for the first 3 clients, paid as a $750 deposit and $750 on final delivery. It includes a full 4–6 page capability statement PDF plus editable master, 3–4 evidence-backed case studies, 1 revision round, a Tender-Readiness Gap Checklist, 12 months hosted Living Capability Statement page, and 1 complimentary BidCheck AU assessment (https://bidcheck.au). Thereafter the standard package is $1,750. The complimentary BidCheck AU assessment is not bundled by default in the $1,750 standard package. The optional Always-Current Pass is $79/mo, with no forced recurring plan. No GST is charged.",
+      "The Founding Client Offer is $995 AUD for the first 3 clients, paid as a $497.50 deposit and $497.50 on final delivery. It includes a full 4–6 page capability statement PDF plus editable master, 3–4 evidence-backed case studies, 1 revision round, a Tender-Readiness Gap Checklist, 12 months hosted Living Capability Statement page, and 1 complimentary BidCheck AU assessment (https://bidcheck.au), subject to BidCheck AU being available for customer use. Thereafter the standard package is $1,250, paid as a $625 deposit and $625 on final delivery. The complimentary BidCheck AU assessment is not bundled by default in the $1,250 standard package. The optional Always-Current Pass is $79/mo, with no forced recurring plan. No GST is charged. Payment details are issued after a place is reserved.",
   },
   {
     question: "How long does it take?",
@@ -128,21 +128,21 @@ export const civilEarthmovingJsonLd = {
         {
           "@type": "Offer",
           name: "Founding Client Offer (first 3 clients)",
-          price: "1500",
+          price: "995",
           priceCurrency: "AUD",
           url: "https://anaxabids.com.au/#pricing",
           availability: "https://schema.org/InStock",
           description:
-            "First 3 clients. $1,500 AUD, $750 deposit and $750 on final delivery. Includes a 4–6 page capability statement PDF plus editable master, 3–4 evidence-backed case studies, 1 revision round, Tender-Readiness Gap Checklist, 12 months hosted Living Capability Statement page, and 1 complimentary BidCheck AU assessment (https://bidcheck.au). No GST charged.",
+            "First 3 clients. $995 AUD, $497.50 deposit and $497.50 on final delivery. Includes a 4–6 page capability statement PDF plus editable master, 3–4 evidence-backed case studies, 1 revision round, Tender-Readiness Gap Checklist, 12 months hosted Living Capability Statement page, and 1 complimentary BidCheck AU assessment (https://bidcheck.au), subject to BidCheck AU being available for customer use. No GST charged.",
         },
         {
           "@type": "Offer",
           name: "Standard capability statement package",
-          price: "1750",
+          price: "1250",
           priceCurrency: "AUD",
           url: "https://anaxabids.com.au/#pricing",
           description:
-            "Fixed-price capability statement package after the first 3 Founding Client Offer places. 1 complimentary BidCheck AU assessment is not bundled by default in the $1,750 standard package. No GST charged.",
+            "Fixed-price capability statement package after the first 3 Founding Client Offer places. $1,250 AUD, $625 deposit and $625 on final delivery. 1 complimentary BidCheck AU assessment is not bundled by default in the $1,250 standard package. No GST charged.",
         },
         {
           "@type": "Offer",

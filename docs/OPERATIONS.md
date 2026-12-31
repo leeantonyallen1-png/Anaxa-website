@@ -1,6 +1,6 @@
 # Anaxa operations — automated customer delivery
 
-Anaxa (A.C.N. 699 029 591 PTY LTD, ABN 32 699 029 591) delivers fixed-price capability statements. Public founder: Vicky Allen. Pricing stays exactly as published: Founding Client Offer $1,500 AUD for the first 3 clients ($750 deposit + $750 balance), standard $1,750 thereafter, optional Always-Current Pass $79/mo. No GST is charged.
+Anaxa (A.C.N. 699 029 591 PTY LTD, ABN 32 699 029 591) delivers fixed-price capability statements. Public founder: Vicky Allen. Pricing stays exactly as published: Founding Client Offer $995 AUD for the first 3 clients ($497.50 deposit + $497.50 balance), standard $1,250 thereafter ($625 deposit + $625 balance), optional Always-Current Pass $79/mo. No GST is charged. Payment details are issued after a place is reserved.
 
 AI agents run the routine path. The owner handles exceptions. Target after quality is proven: under 60 minutes of human handling per routine order.
 
@@ -24,7 +24,7 @@ Queued emails live in `outbound_messages`. Nothing is sent automatically. Sendin
 | --- | --- | --- | --- | --- | --- |
 | 1. Enquiry | `enquiry` | Create from assessment form, readiness result (email link), or `/order` / ops | None unless the form failed | Same day | 0 |
 | 2. Qualification | `qualified` / `declined` | Score sector, evidence, timeline, red flags. Queue a polite decline/redirect for low fit | Review queued decline before any send. Override score if the rules missed a real contractor | 1 business day | 5 |
-| 3. Reservation | `awaiting_deposit` | Do not reserve. Payment links stay hidden | Manually reserve FC-01, FC-02 or FC-03. After 3 founding orders, reserve on the standard flow | 1 business day after a yes | 3 |
+| 3. Reservation | `awaiting_deposit` | Do not reserve. Payment details are issued after a place is reserved | Manually reserve FC-01, FC-02 or FC-03. After 3 founding orders, reserve on the standard flow | 1 business day after a yes | 3 |
 | 4. Payment | `collecting_evidence` | If `STRIPE_SECRET_KEY` exists, verify the Stripe reference. Otherwise record the operator mark | Mark deposit/balance paid with the Stripe reference. No new Stripe products | Same day as payment | 2 |
 | 5. Evidence collection | `collecting_evidence` | Portal checklist, save-as-you-go, uploads (PDF/JPG/PNG/DOCX, ≤10 MB) | Chase only if the customer is stuck | Clock starts when the pack is complete | 5 |
 | 6. Reminders | queued drafts | Generate missing-item and deadline reminder drafts | Approve and send | Next business day | 3 |
@@ -44,7 +44,7 @@ Escalate to the owner, do not keep the agent looping, when any of these is true:
 - Fit decision is `review` or `declined`
 - Customer asks to invent credentials, promise a tender win, or skip evidence
 - Founding slot conflict or a request to show payment links before reservation
-- Stripe verification fails or the paid amount does not match the reserved founding $750 / $1,500 amounts, or the standard $1,750 flat price
+- Stripe verification fails or the paid amount does not match the price stored on that reservation. New founding reservations are $497.50 deposit / $497.50 balance. New standard reservations are $625 deposit / $625 balance. An order that already has an agreed stored price keeps that price.
 - High-severity issue still open after one customer reminder
 - Expired insurance or licence the customer wants published as current
 - Unusual deadline inside 5 business days
@@ -70,7 +70,14 @@ Reservation stays a human action in `/ops` (or an explicit ops reserve call). Ag
 - `ANAXA_OPS_PASSWORD` — ops dashboard (min 8 characters)
 - `ANAXA_OPS_TOKEN` — agent API (min 16 characters)
 - `STRIPE_SECRET_KEY` — optional payment verification
-- `ANAXA_FOUNDING_BALANCE_LINK` — optional founding $750 balance Payment Link. If unset, the portal tells the client a balance invoice will be sent by Anaxa. The existing $750 deposit link is used for deposits only. Reserved founding clients may also use the existing $1,500 full-payment link.
+- `ANAXA_PI_CONFIRMED` — must be exactly `true` before any payment link is shown. Defaults to off.
+- `ANAXA_STRIPE_PROFILE_CONFIRMED` — must be exactly `true` before any payment link is shown. Defaults to off.
+- `ANAXA_FOUNDING_DEPOSIT_LINK` — founding $497.50 deposit Payment Link. Server-side only.
+- `ANAXA_FOUNDING_BALANCE_LINK` — founding $497.50 balance Payment Link. Server-side only.
+- `ANAXA_STANDARD_DEPOSIT_LINK` — standard $625 deposit Payment Link. Server-side only.
+- `ANAXA_STANDARD_BALANCE_LINK` — standard $625 balance Payment Link. Server-side only.
+
+Payment links are never public. The deposit link appears only on the reserved customer's private `/order/<token>` page, and in `/ops` for copying, when a place has been reserved, `ANAXA_PI_CONFIRMED` is exactly `true`, and `ANAXA_STRIPE_PROFILE_CONFIRMED` is exactly `true`. The balance link appears only after final delivery approval. If the place is reserved and either launch flag is off, the order page says the place is held and that payment details will follow shortly. Ops lists unresolved launch controls. A reservation stores the agreed deposit and balance on the order. Later price changes do not re-price an order that already has a stored price. Founding slots are limited to FC-01, FC-02 and FC-03, and a fourth founding reservation is refused.
 
 Migrations `006`+ run from `scripts/migrate.mjs` on start and from PGlite locally.
 

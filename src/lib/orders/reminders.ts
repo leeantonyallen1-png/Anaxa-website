@@ -1,5 +1,6 @@
 import { COMPANY } from "@/lib/content";
 import { formatAwstDate } from "./dates";
+import { formatAud } from "./pricing";
 import { missingChecklistLabels } from "./evidence";
 import { queueMessage } from "./store";
 import type { EvidencePack, OrderRecord } from "./types";
@@ -35,9 +36,9 @@ export async function queuePaymentInvite(order: OrderRecord, portalUrl: string):
       "",
       `Your place is reserved${order.founding_slot ? ` as ${order.founding_slot}` : ""}.`,
       founding
-        ? `The deposit is $750 AUD. ${COMPANY.gstNote}.`
-        : "$1,750 AUD flat (no GST) — payment details issued on reservation.",
-      "Open your portal for payment details:",
+        ? `The deposit is ${formatAud(order.deposit_cents)} AUD. The balance of ${formatAud(order.balance_cents)} AUD is due on final delivery. ${COMPANY.gstNote}.`
+        : `The standard package is ${formatAud((order.deposit_cents ?? 0) + (order.balance_cents ?? 0))} AUD flat. The deposit is ${formatAud(order.deposit_cents)} AUD and the balance of ${formatAud(order.balance_cents)} AUD is due on final delivery. ${COMPANY.gstNote}.`,
+      "Payment details are issued after a place is reserved. Open your portal for the current payment status:",
       portalUrl,
       "",
       `Questions: ${COMPANY.email}`,

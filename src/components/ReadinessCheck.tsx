@@ -241,17 +241,17 @@ export function ReadinessCheck() {
           >
             View a related demo document
           </Link>
-          <Link className="btn btn-ochre" href="/#pricing" data-track-event="cta_start_statement" data-track-label="Founding Client Offer from readiness result">
-            See the Founding Client Offer
+          <Link className="btn btn-ochre" href="/order" data-track-event="cta_start_statement" data-track-label="Request a founding place from readiness result">
+            Request a founding place
           </Link>
         </div>
-        <p className="gst-note">{COMPANY.gstNote}. First 3 clients $1,500 AUD flat, $750 deposit / $750 on delivery.</p>
+        <p className="gst-note">{COMPANY.gstNote}. First 3 clients $995 AUD flat, $497.50 deposit / $497.50 on delivery. Payment details are issued after a place is reserved.</p>
 
         <form className="readiness-email" onSubmit={startStatement}>
           <h2>Start my capability statement</h2>
           <p className="section-copy">
-            Optional. This creates an enquiry with your readiness answers attached. Payment links are only shown
-            after a reserved place.
+            Optional. This creates an enquiry with your readiness answers attached. Payment details are issued
+            after a place is reserved.
           </p>
           <label>
             Your name

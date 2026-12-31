@@ -219,8 +219,8 @@ export function LivingPortfolio({ portfolio }: { portfolio: PortfolioContent }) 
           {portfolio.photoCredits ? <PhotoCredits credits={portfolio.photoCredits} /> : null}
           <p className="fictional-line">{FICTIONAL_NOTICE}</p>
           <p>
-            Want a living capability page like this for your business? Founding Client Offer $1,500 for the first 3
-            clients. {COMPANY.gstNote}.
+            Want a living capability page like this for your business? Founding Client Offer $995 for the first 3
+            clients. Payment details are issued after a place is reserved. {COMPANY.gstNote}.
           </p>
           <Link className="btn btn-ochre" href="/#pricing">
             See the Founding Client Offer
