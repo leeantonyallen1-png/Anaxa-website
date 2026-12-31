@@ -164,7 +164,7 @@ const WEAKNESS_COPY: Record<
     finding: {
       none: "You currently have no capability statement. Procurement teams screening Tenders WA, VendorPanel or a local-government panel cannot find ABN, insurance, project proof or a contact desk in one place.",
       chatgpt:
-        "A ChatGPT draft can read smoothly and still fail screening, because it cannot attach verified insurance, licences or reconciled project figures.",
+        "A draft can read smoothly and still need a review before screening, so insurance, licences and project figures are checked against the evidence pack.",
       default: "The current material is not yet a complete capability statement a buyer can screen quickly.",
     },
     improvement:
@@ -254,10 +254,10 @@ const WEAKNESS_COPY: Record<
       "Keep one verified master statement, then tailor a short cover note to the package. Do not rebuild the facts for every tender.",
   },
   chatgpt: {
-    title: "Generic AI copy cannot verify your evidence",
+    title: "A draft still needs review before it is sent",
     finding: {
       default:
-        "ChatGPT can write plausible capability language. It cannot check your Certificates of Currency, reconcile project values, spot an unsupported claim, or host a living credentials page with expiries.",
+        "AI can draft and analyse evidence, but Anaxa delivers a reviewed, branded, client-approved statement with a hosted credentials page.",
     },
     improvement:
       "Use a person-reviewed, evidence-backed statement. Every insurance, licence, safety and project claim should be checked against a document you can produce, then published on a living page with a verified-as-at date.",

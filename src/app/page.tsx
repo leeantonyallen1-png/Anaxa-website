@@ -49,14 +49,14 @@ const FAQS = [
       "It can help a buyer screen you quickly. It is not formal prequalification, panel membership, or a promise of a tender invitation. Anaxa does not promise tender wins.",
   },
   {
-    question: "How is this different from asking ChatGPT to write a statement?",
+    question: "How is this different from using AI to draft a statement?",
     answer:
-      "ChatGPT can produce plausible generic copy. It cannot verify your insurance certificates, reconcile project values, spot an unsupported claim, or host a living credentials page with expiries. Anaxa works from your evidence pack and flags gaps instead of inventing proof.",
+      "AI can draft and analyse evidence, but Anaxa delivers a reviewed, branded, client-approved statement with a hosted credentials page. Anaxa works from your evidence pack and flags gaps instead of inventing proof.",
   },
   {
     question: "What does the Founding Client Offer cost?",
     answer:
-      "The first 3 clients pay $1,500 AUD flat: $750 deposit and $750 on delivery. Thereafter the standard package is $1,750 AUD flat. The optional Always-Current Pass is $79/mo. No GST is charged.",
+      "The first 3 clients pay $995 AUD flat: $497.50 deposit and $497.50 on delivery. Thereafter the standard package is $1,250 AUD flat: $625 deposit and $625 on delivery. The optional Always-Current Pass is $79/mo. No GST is charged. Payment details are issued after a place is reserved.",
   },
   {
     question: "How long does delivery take?",
@@ -97,7 +97,7 @@ export default async function Home() {
               <p className="lede">
                 Procurement teams screen subcontractors quickly. They look for pre-qual answers they can find
                 in a minute, insurance and licence evidence with expiries, safety figures tied to hours
-                worked, and specific projects with values and dates. A vague brochure or a ChatGPT draft
+                worked, and specific projects with values and dates. A vague brochure or an unreviewed draft
                 rarely survives that first pass.
               </p>
               <div className="hero-actions">
@@ -204,31 +204,31 @@ export default async function Home() {
           </div>
         </section>
 
-        <section className="section section-stone" id="not-chatgpt">
+        <section className="section section-stone" id="reviewed-statement">
           <div className="wrap">
             <div className="section-head">
-              <p className="eyebrow">Why not just use ChatGPT</p>
-              <h2>Plausible copy is not the same as verified proof</h2>
+              <p className="eyebrow">Reviewed delivery</p>
+              <h2>A draft is useful. A reviewed statement is what you send.</h2>
               <p className="section-copy">
-                ChatGPT can write a capability statement that sounds professional. It cannot do the work a
-                buyer, or a careful tenderer, actually needs.
+                AI can draft and analyse evidence, but Anaxa delivers a reviewed, branded, client-approved
+                statement with a hosted credentials page.
               </p>
             </div>
             <div className="why-grid">
               <article>
-                <h4>It cannot verify insurances or licences</h4>
-                <p>A model does not open your Certificate of Currency or check a licence class against the work you tender.</p>
+                <h4>Evidence is checked against your documents</h4>
+                <p>Insurance certificates, licence classes and expiry dates are reviewed against the records you supply.</p>
               </article>
               <article>
-                <h4>It cannot reconcile project figures</h4>
-                <p>Values, dates and scopes drift when copy is generated from memory or a website blurb.</p>
+                <h4>Project figures are reconciled</h4>
+                <p>Values, dates and scopes are checked so the statement and the evidence pack agree.</p>
               </article>
               <article>
-                <h4>It cannot spot unsupported claims</h4>
-                <p>Generic sentences about safety culture or quality systems can over-claim what you can evidence.</p>
+                <h4>Unsupported claims are flagged</h4>
+                <p>Gaps are marked on the Tender-Readiness Gap Checklist instead of being written as proof.</p>
               </article>
               <article>
-                <h4>It cannot host a living credentials page</h4>
+                <h4>The hosted page stays with the statement</h4>
                 <p>A PDF goes stale. A hosted page with expiries and a verified-as-at date stays useful after the tender is lodged.</p>
               </article>
             </div>
@@ -382,8 +382,8 @@ export default async function Home() {
               </article>
               <article className="price-card featured">
                 <p className="eyebrow">First 3 clients</p>
-                <p className="price">$1,500</p>
-                <p className="price-sub">Founding Client Offer · $750 deposit / $750 on delivery</p>
+                <p className="price">$995</p>
+                <p className="price-sub">Founding Client Offer · $497.50 deposit / $497.50 on delivery</p>
                 <p className="gst-note">{COMPANY.gstNote}</p>
                 <ul className="pass-list">
                   <li>Full 4–6 page capability statement PDF plus editable master</li>
@@ -417,26 +417,24 @@ export default async function Home() {
                   <a className="btn btn-ochre btn-wide" href="#assessment" data-track-event="cta_start_statement" data-track-label="Start my capability statement">
                     Start my capability statement
                   </a>
-                  <a
+                  <Link
                     className="text-link"
-                    href={COMPANY.stripeFounding}
-                    target="_blank"
-                    rel="noreferrer"
-                    data-track-event="cta_stripe_deposit"
-                    data-track-label="Pay the $750 deposit"
+                    href="/order"
+                    data-track-event="cta_start_statement"
+                    data-track-label="Request a founding place"
                   >
-                    Pay the $750 deposit
-                  </a>
+                    Request a founding place
+                  </Link>
                 </div>
               </article>
               <article className="price-card">
                 <p className="eyebrow">Thereafter</p>
-                <p className="price">$1,750</p>
-                <p className="price-sub">Standard package · fixed price</p>
+                <p className="price">$1,250</p>
+                <p className="price-sub">Standard package · $625 deposit / $625 on delivery</p>
                 <p className="gst-note">{COMPANY.gstNote}</p>
                 <ul className="pass-list">
                   <li>The same capability statement rebuild after the first 3 Founding Client Offer places.</li>
-                  <li>The complimentary BidCheck AU assessment is not bundled by default in the $1,750 standard package.</li>
+                  <li>The complimentary BidCheck AU assessment is not bundled by default in the $1,250 standard package.</li>
                 </ul>
                 <div className="price-actions">
                   <a className="btn btn-dark btn-wide" href="#assessment" data-track-event="cta_start_statement" data-track-label="Start my capability statement">
@@ -499,14 +497,14 @@ export default async function Home() {
               <p className="eyebrow ochre">Kickoff</p>
               <h2>Start my capability statement</h2>
               <p className="section-copy light">
-                The first 3 clients start the Founding Client Offer with a $750 deposit. Thereafter the
-                standard package is $1,750. Delivery is 5–7 business days from complete inputs. Prefer a
-                low-pressure first step? Use the free readiness check, or the existing Free 10-Min Scope Check
-                form if you want a person to review a PDF or website.
+                Request a founding place to start an enquiry. Payment details are issued after a place is
+                reserved. The first 3 clients are the Founding Client Offer at $995 AUD flat, $497.50 deposit
+                and $497.50 on delivery. Thereafter the standard package is $1,250 AUD flat, $625 deposit and
+                $625 on delivery. Delivery is 5–7 business days from complete inputs.
               </p>
               <ul className="assessment-points">
                 <li>
-                  Founding Client Offer: $1,500 AUD, $750 deposit and $750 on final delivery. {COMPANY.gstNote}.
+                  Founding Client Offer: $995 AUD, $497.50 deposit and $497.50 on final delivery. {COMPANY.gstNote}.
                 </li>
                 <li>
                   Includes the 4–6 page PDF, editable master, 3–4 case studies, 1 revision round,
@@ -517,16 +515,14 @@ export default async function Home() {
                 <li>Direct fallback: {COMPANY.email}</li>
               </ul>
               <div className="hero-actions">
-                <a
+                <Link
                   className="btn btn-ochre"
-                  href={COMPANY.stripeFounding}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-track-event="cta_stripe_deposit"
-                  data-track-label="Pay the $750 deposit"
+                  href="/order"
+                  data-track-event="cta_start_statement"
+                  data-track-label="Request a founding place"
                 >
-                  Pay the $750 deposit
-                </a>
+                  Request a founding place
+                </Link>
                 <Link className="btn btn-ghost-light" href="/readiness-check" data-track-event="cta_free_scope_check" data-track-label="Free Capability Readiness Check">
                   Free readiness check
                 </Link>

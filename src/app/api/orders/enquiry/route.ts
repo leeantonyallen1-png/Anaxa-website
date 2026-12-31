@@ -36,7 +36,7 @@ export async function POST(request: Request) {
       ok: true,
       created: result.created,
       message:
-        "Thank you. Anaxa will review the enquiry. Payment links are only shown after a reserved place.",
+        "Thank you. Anaxa will review the enquiry. Payment details are issued after a place is reserved.",
     });
   } catch (error) {
     if (error instanceof WorkflowError) return json({ ok: false, error: error.message }, error.status);

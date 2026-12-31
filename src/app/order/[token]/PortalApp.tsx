@@ -5,6 +5,12 @@ import { CHECKLIST_SECTIONS, FACT_SECTIONS, formatStatusHeading } from "@/lib/or
 import { emptyEvidence, emptyProject } from "@/lib/orders/evidence";
 import type { EvidencePack } from "@/lib/orders/types";
 
+function formatPortalAud(amount: number | null): string {
+  if (amount == null) return "";
+  const fraction = Number.isInteger(amount) ? 0 : 2;
+  return `$${amount.toLocaleString("en-AU", { minimumFractionDigits: fraction, maximumFractionDigits: 2 })}`;
+}
+
 type PortalPayload = {
   ok: boolean;
   error?: string;
@@ -18,6 +24,7 @@ type PortalPayload = {
     evidence: EvidencePack;
     revision_count: number;
     revisions_included: number;
+    customer_approved_at: string | null;
     live_slug: string | null;
     hosting_end_label: string | null;
     verified_as_at_label: string | null;
@@ -25,11 +32,12 @@ type PortalPayload = {
   };
   payment: {
     visible: boolean;
+    links_enabled: boolean;
+    held_message: string | null;
     deposit_aud: number | null;
     balance_aud: number | null;
     total_aud: number | null;
     deposit_link: string | null;
-    full_link: string | null;
     balance_link: string | null;
     balance_fallback: string | null;
     payment_copy: string | null;
@@ -188,38 +196,31 @@ export function PortalApp({ token }: { token: string }) {
             <p>
               {payment.payment_copy} {order.pricing_tier === "founding" ? `${payment.gst_note}.` : ""}
             </p>
-            {!payment.deposit_paid_at && payment.deposit_link ? (
+            {payment.held_message ? <p>{payment.held_message}</p> : null}
+            {payment.links_enabled && !payment.deposit_paid_at && payment.deposit_link ? (
               <p>
                 <a className="btn btn-ochre" href={payment.deposit_link} target="_blank" rel="noreferrer">
-                  Pay the ${payment.deposit_aud} deposit
+                  Pay the {formatPortalAud(payment.deposit_aud)} deposit
                 </a>
               </p>
             ) : null}
-            {!payment.deposit_paid_at && payment.full_link ? (
-              <p>
-                <a className="btn btn-dark" href={payment.full_link} target="_blank" rel="noreferrer">
-                  Pay $1,500 in full
-                </a>
-              </p>
-            ) : null}
-            {payment.deposit_paid_at && !payment.balance_paid_at && order.pricing_tier === "founding" && order.status === "awaiting_balance" ? (
+            {payment.links_enabled && payment.deposit_paid_at && !payment.balance_paid_at && (order.status === "awaiting_balance" || order.customer_approved_at) ? (
               payment.balance_link ? (
                 <p>
                   <a className="btn btn-ochre" href={payment.balance_link} target="_blank" rel="noreferrer">
-                    Pay the ${payment.balance_aud} balance
+                    Pay the {formatPortalAud(payment.balance_aud)} balance
                   </a>
                 </p>
-              ) : (
+              ) : payment.balance_fallback ? (
                 <p className="muted">{payment.balance_fallback}</p>
-              )
+              ) : null
             ) : null}
-            {order.pricing_tier === "founding" && payment.deposit_paid_at ? <p>Deposit recorded.</p> : null}
-            {order.pricing_tier === "founding" && payment.balance_paid_at ? <p>Balance recorded.</p> : null}
-            {order.pricing_tier === "standard" && payment.deposit_paid_at ? <p>Payment recorded.</p> : null}
+            {payment.deposit_paid_at ? <p>Deposit recorded.</p> : null}
+            {payment.balance_paid_at ? <p>Balance recorded.</p> : null}
           </section>
         ) : (
           <section className="portal-card">
-            <p>Payment links appear only after Anaxa reserves a place.</p>
+            <p>Payment details are issued after a place is reserved.</p>
           </section>
         )}
 

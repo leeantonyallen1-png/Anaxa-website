@@ -190,6 +190,9 @@ export async function reserveOrder(
     if (!FOUNDING_SLOTS.includes(slot as FoundingSlot)) {
       throw new WorkflowError("Founding slot must be FC-01, FC-02 or FC-03.");
     }
+    if (taken.length >= 3 && order.founding_slot !== slot) {
+      throw new WorkflowError("All three founding places are reserved.");
+    }
     if (taken.includes(slot as FoundingSlot) && order.founding_slot !== slot) {
       throw new WorkflowError(`${slot} is already reserved.`);
     }
@@ -199,7 +202,14 @@ export async function reserveOrder(
     throw new WorkflowError("Reserve a founding slot FC-01–FC-03 while founding places remain, or wait until all 3 are taken for the standard flow.");
   }
 
-  const cents = centsForTier(tier);
+  const agreedPrice = order.deposit_cents != null && order.pricing_tier != null;
+  const cents = agreedPrice
+    ? { deposit: order.deposit_cents as number, balance: order.balance_cents ?? 0 }
+    : centsForTier(tier);
+  if (agreedPrice) {
+    tier = order.pricing_tier as "founding" | "standard";
+    foundingSlot = order.founding_slot;
+  }
   const requireStandard = await getSetting<boolean>("require_human_review_standard", true);
   const token = await issuePortalToken(orderId);
   const updated = await touchOrder(orderId, {
@@ -469,11 +479,11 @@ export async function deliverOrder(
 ): Promise<OrderRecord> {
   const order = await getOrder(orderId);
   if (!order) throw new WorkflowError("Order not found", 404);
-  if (order.pricing_tier === "founding" && !order.balance_paid_at) {
-    throw new WorkflowError("Mark the founding balance paid before delivery.");
+  if ((order.balance_cents ?? 0) > 0 && !order.balance_paid_at) {
+    throw new WorkflowError("Mark the balance paid before delivery.");
   }
-  if (order.pricing_tier === "standard" && !order.deposit_paid_at) {
-    throw new WorkflowError("Mark the standard $1,750 payment before delivery.");
+  if ((order.balance_cents ?? 0) === 0 && !order.deposit_paid_at) {
+    throw new WorkflowError("Mark the agreed payment before delivery.");
   }
   if (!order.customer_approved_at) throw new WorkflowError("Customer approval is required before delivery.");
   const slug = input.live_slug.trim().toLowerCase().replace(/[^a-z0-9-]/g, "-").replace(/-+/g, "-");

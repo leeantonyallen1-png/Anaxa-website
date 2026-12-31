@@ -281,7 +281,7 @@ export function LiveCompanion() {
             <Logo tone="light" />
             <p>
               Want a Living Capability Statement like this for your WA business? Built by Anaxa —
-              Founding Client Offer $1,500 for the first 3 clients. This Redbank page is a fictional
+              Founding Client Offer $995 for the first 3 clients. This Redbank page is a fictional
               demo, not a verified client case study.
             </p>
             <p className="gst-note">{COMPANY.gstNote}</p>

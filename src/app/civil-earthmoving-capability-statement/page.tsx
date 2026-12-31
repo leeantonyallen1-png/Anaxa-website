@@ -120,7 +120,7 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               </p>
               <p className="seo-hero-note">
                 Fixed-price civil capability statements for WA subcontractors, built in Perth. Founding
-                Client Offer $1,500 for the first 3 clients. No GST charged.
+                Client Offer $995 for the first 3 clients. No GST charged.
               </p>
             </div>
             <aside className="hero-preview">
@@ -405,9 +405,9 @@ export default function CivilEarthmovingCapabilityStatementPage() {
                 <tbody>
                   <tr>
                     <th scope="row">Founding Client Offer (first 3 clients)</th>
-                    <td data-label="Price">$1,500</td>
+                    <td data-label="Price">$995</td>
                     <td data-label="What's included">
-                      $750 deposit to start, $750 on final delivery. 20-minute discovery interview
+                      Payment details are issued after a place is reserved. $497.50 deposit and $497.50 on final delivery. 20-minute discovery interview
                       and credential review, full 4–6 page capability statement PDF, editable
                       master, 3–4 evidence-backed case studies, 1 revision round, Tender-Readiness
                       Gap Checklist, 12 months hosted Living Capability Statement page.{" "}
@@ -416,11 +416,11 @@ export default function CivilEarthmovingCapabilityStatementPage() {
                   </tr>
                   <tr>
                     <th scope="row">Standard package</th>
-                    <td data-label="Price">$1,750</td>
+                    <td data-label="Price">$1,250</td>
                     <td data-label="What's included">
                       The same fixed-price rebuild after the first 3 Founding Client Offer places.
-                      The complimentary BidCheck AU assessment is not bundled by default in the
-                      $1,750 standard package.
+                      $625 deposit and $625 on final delivery. The complimentary BidCheck AU assessment is not bundled by default in the
+                      $1,250 standard package.
                     </td>
                   </tr>
                   <tr>
@@ -500,7 +500,7 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               <h2>Start my capability statement</h2>
             </div>
             <p className="section-copy light">
-              The first 3 clients start with a $750 Founding Client Offer deposit. Prefer a
+              Request a founding place to start an enquiry. Payment details are issued after a place is reserved. Prefer a
               low-pressure first step? Send your current capability statement or website for a Free
               10-Min Scope Check. Within 2 business days you&apos;ll get a 1-page scorecard with 3
               concrete shortcomings and 1 commercial improvement, written from the buyer&apos;s side.

@@ -6,6 +6,7 @@ import { hasOpsSession } from "@/lib/orders/ops-auth";
 import { listMessages, listOrders } from "@/lib/orders/store";
 import { foundingSlotsTaken } from "@/lib/orders/workflow";
 import { loadMetrics } from "@/lib/orders/metrics";
+import { unresolvedLaunchControls } from "@/lib/orders/payment-links";
 import { OpsCreateForm } from "./OpsCreateForm";
 
 export const dynamic = "force-dynamic";
@@ -35,6 +36,16 @@ export default async function OpsHomePage() {
         </div>
       </header>
       <main className="ops-wrap portal-main">
+        {unresolvedLaunchControls().length > 0 ? (
+          <div className="demo-banner">
+            <p>Launch controls still unresolved:</p>
+            <ul>
+              {unresolvedLaunchControls().map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
         <section className="portal-card">
           <h1>Last 7 days</h1>
           <div className="metrics-grid">

@@ -233,13 +233,14 @@ export type DetectedIssue = {
 
 export type PaymentView = {
   visible: boolean;
+  links_enabled: boolean;
+  held_message: string | null;
   tier: PricingTier | null;
   founding_slot: FoundingSlot | null;
   deposit_aud: number | null;
   balance_aud: number | null;
   total_aud: number | null;
   deposit_link: string | null;
-  full_link: string | null;
   balance_link: string | null;
   balance_fallback: string | null;
   payment_copy: string | null;
