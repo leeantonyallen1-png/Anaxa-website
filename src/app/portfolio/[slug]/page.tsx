@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const portfolio = await loadPortfolio(slug);
   if (!portfolio) return { title: "Portfolio | Anaxa" };
   const title = `${portfolio.companyName} capability statement | Anaxa portfolio`;
-  const description = `${portfolio.fictionalNotice}. ${portfolio.tagline}`;
+  const description = `${portfolio.fictionalNotice}. ${portfolio.tagline}${portfolio.taglineSub ? ` ${portfolio.taglineSub}` : ""}`;
   return {
     title,
     description,

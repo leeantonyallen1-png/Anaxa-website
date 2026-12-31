@@ -80,6 +80,7 @@ export type PortfolioContent = {
   identity?: string;
   sectorKey: string;
   tagline: string;
+  taglineSub?: string;
   fictionalNotice: string;
   verifiedAsAt: string;
   brand: PortfolioBrand;
@@ -204,6 +205,7 @@ export function parsePortfolioContent(raw: unknown): PortfolioContent {
     identity: typeof raw.identity === "string" ? raw.identity : undefined,
     sectorKey: asString(raw.sectorKey, "sectorKey"),
     tagline: asString(raw.tagline, "tagline"),
+    taglineSub: typeof raw.taglineSub === "string" ? raw.taglineSub : undefined,
     fictionalNotice: asString(raw.fictionalNotice, "fictionalNotice"),
     verifiedAsAt: asString(raw.verifiedAsAt, "verifiedAsAt"),
     brand: {

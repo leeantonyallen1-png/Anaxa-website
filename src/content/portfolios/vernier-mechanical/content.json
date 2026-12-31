@@ -3,7 +3,7 @@
   "companyName": "Vernier Mechanical & Shutdowns Pty Ltd",
   "shortName": "Vernier",
   "sectorKey": "industrial-maintenance",
-  "tagline": "Precision Mechanical Turnarounds. Zero Unplanned Overruns.",
+  "tagline": "Precision mechanical turnarounds for fixed-window plant outages.",
   "fictionalNotice": "Fictional illustrative deliverable — no real client data",
   "verifiedAsAt": "31 Dec 2026",
   "identity": "vernier",
@@ -22,7 +22,7 @@
     "photoStyle": "Cool-toned technical industrial photography — real licensed photographs on the cover (tall crop) and page 2 (bolted flanges), retained illustrative photographs on pages 4 and 5, on crisp white paper, with no floating badges or boxed frames (all imagery labelled illustrative).",
     "tone": "Engineered, schedule-disciplined, calm and procurement-direct — written for WA maintenance superintendents, shutdown managers, reliability engineers and contracts teams."
   },
-  "overview": "Vernier Mechanical & Shutdowns Pty Ltd is a Western Australian mechanical maintenance and planned-shutdown contractor operating from a 1,400 m² overhaul and spool-fabrication bay in Henderson WA. By pre-fabricating, trial-fitting and hydrotesting pipe spools off site before the plant comes down, our 38 permanent trades scale cleanly to 95+ personnel inside 72–168 hour windows across WA alumina refineries, Goldfields mineral plants, Pilbara utility terminals and Kwinana industrial water facilities.",
+  "overview": "Vernier operates from a 1,400 m² overhaul and spool-fabrication bay in Henderson WA so fabrication, trial-fitting and hydrotesting happen off site before the plant comes down. Inside 72–168 hour windows, our 38 permanent trades scale to 95+ personnel from a 62-person VOC-current casual pool. Serving WA alumina refineries, Goldfields mineral plants, Pilbara utility terminals and Kwinana industrial water facilities.",
   "capabilities": [
     "Planned Shutdowns & Turnaround Execution: Critical-path mechanical workpack execution across 72–168 hour plant windows with 24/7 day/night shift handover, Primavera P6 / SAP PM progress tracking and structured punchlist closeout.",
     "Mechanical Fitting & Rotating Equipment: Strip, inspect, overhaul and recommissioning of multistage centrifugal pumps, slurry pumps, clarifier drives, agitators, gearboxes and heat-exchanger tube bundles.",
@@ -38,7 +38,7 @@
     {
       "name": "Priya Subramanian",
       "role": "Principal Shutdown Planner",
-      "note": "13 years in alumina refinery & mineral processing turnaround planning · B.Eng (Mechanical); Primavera P6 & SAP PM Workpack Lead; Critical-Path Schedule Risk & Earned-Value Reporting"
+      "note": "13 years alumina refinery & mineral processing turnaround planning · B.Eng (Mechanical); Primavera P6 & SAP PM Workpack Lead; Critical-Path & Earned-Value Reporting"
     },
     {
       "name": "Darren Kowalski",
@@ -84,9 +84,9 @@
       "dates": "Aug 2026 (120-hour window)",
       "scope": "Critical-path overhaul of primary clarifier drive gearbox, replacement of 6 heavy-duty slurry pumps, and in-situ refurbishment of 14 digestor isolation valves under confined-space and full group-LOTO controls.",
       "outcomes": [
-        "Handed back 4.5 hours ahead of the 120-hour critical-path shutdown window",
-        "18 pressure-retaining flanged joints hydrotested to 1.5× design pressure — 0 leaks at startup",
-        "Zero LTI and zero permit breaches across 5,280 shutdown exposure hours"
+        "Handed back 4.5 hours ahead of the 120-hour window",
+        "All 18 pressure-retaining flanged joints passed hydrostatic testing to 1.5× design pressure with no leaks at startup",
+        "5,280 shutdown exposure hours with no LTIs and no permit breaches"
       ]
     },
     {
@@ -97,9 +97,9 @@
       "dates": "May 2026 (96-hour window)",
       "scope": "Workshop pre-fabrication in Henderson of 34 DN150–DN400 carbon-steel and duplex process spools, heavy-rigging removal of corroded pipe runs, field tie-ins, NDE weld inspection and return-to-service.",
       "outcomes": [
-        "100% first-pass NDE acceptance across 62 field welds (RT/UT verified)",
-        "All 34 spools pre-trialled and tagged prior to site mobilisation — zero rework in window",
-        "0 LTI and 0 recordable injuries across 4,120 exposure hours"
+        "All 62 field welds passed RT/UT examination at first pass",
+        "None of the 34 spools needed rework inside the window",
+        "4,120 exposure hours with no lost-time or recordable injuries"
       ]
     },
     {
@@ -110,9 +110,9 @@
       "dates": "Feb 2026 (96-hour window)",
       "scope": "Engineered crane lift and hydraulic extraction of 3 shell-and-tube heat-exchanger bundles, high-pressure mechanical cleaning, tube-sheet inspection, re-gasketing and ASME PCC-1 controlled re-bolting.",
       "outcomes": [
-        "Completed 3 bundle pulls, inspections and re-installations inside the 96-hour isolation window",
-        "100% flange torque/tension QA certificates signed off prior to nitrogen purge & pressure test",
-        "Zero dropped-object or confined-space incidents across 3,840 exposure hours"
+        "All three bundle pulls, inspections and re-installations finished inside the 96-hour window",
+        "100% of flange QA certificates signed off before nitrogen purge and pressure testing",
+        "No dropped-object incidents and no confined-space breaches across 3,840 FIFO exposure hours"
       ]
     },
     {
@@ -123,9 +123,9 @@
       "dates": "Nov 2025 (72-hour staged outage)",
       "scope": "Strip, impeller balancing, mechanical seal replacement, laser shaft alignment and actuated valve train overhaul across 4 multistage high-pressure reverse-osmosis feed pumps.",
       "outcomes": [
-        "All 4 pump-motor trains laser-aligned to ±0.02 mm with documented commissioning reports",
-        "Operating vibration reduced from 5.8 mm/s to 1.1 mm/s RMS at post-outage run-in",
-        "Zero unplanned downtime in the 12 months following recommissioning"
+        "Laser-aligned every pump-motor train to ±0.02 mm with digital commissioning reports",
+        "Post-outage run-in cut vibration from 5.8 mm/s to 1.1 mm/s RMS",
+        "No unplanned downtime over the following 12 months"
       ]
     }
   ],
@@ -166,7 +166,7 @@
     "period": "FY24–FY26 (3-Year Cumulative)",
     "MTI": "1",
     "RWI": "1",
-    "note": "TRIFR = (LTI + MTI + RWI) × 1,000,000 / Total Exposure Hours"
+    "note": "Across 326,500 cumulative exposure hours (FY24–FY26), Vernier recorded 0 Lost Time Injuries, 1 Medical Treatment Injury (FY24) and 1 Restricted Work Injury (FY25), giving a 3-year cumulative TRIFR of 6.13 and a FY26 TRIFR of 0.00 across 121,500 hours. Formula: TRIFR = (LTI + MTI + RWI) × 1,000,000 ÷ Total Exposure Hours. Includes permanent core and casual shutdown personnel."
   },
   "evidence": [
     {
@@ -220,7 +220,7 @@
     }
   ],
   "contact": {
-    "desk": "Named shutdown superintendent & reliability engineer referees available upon shortlisted tender request (consent-verified).",
+    "desk": "Named shutdown superintendent and reliability engineer referees are available upon shortlisted tender request (consent-verified; no personal phone numbers published).",
     "email": "enquiries@verniermechanical.example.com.au",
     "phone": "(08) 5550 0301 (fictional)",
     "location": "Unit 4, 18 Sparks Road, Henderson WA 6166 (fictional)"
@@ -230,7 +230,7 @@
       "title": "From '0 LTIs' and 'fully insured' claims (before.pdf, page 3) to verifiable denominators & a clean procurement evidence schedule",
       "before": "The original 3-page document stated on page 3 (before.pdf): 'We maintain an excellent safety record with 0 LTIs'; 'Vernier Mechanical & Shutdowns Pty Ltd is fully insured for industrial maintenance and shutdown operations in Western Australia'; and 'We operate an internal HSEQ management system aligned with Australian industry standards'. It gave no exposure hours, no MTI/RWI disclosure, no policy limits or expiry dates, and no way to verify current compliance.",
       "after": "The rebuilt 6-page monograph presents a clean 3-year safety table (326,500 exposure hours across core and casual shutdown labour, 0 LTI, 1 MTI, 1 RWI, cumulative TRIFR 6.13, FY26 TRIFR 0.00), explicitly discloses that the internal HSEQ system is aligned to ISO 45001/9001 principles without claiming third-party certification, and places all four insurance policies ($20M PL, Statutory WA WC, $10M Contract Works, $4.5M Plant/Tooling) with exact DD MMM YYYY expiries and plain-text Document-Reviewed / Client-Supplied statuses in a single typographic register — backed by a discreet 19 mm scannable QR code to the live credentials page.",
-      "whyProcurementCares": "Contracts and HSE pre-qualification reviewers reject claims such as '0 LTIs' (before.pdf, page 3) if no exposure hours are given. They also cannot shortlist a contractor without verifiable policy limits and expiry dates. Putting an honest, scannable register on page 6 plus a live verification link cuts pre-qual back-and-forth from days to minutes."
+      "whyProcurementCares": "Contracts and HSE pre-qualification reviewers need exposure hours, policy limits and expiry dates. The page 6 register and live credentials link put those records where a reviewer can check them."
     },
     {
       "title": "From generic service bullets on 'planned and unplanned plant outages' (before.pdf, page 1) to four reconciled WA outage case studies with engineering tolerances",
@@ -278,5 +278,6 @@
   "photoCredits": "# Photography Credits & Licensing — Vernier Mechanical & Shutdowns (Fictional Demo)\n\nAll photographs in this portfolio are used as **illustrative photography**. The licensed photographs do not depict Vernier personnel, Vernier projects or a Vernier site, and imply no endorsement.\n\n## Real photographs added in round 2\n\n### cover-process-plant-pexels.jpg — page 1 (cover)\n- **Subject:** Steel process plant structures, pipes and platforms against a blue sky.\n- **Photographer:** Robert So\n- **Source:** Pexels, \"Metal Pipes and Reservoirs of a Factory\" — https://www.pexels.com/photo/metal-pipes-and-reservoirs-of-a-factory-18468459/\n- **Download:** https://images.pexels.com/photos/18468459/pexels-photo-18468459.jpeg\n- **Licence:** Pexels License — https://www.pexels.com/license/ (free use and modification; attribution not required)\n- **Changes:** Cropped to a vertical panel and resized from the 5831 × 4000 px original to 926 × 3200 px. Printed at 86 × 297 mm, approximately 274 ppi.\n\n### bolted-flanges-wikimedia.jpg — page 2\n- **Subject:** Bolted flanges on an industrial pipe spool, with numbered bolt-tightening markers.\n- **Photographer:** Budakim\n- **Source:** Wikimedia Commons, \"File:Flanş Bağlantısı.jpg\" — https://commons.wikimedia.org/wiki/File:Flan%C5%9F_Ba%C4%9Flant%C4%B1s%C4%B1.jpg\n- **Licence:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0/\n- **Changes:** Cropped and metadata removed. The cropped photograph remains under CC BY-SA 4.0. Printed at 112 × 40 mm, approximately 301 ppi.\n- **Attribution:** Linked credit printed on page 6 of after.pdf.\n\n## AI-generated illustrative photographs retained from earlier versions\n\nGenerated on 31 Dec 2026 using Grok Bot image generation for this fictional Anaxa demonstration.\n\n- pump-laser-alignment.jpg — page 4.\n- workshop-pipe-spools.jpg — page 5.\n- hero-plant-shutdown.jpg — no longer used in after.pdf; replaced by the Pexels cover photograph.\n- flange-torque-work.jpg — no longer used in after.pdf; replaced by the Wikimedia Commons flange photograph.\n\nRetrieved 31 Dec 2026.\n",
   "liveUrl": "https://anaxabids.com.au/live/vernier-mechanical",
   "abn": "ABN 00 000 000 003 (fictional)",
-  "acn": "ACN 000 000 003 (fictional)"
+  "acn": "ACN 000 000 003 (fictional)",
+  "taglineSub": "Western Australian process-plant mechanical & shutdown contractor"
 }

@@ -51,17 +51,36 @@ export function LivingPortfolio({ portfolio }: { portfolio: PortfolioContent }) 
       </div>
 
       <section className="living-hero">
-        <div className="wrap">
-          <Wordmark portfolio={portfolio} />
-          <p className="living-kicker">Fictional demonstration · {portfolio.companyName}</p>
-          <h1>{portfolio.tagline}</h1>
-          <p className="living-overview">{portfolio.overview}</p>
-          {portfolio.abn || portfolio.acn ? (
-            <p className="living-ids">
-              {portfolio.abn}
-              {portfolio.abn && portfolio.acn ? " · " : ""}
-              {portfolio.acn}
-            </p>
+        <div className={`wrap${identity === "banded" ? " living-hero-split" : ""}`}>
+          <div>
+            <Wordmark portfolio={portfolio} />
+            <p className="living-kicker">Fictional demonstration · {portfolio.companyName}</p>
+            <h1>{portfolio.tagline}</h1>
+            {portfolio.taglineSub ? <p className="living-subline">{portfolio.taglineSub}</p> : null}
+            <p className="living-overview">{portfolio.overview}</p>
+            {portfolio.abn || portfolio.acn ? (
+              <p className="living-ids">
+                {portfolio.abn}
+                {portfolio.abn && portfolio.acn ? " · " : ""}
+                {portfolio.acn}
+              </p>
+            ) : null}
+          </div>
+          {identity === "banded" ? (
+            <figure className="living-hero-cover">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/portfolios/banded-ridge-mining/photos/cover-wa-openpit.jpg"
+                alt="Illustrative WA open-pit photography used on the Banded Ridge cover"
+              />
+              <figcaption>
+                Illustrative WA open-pit photography (Wikimedia Commons,{" "}
+                <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noreferrer">
+                  CC BY-SA 4.0
+                </a>
+                , Alexey V. Kurochkin) — no real client site depicted.
+              </figcaption>
+            </figure>
           ) : null}
         </div>
       </section>

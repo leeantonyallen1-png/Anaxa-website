@@ -55,6 +55,7 @@ export default async function PortfolioIndexPage() {
                   <p className="eyebrow">{sectorLabel(item.sectorKey)}</p>
                   <h2>{item.companyName}</h2>
                   <p className="section-copy">{item.tagline}</p>
+                  {item.taglineSub ? <p className="section-copy">{item.taglineSub}</p> : null}
                   <p className="gst-note">{item.fictionalNotice}. Fictional demonstration — no implied endorsement.</p>
                   <div className="editorial-spreads">
                     <figure>

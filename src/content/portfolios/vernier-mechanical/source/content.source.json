@@ -5,7 +5,7 @@
   "sectorLabel": "Industrial Maintenance & Shutdown Specialist",
   "abn": "ABN 00 000 000 003 (fictional)",
   "acn": "ACN 000 000 003 (fictional)",
-  "tagline": "Precision Mechanical Turnarounds. Zero Unplanned Overruns.",
+  "tagline": "Precision mechanical turnarounds for fixed-window plant outages.",
   "fictionalNotice": "Fictional illustrative deliverable — no real client data",
   "verifiedAsAt": "31 Dec 2026",
   "liveUrl": "https://anaxabids.com.au/live/vernier-mechanical",
@@ -253,7 +253,7 @@
       "outcomes": [
         "All 4 pump-motor trains laser-aligned to ±0.02 mm with documented commissioning reports",
         "Operating vibration reduced from 5.8 mm/s to 1.1 mm/s RMS at post-outage run-in",
-        "Zero unplanned downtime in the 12 months following recommissioning"
+        "no unplanned downtime over the following 12 months"
       ]
     }
   ],
