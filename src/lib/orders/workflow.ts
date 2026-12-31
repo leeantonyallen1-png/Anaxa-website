@@ -5,7 +5,8 @@ import { addCalendarMonths, toIsoDate } from "./dates";
 import { checklistProgress, mergeEvidence } from "./evidence";
 import { runEvidenceChecks } from "./checks";
 import { centsForTier, paymentView } from "./pricing";
-import { findReadinessByEmail } from "./readiness";
+import { findReadinessByEmail, findReadinessById } from "./readiness";
+import type { AttributionFields } from "@/lib/attribution";
 import {
   queueDeclineDraft,
   queueDelivery,
@@ -18,6 +19,7 @@ import {
 } from "./reminders";
 import { scoreFit } from "./scoring";
 import {
+  columnExists,
   findOpenOrderByEmail,
   getOrder,
   getSetting,
@@ -72,6 +74,7 @@ export async function createEnquiry(input: {
   is_demo?: boolean;
   unusual_requirements?: string | null;
   actor?: Actor;
+  attribution?: AttributionFields;
 }): Promise<{ order: OrderRecord; portal_token: string | null; created: boolean }> {
   const email = input.email.trim().toLowerCase();
   const existing = await findOpenOrderByEmail(email);
@@ -82,9 +85,28 @@ export async function createEnquiry(input: {
     return { order: existing, portal_token: null, created: false };
   }
 
-  const readiness = await findReadinessByEmail(email);
+  const readiness =
+    (input.attribution?.readiness_check_id
+      ? await findReadinessById(input.attribution.readiness_check_id)
+      : null) ?? (await findReadinessByEmail(email));
+  const attribution = {
+    utm_source: input.attribution?.utm_source || readiness?.utm_source || null,
+    utm_medium: input.attribution?.utm_medium || readiness?.utm_medium || null,
+    utm_campaign: input.attribution?.utm_campaign || readiness?.utm_campaign || null,
+    utm_content: input.attribution?.utm_content || readiness?.utm_content || null,
+    readiness_check_id: input.attribution?.readiness_check_id || readiness?.ref || null,
+  };
+  const hasAttribution = await columnExists("orders", "utm_source");
   const rows = await sql<Record<string, unknown>>(
-    `insert into orders (
+    hasAttribution
+      ? `insert into orders (
+      status, source, is_demo, contact_name, email, phone, company_name, trade_sector, wa_location,
+      website_url, intake_note, has_existing_materials, assessment_request_id, readiness_ref,
+      unusual_requirements, evidence, utm_source, utm_medium, utm_campaign, utm_content, readiness_check_id
+    ) values (
+      'enquiry', $1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, '{}'::jsonb, $15, $16, $17, $18, $19
+    ) returning *`
+      : `insert into orders (
       status, source, is_demo, contact_name, email, phone, company_name, trade_sector, wa_location,
       website_url, intake_note, has_existing_materials, assessment_request_id, readiness_ref,
       unusual_requirements, evidence
@@ -104,8 +126,17 @@ export async function createEnquiry(input: {
       input.intake_note || readiness?.intake_note || null,
       input.has_existing_materials ?? null,
       input.assessment_request_id || null,
-      readiness?.ref ?? null,
+      attribution.readiness_check_id,
       input.unusual_requirements || null,
+      ...(hasAttribution
+        ? [
+            attribution.utm_source,
+            attribution.utm_medium,
+            attribution.utm_campaign,
+            attribution.utm_content,
+            attribution.readiness_check_id,
+          ]
+        : []),
     ],
   );
   const order = (await getOrder(String(rows[0].id)))!;

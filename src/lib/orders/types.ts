@@ -132,6 +132,11 @@ export type OrderRecord = {
   has_existing_materials: boolean | null;
   assessment_request_id: string | null;
   readiness_ref: string | null;
+  readiness_check_id: string | null;
+  utm_source: string | null;
+  utm_medium: string | null;
+  utm_campaign: string | null;
+  utm_content: string | null;
   fit_score: number | null;
   fit_band: FitBand | null;
   fit_reasons: FitReason[];

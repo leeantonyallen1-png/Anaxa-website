@@ -8,6 +8,10 @@ export type ReadinessLink = {
   wa_location: string | null;
   company_name: string | null;
   intake_note: string | null;
+  utm_source: string | null;
+  utm_medium: string | null;
+  utm_campaign: string | null;
+  utm_content: string | null;
 };
 
 const CANDIDATE_TABLES = [
@@ -56,7 +60,33 @@ export async function findReadinessByEmail(email: string): Promise<ReadinessLink
             ? JSON.stringify(row[noteCol])
             : null
         : null,
+      utm_source: (row.utm_source as string | null) ?? null,
+      utm_medium: (row.utm_medium as string | null) ?? null,
+      utm_campaign: (row.utm_campaign as string | null) ?? null,
+      utm_content: (row.utm_content as string | null) ?? null,
     };
   }
   return null;
+}
+
+export async function findReadinessById(id: string): Promise<ReadinessLink | null> {
+  if (!(await tableExists("readiness_checks"))) return null;
+  const rows = await sql<Record<string, unknown>>(
+    "select * from readiness_checks where id::text = $1 limit 1",
+    [id],
+  );
+  const row = rows[0];
+  if (!row) return null;
+  return {
+    table: "readiness_checks",
+    ref: String(row.id),
+    trade_sector: (row.sector as string | null) ?? null,
+    wa_location: null,
+    company_name: null,
+    intake_note: row.answers ? JSON.stringify(row.answers) : null,
+    utm_source: (row.utm_source as string | null) ?? null,
+    utm_medium: (row.utm_medium as string | null) ?? null,
+    utm_campaign: (row.utm_campaign as string | null) ?? null,
+    utm_content: (row.utm_content as string | null) ?? null,
+  };
 }

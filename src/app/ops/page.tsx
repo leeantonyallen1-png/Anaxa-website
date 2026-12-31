@@ -69,6 +69,37 @@ export default async function OpsHomePage() {
             </div>
           </div>
           <p className="muted">Founding slots taken: {slots.join(", ") || "none"}.</p>
+          <h2>Readiness completions by UTM</h2>
+          {metrics.readiness_by_utm.length === 0 ? (
+            <p className="muted">No customer readiness completions in this window.</p>
+          ) : (
+            <ul>
+              {metrics.readiness_by_utm.map((row) => (
+                <li key={`${row.utm_source}-${row.utm_campaign}-${row.utm_content}`}>
+                  {row.utm_source} · {row.utm_campaign} · {row.utm_content}: {row.count}
+                </li>
+              ))}
+            </ul>
+          )}
+          <h2>Enquiries by UTM</h2>
+          {metrics.enquiries_by_utm.length === 0 ? (
+            <p className="muted">No customer enquiries in this window.</p>
+          ) : (
+            <ul>
+              {metrics.enquiries_by_utm.map((row) => (
+                <li key={`enquiry-${row.utm_source}-${row.utm_campaign}-${row.utm_content}`}>
+                  {row.utm_source} · {row.utm_campaign} · {row.utm_content}: {row.count}
+                </li>
+              ))}
+            </ul>
+          )}
+          <p className="muted">
+            QA traffic ({metrics.qa_live_deploy.utm_source}) is excluded from the customer figures above:
+            {" "}
+            {metrics.qa_live_deploy.diagnostic_completions} readiness completions,{" "}
+            {metrics.qa_live_deploy.enquiries_by_utm.reduce((sum, row) => sum + row.count, 0)} enquiries,{" "}
+            {metrics.qa_live_deploy.page_views} page views.
+          </p>
         </section>
 
         <section className="portal-card">
@@ -89,6 +120,10 @@ export default async function OpsHomePage() {
                     <strong>{order.company_name || order.contact_name}</strong>
                     <div className="muted">
                       {order.founding_slot || order.pricing_tier || "unreserved"} · {order.fit_score ?? "—"} fit
+                    </div>
+                    <div className="muted">
+                      {order.utm_source || "no utm"} · {order.utm_campaign || "no campaign"}
+                      {order.readiness_check_id ? ` · readiness ${order.readiness_check_id}` : ""}
                     </div>
                     {order.is_demo ? <div>Fictional demo</div> : null}
                   </Link>

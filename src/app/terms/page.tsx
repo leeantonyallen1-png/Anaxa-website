@@ -35,8 +35,8 @@ export default function TermsPage() {
       <p>
         Paid work is a fixed-price capability statement rebuild unless we agree otherwise in writing. The
         current rates are $995 AUD for the Founding Client Offer (first 3 clients) and $1,250 AUD for the
-        standard package thereafter. {OFFER_TERMS.bidcheckFounding} {COMPANY.gstNote}. The Free 10-Min
-        Scope Check is buyer-side feedback, not a free redesign.
+        standard package thereafter. {OFFER_TERMS.bidcheckFounding} {COMPANY.gstNote}. The free
+        readiness check scores the statement you send with tenders. It is not a free redesign.
       </p>
       <p>
         The Founding Client Offer includes a full 4–6 page capability statement PDF plus editable master,

@@ -1,3 +1,4 @@
+import { parseAttribution } from "@/lib/attribution";
 import { clean, EMAIL_RE, json } from "@/lib/orders/http";
 import { createEnquiry, WorkflowError } from "@/lib/orders/workflow";
 
@@ -31,6 +32,7 @@ export async function POST(request: Request) {
       unusual_requirements: clean(body.unusual_requirements, 400) || null,
       source: body.source === "readiness" ? "readiness" : "direct",
       actor: "customer",
+      attribution: parseAttribution(body),
     });
     return json({
       ok: true,

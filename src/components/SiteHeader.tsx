@@ -30,7 +30,7 @@ export function SiteHeader() {
         </nav>
         <UtmLink
           className="btn btn-ochre header-cta"
-          href="/#assessment"
+          href="/order"
           data-track-event="cta_start_statement"
           data-track-label="Start my capability statement"
         >
@@ -57,7 +57,7 @@ export function SiteHeader() {
           ))}
           <UtmLink
             className="btn btn-ochre"
-            href="/#assessment"
+            href="/order"
             onClick={() => setOpen(false)}
             data-track-event="cta_start_statement"
             data-track-label="Start my capability statement"

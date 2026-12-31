@@ -99,6 +99,9 @@ export const ALLOWED_UPLOAD_TYPES: Record<string, string[]> = {
 
 export const FIT_SECTORS = [
   "Civil & Earthmoving",
+  "Mining services / remote site",
+  "Industrial maintenance / shutdowns",
+  "Trade contractor",
   "Electrical",
   "Fabrication & Engineering",
   "Plumbing & Mechanical",

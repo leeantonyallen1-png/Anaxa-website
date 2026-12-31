@@ -46,7 +46,7 @@ export type ReadinessResult = {
   score: number;
   band: "Needs work before screening" | "Partial — gaps a buyer will notice" | "Mostly ready — tighten the proof";
   weaknesses: WeaknessResult[];
-  recommendedSlug: string;
+  recommendedSlug: string | null;
 };
 
 const REQUIRED_SINGLE = [
@@ -452,14 +452,16 @@ export function scoreReadiness(answers: ReadinessAnswers): ReadinessResult {
   return { score, band, weaknesses, recommendedSlug };
 }
 
-export function recommendedPortfolioSlug(sector: string): string {
+export function recommendedPortfolioSlug(sector: string): string | null {
+  if (sector === "civil-earthworks") return "mardella-civil";
   if (sector === "mining-services") return "banded-ridge-mining";
   if (sector === "industrial-maintenance") return "vernier-mechanical";
-  return "mardella-civil";
+  return null;
 }
 
 export function recommendedPortfolioPath(sector: string): string {
-  return `/portfolio/${recommendedPortfolioSlug(sector)}`;
+  const slug = recommendedPortfolioSlug(sector);
+  return slug ? `/portfolio/${slug}` : "/portfolio";
 }
 
 export function readinessBandMeaning(band: ReadinessResult["band"]): string {

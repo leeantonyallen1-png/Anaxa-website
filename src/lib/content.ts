@@ -39,6 +39,9 @@ export const PRIVACY_RETENTION_NOTE =
 
 export const TRADE_SECTORS = [
   "Civil & Earthmoving",
+  "Mining services / remote site",
+  "Industrial maintenance / shutdowns",
+  "Trade contractor",
   "Electrical",
   "Fabrication & Engineering",
   "Plumbing & Mechanical",

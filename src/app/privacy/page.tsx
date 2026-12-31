@@ -41,7 +41,7 @@ export default function PrivacyPage() {
         <li>Your name and email address</li>
         <li>Optional company, trade, WA location and phone details</li>
         <li>
-          A website URL and/or capability statement PDF you upload for a Free 10-Min Scope Check, Founding
+          A website URL and/or capability statement PDF you upload for a readiness check, Founding
           Client Offer, or standard package
         </li>
         <li>
@@ -62,7 +62,7 @@ export default function PrivacyPage() {
 
       <h2>How we use it</h2>
       <ul>
-        <li>To complete a Free 10-Min Scope Check and reply to you</li>
+        <li>To complete a readiness check and, if you ask, reply to you</li>
         <li>
           To deliver a Founding Client Offer or standard-package capability statement, living page, or
           optional Always-Current Pass
