@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none">
+  <!-- Precision Vernier Caliper Mark -->
+  <rect x="0" y="4" width="48" height="48" rx="3" fill="#0F1C2E"/>
+  <!-- Outer datum frame -->
+  <path d="M9 12H15V34L24 43L33 34V12H39V36.5L24 50L9 36.5V12Z" fill="#FFFFFF" opacity="0.96"/>
+  <!-- Precision Vernier scale ticks in Signal Cyan -->
+  <rect x="19" y="12" width="10" height="2.2" fill="#0E7490"/>
+  <rect x="21" y="16.5" width="6" height="1.8" fill="#0E7490"/>
+  <rect x="19" y="21" width="10" height="2.2" fill="#0E7490"/>
+  <rect x="21" y="25.5" width="6" height="1.8" fill="#0E7490"/>
+  <rect x="22.8" y="30" width="2.4" height="7" fill="#D97706"/>
+  <!-- Wordmark -->
+  <text x="60" y="29" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="24" letter-spacing="0.06em" fill="#0F1C2E">VERNIER</text>
+  <text x="61" y="44" font-family="'IBM Plex Mono', monospace" font-weight="500" font-size="9.5" letter-spacing="0.14em" fill="#0E7490">MECHANICAL &amp; SHUTDOWNS</text>
+</svg>

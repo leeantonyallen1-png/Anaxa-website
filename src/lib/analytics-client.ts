@@ -8,6 +8,8 @@ export const PAGE_EVENT_TYPES = [
   "cta_pdf_download",
   "cta_copy_prequal",
   "assessment_submitted",
+  "diagnostic_started",
+  "diagnostic_completed",
 ] as const;
 
 export type PageEventType = (typeof PAGE_EVENT_TYPES)[number];

@@ -1,0 +1,383 @@
+{
+  "slug": "mardella-civil",
+  "companyName": "Mardella Civil & Earthworks Pty Ltd",
+  "shortName": "Mardella Civil",
+  "sectorKey": "civil",
+  "sectorLabel": "Civil Earthworks & Infrastructure",
+  "tagline": "Earthworks, subdivisions and civil infrastructure across Perth’s south-east and Peel.",
+  "fictionalNotice": "Fictional illustrative deliverable — no real client data",
+  "verifiedAsAt": "31 Dec 2026",
+  "liveUrl": "https://anaxabids.com.au/live/mardella-civil",
+  "abn": "ABN 00 000 000 101 (fictional)",
+  "acn": "ACN 000 000 101 (fictional)",
+  "foundedYear": 2016,
+  "serviceRegion": "South-East Metro Perth & Peel, WA (Byford, Mundijong, Armadale, Kwinana, Rockingham)",
+  "brand": {
+    "primary": "#1B2623",
+    "secondary": "#F1EDE4",
+    "accent": "#B55228",
+    "background": "#FAF8F4",
+    "surface": "#FAF8F4",
+    "mutedText": "#55625D",
+    "headingFont": "Newsreader",
+    "bodyFont": "IBM Plex Sans",
+    "logoSvgPath": "master/mardella-logo.svg",
+    "logoDarkSvgPath": "master/mardella-logo-light.svg",
+    "photoStyle": "Sunlit Western Australian daylight documentary photography — red-sand batters, cream limestone roadbase, GPS-guided yellow earthmoving plant, crisp Perth blue sky, zero visible branding. Presented in full-bleed and asymmetric editorial crops without text overlays or floating badges (illustrative photography).",
+    "tone": "Understated Western Australian architectural and civil-engineering authority — written for civil estimators, land developers, and local government procurement panels."
+  },
+  "overview": "Founded in 2016 and operating from our Mardella yard on South Western Highway, Mardella Civil & Earthworks delivers bulk earthworks, greenfield subdivisions, road pavements, and deep stormwater drainage across Perth’s south-east and Peel. Earthworks, pipelaying, and final-trim roadbase are self-performed by our 26 direct employees using 16 owned late-model machines fitted with 3D GNSS and UTS control, backed by NATA compaction verification and ADAC XML as-constructed handover.",
+  "capabilities": [
+    {
+      "code": "01",
+      "title": "Bulk & Detailed Earthworks",
+      "summary": "Cut-to-fill site shaping, engineered building pads to ±10 mm level tolerance, limestone batter construction, clearing, and moisture-conditioned compaction with first-time NATA density testing."
+    },
+    {
+      "code": "02",
+      "title": "Residential & Industrial Subdivisions",
+      "summary": "Turnkey greenfield stage civil works for 20–100 lot releases — lot benching, limestone retaining preparation, road boxing, service trenching coordination, and practical-completion handover packs."
+    },
+    {
+      "code": "03",
+      "title": "Roadworks, Pavements & Kerbing",
+      "summary": "RAV-rated industrial access roads, local government pavement renewals, crushed limestone sub-base and rock basecourse placement, 3D GPS final trim (≤ 4 mm tolerance), and extruded concrete kerbing."
+    },
+    {
+      "code": "04",
+      "title": "Stormwater, Sewer & Deep Drainage",
+      "summary": "DN300–DN900 reinforced concrete stormwater lines, precast box culverts, side-entry and junction pits, lined detention basins, subsoil drainage, and ADAC XML as-constructed survey pickup."
+    }
+  ],
+  "people": [
+    {
+      "name": "Callum Brennan",
+      "role": "Managing Director & Estimating Lead",
+      "experience": "19 years WA civil earthworks & subdivisions",
+      "tickets": [
+        "Cert IV Civil Construction Supervision (RII40720)",
+        "WA Construction White Card (CPCCWHS1001)",
+        "Main Roads WA BWTM Awareness"
+      ]
+    },
+    {
+      "name": "Tessa Kowalski",
+      "role": "Operations & Project Delivery Manager",
+      "experience": "14 years land development & LGA civil packages",
+      "tickets": [
+        "BEng (Civil)",
+        "Provide First Aid (HLTAID011)",
+        "WA WorkSafe WHS Officer Training"
+      ]
+    },
+    {
+      "name": "Dwayne Narkle",
+      "role": "Senior Civil Supervisor (Drainage & Roadworks)",
+      "experience": "16 years Perth subdivision & deep drainage",
+      "tickets": [
+        "Confined Space Entry (RIIWHS202E)",
+        "Trenching & Shoring (RIICCM210E)",
+        "High Risk Work Licence (DG, CN)",
+        "WA White Card"
+      ]
+    },
+    {
+      "name": "Hannah Whitfield",
+      "role": "HSEQ, Quality & Pre-Qualification Coordinator",
+      "experience": "9 years WA civil compliance & ITP systems",
+      "tickets": [
+        "Cert IV Work Health & Safety (BSB41419)",
+        "Internal Auditor Training (ISO 9001/45001/14001 alignment)",
+        "BYDA Utility Clearance Coordinator"
+      ]
+    }
+  ],
+  "workforce": {
+    "total": 26,
+    "note": "26 direct employees supported by vetted Perth-based asphalt, survey, and traffic management sub-trades.",
+    "breakdown": [
+      {
+        "category": "Project & Construction Management",
+        "count": 3
+      },
+      {
+        "category": "Site Supervision & HSEQ",
+        "count": 3
+      },
+      {
+        "category": "Plant Operators & Licensed Pipelayers",
+        "count": 14
+      },
+      {
+        "category": "HR / HC Tipper & Float Drivers",
+        "count": 4
+      },
+      {
+        "category": "Heavy Diesel Mechanic & Depot Logistics",
+        "count": 2
+      }
+    ]
+  },
+  "plant": [
+    {
+      "item": "30t Hydraulic Excavators",
+      "qty": 2,
+      "spec": "3D GNSS machine control, tilt hitch, mud/GP/trenching buckets"
+    },
+    {
+      "item": "14t–20t Hydraulic Excavators",
+      "qty": 3,
+      "spec": "Hydraulic rock breaker, compaction wheel, pipe-lifting certified"
+    },
+    {
+      "item": "14ft Motor Grader",
+      "qty": 1,
+      "spec": "3D GPS / UTS final-trim blade control (±4 mm pavement trim)"
+    },
+    {
+      "item": "16t Articulated Wheel Loaders",
+      "qty": 2,
+      "spec": "Loadrite payload scales, 3.2 m³ GP buckets, pallet forks"
+    },
+    {
+      "item": "12t Vibratory Rollers",
+      "qty": 2,
+      "spec": "1× smooth-drum, 1× padfoot with compaction meter"
+    },
+    {
+      "item": "8-Wheeler & Semi Tippers",
+      "qty": 3,
+      "spec": "PBS-compliant bulk haulage, electric tarps, reversing cameras"
+    },
+    {
+      "item": "13,000L Water Cart",
+      "qty": 1,
+      "spec": "Rear batter sprays, dribble bar, cannon for moisture conditioning"
+    },
+    {
+      "item": "Posi-Track Skid Steers",
+      "qty": 2,
+      "spec": "Laser-level grader box, trencher, sweeper broom"
+    }
+  ],
+  "competencies": [
+    "3D GNSS / UTS machine-control earthworks & final-trim grading",
+    "NATA-verified compaction testing & lot density sign-off (≥ 98% MMDD)",
+    "ADAC XML as-constructed civil & drainage survey handover",
+    "Deep trenching, shoring & confined-space stormwater installation",
+    "Live-traffic local government road & verge upgrades",
+    "BYDA utility clearance & non-destructive hydro-vac proving"
+  ],
+  "projects": [
+    {
+      "title": "Byford South Residential Subdivision — Stages 4 & 5",
+      "clientDescriptor": "Private residential land developer, South-East Metro Perth",
+      "location": "Byford, WA 6122",
+      "value": "$2.62M",
+      "valueNumeric": 2620000,
+      "dates": "Feb 2025 – Nov 2025",
+      "scope": "Bulk cut-to-fill earthworks (48,000 m³), 64 residential lots, 1,180 m of DN300–DN900 RCP stormwater drainage, limestone sub-base, extruded kerbing, and subsoil drainage.",
+      "outcomes": [
+        "100% first-time NATA lot compaction pass rate (≥ 98% MMDD)",
+        "Handed over 9 calendar days ahead of practical completion date",
+        "0 LTI across 14,620 site hours worked"
+      ],
+      "photo": "photos/completed-streetscape.jpg"
+    },
+    {
+      "title": "Mundijong Industrial Park — Heavy-Duty Access Road & Culvert",
+      "clientDescriptor": "Industrial estate developer, Serpentine-Jarrahdale corridor",
+      "location": "Mundijong, WA 6123",
+      "value": "$2.04M",
+      "valueNumeric": 2040000,
+      "dates": "Aug 2025 – Mar 2026",
+      "scope": "1.65 km RAV-rated pavement reconstruction, 300 mm crushed limestone sub-base + 150 mm rock basecourse, twin-cell precast box culvert crossing, and staged live-traffic construction.",
+      "outcomes": [
+        "≤ 4 mm final-trim surface tolerance across 13,200 m² via 3D GPS grader",
+        "0 utility strikes across 11 live underground service crossings",
+        "Delivered within 1.2% of lump-sum contract schedule"
+      ],
+      "photo": "photos/grader-roadbase.jpg"
+    },
+    {
+      "title": "Local Government Arterial Drainage & Streetscape Renewal",
+      "clientDescriptor": "Local government authority, South-East Metro Perth",
+      "location": "Armadale–Kelmscott corridor, WA 6111",
+      "value": "$1.78M",
+      "valueNumeric": 1780000,
+      "dates": "Jan 2026 – Jul 2026",
+      "scope": "Replacement of 840 m aged DN450–DN750 stormwater trunk line, 24 precast side-entry and junction pits, road-verge reinstatement, kerbing, and shared-path sub-base under residential traffic.",
+      "outcomes": [
+        "Maintained continuous driveway access across all 62 residential properties",
+        "0 environmental or sediment-runoff non-conformances through winter rains",
+        "100% ADAC XML as-constructed pickup lodged within 5 business days"
+      ],
+      "photo": "photos/stormwater-drainage.jpg"
+    },
+    {
+      "title": "Kwinana Bulk Earthworks Pad & Stormwater Detention Basin",
+      "clientDescriptor": "Tier 2 civil head contractor, Kwinana–Rockingham industrial strip",
+      "location": "Kwinana Beach, WA 6167",
+      "value": "$1.42M",
+      "valueNumeric": 1420000,
+      "dates": "May 2026 – Oct 2026",
+      "scope": "Site clearing, 34,500 m³ bulk earthworks, 2.4 ha engineered warehouse building pad, 4,200 m³ lined stormwater detention basin, and perimeter batter stabilisation.",
+      "outcomes": [
+        "2.4 ha engineered pad verified to ±10 mm across 100% of survey check grids",
+        "0 LTI and 0 MTI across 9,840 site hours worked",
+        "0 open non-conformance reports (NCRs) at practical completion"
+      ],
+      "photo": "photos/hero-subdivision.jpg"
+    }
+  ],
+  "insurances": [
+    {
+      "type": "Public & Products Liability",
+      "amount": "$20,000,000",
+      "insurerDescriptor": "APRA-regulated Australian insurer (fictional)",
+      "expiry": "30 Sep 2027",
+      "status": "Document-Reviewed",
+      "reference": "FICT-PL-2026-101"
+    },
+    {
+      "type": "WA Workers' Compensation",
+      "amount": "Statutory (WA)",
+      "insurerDescriptor": "WorkCover WA approved insurer (fictional)",
+      "expiry": "30 Jun 2027",
+      "status": "Document-Reviewed",
+      "reference": "FICT-WC-2026-102"
+    },
+    {
+      "type": "Contract Works & Plant / Equipment",
+      "amount": "$5,000,000 CW / $4,200,000 Fleet",
+      "insurerDescriptor": "Australian commercial plant underwriter (fictional)",
+      "expiry": "30 Sep 2027",
+      "status": "Document-Reviewed",
+      "reference": "FICT-CW-2026-103"
+    },
+    {
+      "type": "Commercial Motor Fleet (Third-Party Property)",
+      "amount": "$30,000,000",
+      "insurerDescriptor": "Australian commercial motor insurer (fictional)",
+      "expiry": "30 Sep 2027",
+      "status": "Document-Reviewed",
+      "reference": "FICT-CM-2026-104"
+    }
+  ],
+  "safety": {
+    "period": "01 Jan 2025 – 31 Dec 2026 (24-month rolling)",
+    "hoursWorked": 104800,
+    "LTI": 0,
+    "MTI": 1,
+    "RWI": 0,
+    "TRI": 1,
+    "LTIFR": 0,
+    "TRIFR": 9.5,
+    "utilityStrikes": 0,
+    "note": "1 MTI recorded Sep 2025 (minor hand laceration during pit formwork stripping; closed with corrective action). TRIFR calculated per 1,000,000 hours worked (1 / 104,800 × 1,000,000 = 9.54)."
+  },
+  "evidence": [
+    {
+      "item": "Public & Products Liability ($20M)",
+      "type": "Insurance Certificate of Currency",
+      "status": "Document-Reviewed",
+      "expiry": "30 Sep 2027",
+      "reference": "FICT-PL-2026-101"
+    },
+    {
+      "item": "WA Workers' Compensation (Statutory)",
+      "type": "Insurance Certificate of Currency",
+      "status": "Document-Reviewed",
+      "expiry": "30 Jun 2027",
+      "reference": "FICT-WC-2026-102"
+    },
+    {
+      "item": "Contract Works ($5M) & Plant ($4.2M)",
+      "type": "Insurance Certificate of Currency",
+      "status": "Document-Reviewed",
+      "expiry": "30 Sep 2027",
+      "reference": "FICT-CW-2026-103"
+    },
+    {
+      "item": "Commercial Motor Fleet ($30M TPPD)",
+      "type": "Insurance Certificate of Currency",
+      "status": "Document-Reviewed",
+      "expiry": "30 Sep 2027",
+      "reference": "FICT-CM-2026-104"
+    },
+    {
+      "item": "WA High-Risk Work & Plant VOC Register",
+      "type": "Workforce Competency Matrix",
+      "status": "Document-Reviewed",
+      "expiry": "31 Mar 2027",
+      "reference": "FICT-VOC-2026-107"
+    },
+    {
+      "item": "Internal HSEMS (ISO 45001 / 14001 aligned; non-certified)",
+      "type": "Management System Manual",
+      "status": "Client-Supplied",
+      "expiry": "15 Aug 2027",
+      "reference": "FICT-HSE-2026-105"
+    },
+    {
+      "item": "Project ITP, NATA Compaction & ADAC Survey Workflow (ISO 9001 aligned; non-certified)",
+      "type": "Quality System Procedure",
+      "status": "Client-Supplied",
+      "expiry": "15 Aug 2027",
+      "reference": "FICT-QMS-2026-106"
+    }
+  ],
+  "contact": {
+    "estimatingDesk": "Callum Brennan — Managing Director & Estimating Lead",
+    "email": "estimating@mardellacivil.example.com.au",
+    "phone": "(08) 5550 0140 (fictional)",
+    "mobile": "0491 570 142 (fictional)",
+    "depot": "Lot 14 South Western Highway, Mardella WA 6125 (fictional)",
+    "liveCredentialsUrl": "https://anaxabids.com.au/live/mardella-civil"
+  },
+  "improvements": [
+    {
+      "title": "Editorial Cover Clarity & Live Verification Without Clutter",
+      "before": "Original Page 1: Opened with \"ABOUT OUR COMPANY\", describing Mardella as \"a proud Western Australian civil construction and earthmoving contractor\" with \"a strong reputation for delivering quality, reliable, and cost-effective civil works\". It referred generally to its \"team of approximately 26 staff\" and \"modern fleet of machinery\", then listed four values under \"OUR VISION & VALUES\": \"Safety First\", \"Quality Workmanship\", \"Reliability & Integrity\" and \"Client Focus\". The page gave no project results, insurance limits or hours worked, and had no live verification link.",
+      "after": "Rebuilt Page 1 presents a calm, agency-grade architectural cover with unobstructed WA earthworks photography, a clear South-East Metro Perth & Peel positioning headline, a simple hairline-separated line of three key proof points (Est. 2016 · 26 staff & 16 owned units · $7.86M FY25–26 delivery & 0 LTI), and a discreet 18.5 mm scannable QR code + clickable link to the live credentials page — moving detailed insurance schedules to Page 6 where procurement expects them.",
+      "whyProcurementCares": "Local government and developer panels form their first impression in seconds: a clean, confident brochure cover with instant live-verification access signals a disciplined civil contractor without overwhelming the front page with a compliance dashboard."
+    },
+    {
+      "title": "Reconciled $7.86M Track Record With Varied Editorial Case Studies & Ledger",
+      "before": "Original Page 2: Listed five bullets under \"OUR SERVICES\": \"Bulk and detailed earthworks, site clearing, cut and fill, and pad preparation\"; \"Residential and industrial subdivision civil works\"; \"Road construction, limestone sub-base, final trim grading, and kerbing\"; \"Stormwater drainage, pipes, pits, culverts, and detention basins\"; \"General plant hire and bulk haulage support\". Under \"RECENT PROJECT EXPERIENCE\", a four-row table with the columns \"Project\", \"Location\" and \"Work Completed\" listed \"Residential Subdivision Works\" (Byford, WA), \"Industrial Access Road Upgrade\" (Mundijong, WA), \"Council Drainage & Streetscape\" (Armadale / Kelmscott) and \"Commercial Bulk Earthworks Pad\" (Kwinana, WA). The table gives no contract values, dates, earthworks volumes, compaction standards or handover outcomes. The section closes with \"Further project details and references are available upon request.\"",
+      "after": "Rebuilt Pages 3 and 4 dedicate two distinct editorial spreads to four reconciled FY25–26 case studies totalling $7.86M — pairing specific site constraints and outcomes (48,000 m³ cut-to-fill, 100% first-time NATA lot compaction ≥ 98% MMDD, ≤ 4 mm 3D GPS final-trim tolerance, 0 utility strikes across 11 crossings, 5-day ADAC XML lodgement) with a clean warm-stone reconciled project ledger.",
+      "whyProcurementCares": "Estimators and development managers shortlist on verifiable capacity, tolerance discipline, and title-handover speed. Reconciled dollar scale, NATA/ADAC evidence, and a scannable 4-row ledger let buyers verify $1.4M–$2.6M self-performance capability immediately."
+    },
+    {
+      "title": "Transparent Safety Denominators & Plain-Typographic Evidence Provenance",
+      "before": "Original Page 3: Stated \"Zero Harm Culture: Safety is our number one priority on every site.\", \"We operate internal safety, quality, and environmental systems aligned with ISO standards.\" and \"Fully Insured: Mardella Civil & Earthworks holds current Public Liability, Workers' Compensation, Contract Works, and Motor Fleet insurances.\" It added \"Certificates of currency can be emailed upon request.\" The page gave no hours worked, TRIFR calculation, insurance limits or expiry dates, and did not distinguish sighted insurance certificates from internal policies.",
+      "after": "Rebuilt Page 6 presents the full 24-month rolling safety denominator (104,800 hours worked, 0 LTI, 1 MTI, 9.5 TRIFR, 0 utility strikes) alongside a clean 7-row Compliance & Insurance Verification Schedule using plain typographic provenance (Document-Reviewed vs Client-Supplied) — explicitly stating internal HSEMS and QMS are aligned to ISO principles rather than third-party certified.",
+      "whyProcurementCares": "Procurement panels treat unsubstantiated 'zero harm' slogans and blurred ISO wording as audit red flags. Exact DD MMM YYYY expiries, transparent TRIFR maths, and honest provenance build immediate trust during tender evaluation."
+    }
+  ],
+  "files": {
+    "beforePdf": "before.pdf",
+    "afterPdf": "after.pdf",
+    "masterZip": "master.zip",
+    "masterHtml": "master/after-master.html",
+    "pagePngs": [
+      "pages/before-1.png",
+      "pages/before-2.png",
+      "pages/before-3.png",
+      "pages/after-1.png",
+      "pages/after-2.png",
+      "pages/after-3.png",
+      "pages/after-4.png",
+      "pages/after-5.png",
+      "pages/after-6.png"
+    ],
+    "phonePagePngs": [
+      "pages/phone-after-1.png",
+      "pages/phone-after-2.png",
+      "pages/phone-after-3.png",
+      "pages/phone-after-4.png",
+      "pages/phone-after-5.png",
+      "pages/phone-after-6.png"
+    ]
+  }
+}

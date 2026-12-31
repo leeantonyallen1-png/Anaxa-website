@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 export const SITE_URL = "https://anaxabids.com.au";
 export const OG_IMAGE_URL = "https://anaxabids.com.au/og.jpg";
 
-export const HOME_TITLE = "Anaxa | Capability Statements for WA Subcontractors";
+export const HOME_TITLE = "Would your capability statement get you shortlisted? | Anaxa";
 export const HOME_DESCRIPTION =
-  "Evidence-backed, always-ready capability statements for WA and Australian civil, earthmoving, trade, electrical, and engineering contractors. Perth. Founding Client Offer.";
+  "Evidence-backed capability statements for Australian trade, civil, mining-services and industrial subcontractors. Free readiness check, demo portfolios, Founding Client Offer.";
 
 export const OG_IMAGE = {
   url: OG_IMAGE_URL,

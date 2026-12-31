@@ -11,7 +11,7 @@ Public & Products Liability: $20,000,000 — Expires: 30 Sep 2027 [Document-Revi
 WA Workers Compensation: Statutory (WorkCover WA) — Expires: 30 Jun 2027 [Document-Reviewed]
 Plant & Equipment: $8,000,000 | Contract Works: $5,000,000 — Expires: 30 Sep 2027 [Document-Reviewed]
 Safety Record (FY24–FY26, 145,200 hrs): 0 LTIs (0.0 LTIFR) | 1 MTI (6.9 TRIFR) | 0 WorkSafe WA Notices [Client-Supplied]
-Track Record (2024–2026): 6 completed WA civil projects totalling $6.54M ex GST [Client-Supplied]
+Track Record (2024–2026): 6 completed WA civil projects totalling $6.54M [Client-Supplied]
 Depot: Welshpool WA
 Estimating Desk: tenders@redbankcivil.example.com.au | (08) 9000 0100
 ${PREQUAL_DISCLAIMER}`;

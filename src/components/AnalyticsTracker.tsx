@@ -14,6 +14,8 @@ const ALLOWED_EVENTS = new Set<string>([
   "cta_pdf_download",
   "cta_copy_prequal",
   "assessment_submitted",
+  "diagnostic_started",
+  "diagnostic_completed",
 ]);
 
 function AnalyticsTrackerInner() {

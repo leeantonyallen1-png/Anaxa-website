@@ -1,11 +1,12 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import { Logo } from "./Logo";
+import { UtmLink } from "./UtmLink";
 
 const LINKS = [
-  { href: "/#before-after", label: "Before & After" },
+  { href: "/readiness-check", label: "Readiness Check" },
+  { href: "/portfolio", label: "Portfolio" },
   { href: "/#how-it-works", label: "How It Works" },
   { href: "/#pricing", label: "Pricing" },
 ];
@@ -16,25 +17,25 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="wrap header-inner">
-        <Link className="logo-link" href="/" onClick={() => setOpen(false)}>
+        <UtmLink className="logo-link" href="/" onClick={() => setOpen(false)}>
           <Logo tone="dark" />
           <span className="sr-only">Anaxa home</span>
-        </Link>
+        </UtmLink>
         <nav className="nav-desktop" aria-label="Primary">
           {LINKS.map((link) => (
-            <Link key={link.href} href={link.href}>
+            <UtmLink key={link.href} href={link.href}>
               {link.label}
-            </Link>
+            </UtmLink>
           ))}
         </nav>
-        <Link
+        <UtmLink
           className="btn btn-ochre header-cta"
           href="/#assessment"
           data-track-event="cta_start_statement"
           data-track-label="Start my capability statement"
         >
           Start my capability statement
-        </Link>
+        </UtmLink>
         <button
           className="nav-toggle"
           type="button"
@@ -50,11 +51,11 @@ export function SiteHeader() {
       {open ? (
         <nav id="mobile-nav" className="nav-mobile" aria-label="Mobile">
           {LINKS.map((link) => (
-            <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>
+            <UtmLink key={link.href} href={link.href} onClick={() => setOpen(false)}>
               {link.label}
-            </Link>
+            </UtmLink>
           ))}
-          <Link
+          <UtmLink
             className="btn btn-ochre"
             href="/#assessment"
             onClick={() => setOpen(false)}
@@ -62,15 +63,15 @@ export function SiteHeader() {
             data-track-label="Start my capability statement"
           >
             Start my capability statement
-          </Link>
-          <Link
-            href="/#scope-check"
+          </UtmLink>
+          <UtmLink
+            href="/readiness-check"
             onClick={() => setOpen(false)}
             data-track-event="cta_free_scope_check"
-            data-track-label="Free 10-Min Scope Check"
+            data-track-label="Free Capability Readiness Check"
           >
-            Free 10-Min Scope Check
-          </Link>
+            Free readiness check
+          </UtmLink>
         </nav>
       ) : null}
     </header>
