@@ -1,0 +1,425 @@
+{
+  "slug": "vernier-mechanical",
+  "companyName": "Vernier Mechanical & Shutdowns Pty Ltd",
+  "sectorKey": "shutdown",
+  "sectorLabel": "Industrial Maintenance & Shutdown Specialist",
+  "abn": "ABN 00 000 000 003 (fictional)",
+  "acn": "ACN 000 000 003 (fictional)",
+  "tagline": "Precision Mechanical Turnarounds. Zero Unplanned Overruns.",
+  "fictionalNotice": "Fictional illustrative deliverable — no real client data",
+  "verifiedAsAt": "31 Dec 2026",
+  "liveUrl": "https://anaxabids.com.au/live/vernier-mechanical",
+  "brand": {
+    "primary": "#0F1C2E",
+    "secondary": "#2B3E55",
+    "accent": "#0E7490",
+    "signalAmber": "#D97706",
+    "background": "#F4F7FA",
+    "headingFont": "Space Grotesk",
+    "bodyFont": "IBM Plex Sans",
+    "monoFont": "IBM Plex Mono",
+    "logoSvgPath": "/workspace/anaxa-portfolios/shutdown/master/logo.svg",
+    "logoDarkSvgPath": "/workspace/anaxa-portfolios/shutdown/master/logo-dark.svg",
+    "photoStyle": "Cool-toned technical industrial documentary photography — crisp steel-blue facility lighting, sharp architectural framing of process piping, flanged joints, laser alignment and workshop spool fabrication.",
+    "tone": "Engineered, schedule-disciplined, tolerance-driven and procurement-direct — written for shutdown superintendents, reliability engineers and turnaround category managers."
+  },
+  "overview": "Vernier Mechanical & Shutdowns Pty Ltd is a Western Australian mechanical maintenance and planned-shutdown contractor operating from a 1,400 m² overhaul and spool-fabrication workshop in Henderson WA. We deliver critical-path mechanical turnarounds, pressure piping changeouts, rotating equipment overhauls, heavy rigging and permit-controlled confined-space execution for alumina refineries, mineral processing plants, gas-adjacent utility terminals and industrial water treatment facilities across WA.",
+  "capabilities": [
+    {
+      "code": "CAP-01",
+      "title": "Planned Shutdowns & Turnaround Execution",
+      "summary": "Critical-path mechanical workpack execution across 72–168 hour plant windows with 24/7 day/night shift handover, Primavera P6 / SAP PM progress tracking and structured punchlist closeout.",
+      "standards": [
+        "Primavera P6 & SAP PM workpack integration",
+        "T-12w to T+7d readiness gates",
+        "Day/night shift handover & critical-path tracking"
+      ]
+    },
+    {
+      "code": "CAP-02",
+      "title": "Mechanical Fitting & Rotating Equipment",
+      "summary": "Strip, inspect, overhaul and recommissioning of multistage centrifugal pumps, slurry pumps, clarifier drives, agitators, gearboxes and heat-exchanger tube bundles.",
+      "standards": [
+        "Laser shaft alignment to ±0.02 mm",
+        "ISO 10816 / ISO 20816 vibration verification",
+        "Controlled induction bearing fitment & run-in QA"
+      ]
+    },
+    {
+      "code": "CAP-03",
+      "title": "Process Piping, Flange Integrity & Hydrotesting",
+      "summary": "Off-site carbon-steel and duplex pipe spool pre-fabrication, in-window tie-ins, controlled hydraulic bolt torqueing/tensioning and NATA-traceable hydrostatic pressure testing.",
+      "standards": [
+        "AS 4041 pressure piping & AS/NZS 1554 welding",
+        "ASME PCC-1 flange joint integrity & bolt registers",
+        "Hydrotesting to 1.5× design pressure with chart records"
+      ]
+    },
+    {
+      "code": "CAP-04",
+      "title": "Heavy Rigging, Confined Space & Isolation Control",
+      "summary": "Engineered crane lift plans for bundle pulls and drive swaps, licensed confined-space entry/standby crews, gas-test atmosphere monitoring and strict LOTO / permit-to-work compliance.",
+      "standards": [
+        "HRWL RA/RI/DG rigging lifts up to 120 t",
+        "Confined Space (RIIWHS202E) & Gas Testing (MSMWHS217)",
+        "Personal & group LOTO / Permit Authority discipline"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Callum Kerr",
+      "role": "Operations & Turnaround Director",
+      "experience": "18 years in WA process-plant shutdowns & mechanical maintenance",
+      "tickets": [
+        "Cert III Mechanical Trade (Fitter/Machinist)",
+        "Dip. Project Management",
+        "Permit Authority & Isolation Officer",
+        "WA Construction White Card"
+      ]
+    },
+    {
+      "name": "Priya Subramanian",
+      "role": "Principal Shutdown Planner",
+      "experience": "13 years in alumina refinery & mineral processing turnaround planning",
+      "tickets": [
+        "B.Eng (Mechanical)",
+        "Primavera P6 & SAP PM Workpack Lead",
+        "Critical-Path Schedule Risk & Earned-Value Reporting"
+      ]
+    },
+    {
+      "name": "Darren Kowalski",
+      "role": "Mechanical & Rigging Superintendent",
+      "experience": "16 years leading peak-labour WA shutdown crews (up to 90 personnel)",
+      "tickets": [
+        "HRWL: RA (Advanced Rigging), RI, DG, EWP, CN",
+        "ASME PCC-1 Flange Management Supervisor",
+        "Confined Space Entry & Rescue"
+      ]
+    },
+    {
+      "name": "Tessa Lindholm",
+      "role": "HSE & QA/QC Lead",
+      "experience": "11 years in industrial maintenance WHS, permit governance & QA verification",
+      "tickets": [
+        "Cert IV Work Health & Safety",
+        "ICAM Lead Investigator",
+        "Gas Test Atmospheres Assessor (MSMWHS217)",
+        "Internal QMS Auditor"
+      ]
+    }
+  ],
+  "workforce": {
+    "total": 38,
+    "peakShutdownMobilisation": 95,
+    "casualPool": 62,
+    "breakdown": [
+      {
+        "role": "Mechanical Fitters & Millwrights",
+        "count": 14
+      },
+      {
+        "role": "Boilermakers & Pipefitters",
+        "count": 8
+      },
+      {
+        "role": "Advanced Riggers & Doggers",
+        "count": 6
+      },
+      {
+        "role": "Shutdown Planners & Supervisors",
+        "count": 4
+      },
+      {
+        "role": "HSE & QA/QC Advisors",
+        "count": 3
+      },
+      {
+        "role": "Workshop, Stores & Admin",
+        "count": 3
+      }
+    ]
+  },
+  "plant": [
+    {
+      "item": "Henderson Fabrication & Overhaul Workshop",
+      "qty": "1 facility",
+      "spec": "1,400 m² undercover bay, 10 t overhead gantry crane, dedicated hydrotest & laydown yard"
+    },
+    {
+      "item": "Hydraulic Torque Wrenches & Bolt Tensioners",
+      "qty": "12 sets",
+      "spec": "500–25,000 Nm range, NATA-traceable calibration certificates"
+    },
+    {
+      "item": "Laser Shaft Alignment Systems",
+      "qty": "4 units",
+      "spec": "Dual-axis digital alignment to ±0.01 mm with PDF commissioning reports"
+    },
+    {
+      "item": "Portable Flange Facing & Line-Boring Machines",
+      "qty": "3 units",
+      "spec": "In-situ flange resurfacing DN100–DN1200 during live shutdown windows"
+    },
+    {
+      "item": "Hydrostatic Test Pumps & Chart Recorders",
+      "qty": "3 units",
+      "spec": "Up to 100 bar test pressure with NATA-calibrated gauges & continuous chart logs"
+    },
+    {
+      "item": "Shutdown-Ready Rigging & Tooling Containers",
+      "qty": "4 × 20 ft",
+      "spec": "Pre-inspected chain blocks, slings, shackles, shackles/spreader bars & confined-space kits"
+    },
+    {
+      "item": "Induction Bearing Heaters",
+      "qty": "6 units",
+      "spec": "Controlled thermal fitment up to 600 kg bearings with digital temperature logs"
+    },
+    {
+      "item": "Mobile TIG / MIG / Stick Welding Inverters",
+      "qty": "10 units",
+      "spec": "Site-compliant VRD-fitted units for carbon steel and duplex stainless pipework"
+    }
+  ],
+  "competencies": [
+    "HRWL: Advanced Rigging (RA), Intermediate Rigging (RI), Dogging (DG), EWP (>11 m), Forklift (LF)",
+    "Confined Space Entry & Standby (RIIWHS202E) + Breathing Apparatus (MSMWHS216)",
+    "Gas Test Atmospheres (MSMWHS217) & Working at Heights (RIIWHS204E)",
+    "LOTO Isolation, Permit-to-Work & Line-Breaking Protocols",
+    "ASME PCC-1 Controlled Bolting & Flange Joint Integrity Tagging",
+    "AS/NZS ISO 9606-1 Coded Pipe Welding (Carbon Steel & Duplex Stainless)",
+    "Pre-mobilisation VOC verification & medical/D&A clearance (100% tracked in matrix)"
+  ],
+  "projects": [
+    {
+      "id": "PRJ-01",
+      "title": "Clarifier Drive, Slurry Pump & Digestor Valve Overhaul — 120-Hr Shutdown",
+      "clientDescriptor": "Major alumina refinery, South West WA",
+      "location": "South West WA (Pinjarra–Wagerup corridor)",
+      "value": "$1.42M",
+      "valueAud": 1420000,
+      "dates": "Aug 2026 (120-hour window)",
+      "crewSize": "44 personnel (2 × 12-hr shifts)",
+      "scope": "Critical-path overhaul of primary clarifier drive gearbox, replacement of 6 heavy-duty slurry pumps, and in-situ refurbishment of 14 digestor isolation valves under confined-space and full group-LOTO controls.",
+      "outcomes": [
+        "Handed back 4.5 hours ahead of the 120-hour critical-path shutdown window",
+        "18 pressure-retaining flanged joints hydrotested to 1.5× design pressure — 0 leaks at startup",
+        "Zero LTI and zero permit breaches across 5,280 shutdown exposure hours"
+      ]
+    },
+    {
+      "id": "PRJ-02",
+      "title": "Carbon-Steel & Duplex Process Piping Spool Changeout — Mill Outage",
+      "clientDescriptor": "Mineral processing plant, Goldfields WA",
+      "location": "Goldfields WA (DIDO/FIFO mobilisation)",
+      "value": "$980K",
+      "valueAud": 980000,
+      "dates": "May 2026 (96-hour window)",
+      "crewSize": "28 personnel (2 × 12-hr shifts)",
+      "scope": "Workshop pre-fabrication in Henderson of 34 DN150–DN400 carbon-steel and duplex process spools, heavy-rigging removal of corroded pipe runs, field tie-ins, NDE weld inspection and return-to-service.",
+      "outcomes": [
+        "100% first-pass NDE acceptance across 62 field welds (RT/UT verified)",
+        "All 34 spools pre-trialled and tagged prior to site mobilisation — zero rework in window",
+        "0 LTI and 0 recordable injuries across 4,120 exposure hours"
+      ]
+    },
+    {
+      "id": "PRJ-03",
+      "title": "Cooling Water Header & Heat-Exchanger Bundle Pull — Utility Turnaround",
+      "clientDescriptor": "Gas-adjacent processing & utility terminal, Pilbara WA",
+      "location": "Pilbara WA (FIFO mobilisation)",
+      "value": "$1.15M",
+      "valueAud": 1150000,
+      "dates": "Feb 2026 (96-hour window)",
+      "crewSize": "32 personnel (2 × 12-hr shifts)",
+      "scope": "Engineered crane lift and hydraulic extraction of 3 shell-and-tube heat-exchanger bundles, high-pressure mechanical cleaning, tube-sheet inspection, re-gasketing and ASME PCC-1 controlled re-bolting.",
+      "outcomes": [
+        "Completed 3 bundle pulls, inspections and re-installations inside the 96-hour isolation window",
+        "100% flange torque/tension QA certificates signed off prior to nitrogen purge & pressure test",
+        "Zero dropped-object or confined-space incidents across 3,840 exposure hours"
+      ]
+    },
+    {
+      "id": "PRJ-04",
+      "title": "High-Pressure RO Feed Pump & Valve Train Refurbishment",
+      "clientDescriptor": "Industrial water treatment facility, Kwinana WA",
+      "location": "Kwinana Industrial Area, WA",
+      "value": "$610K",
+      "valueAud": 610000,
+      "dates": "Nov 2025 (72-hour staged outage)",
+      "crewSize": "16 personnel (day/night stagger)",
+      "scope": "Strip, impeller balancing, mechanical seal replacement, laser shaft alignment and actuated valve train overhaul across 4 multistage high-pressure reverse-osmosis feed pumps.",
+      "outcomes": [
+        "All 4 pump-motor trains laser-aligned to ±0.02 mm with documented commissioning reports",
+        "Operating vibration reduced from 5.8 mm/s to 1.1 mm/s RMS at post-outage run-in",
+        "Zero unplanned downtime in the 12 months following recommissioning"
+      ]
+    }
+  ],
+  "totalShowcaseValue": "$4.16M",
+  "insurances": [
+    {
+      "type": "Public & Products Liability",
+      "amount": "$20,000,000",
+      "insurerDescriptor": "Major Australian commercial insurer (fictional record)",
+      "expiry": "30 Sep 2027",
+      "status": "Document-Reviewed",
+      "reference": "FICT-PL-2026-09"
+    },
+    {
+      "type": "Workers' Compensation (WA Statutory)",
+      "amount": "Statutory WA",
+      "insurerDescriptor": "Approved WA WorkCover insurer (fictional record)",
+      "expiry": "30 Jun 2027",
+      "status": "Document-Reviewed",
+      "reference": "FICT-WC-2026-06"
+    },
+    {
+      "type": "Contract Works Insurance",
+      "amount": "$10,000,000",
+      "insurerDescriptor": "Major Australian commercial insurer (fictional record)",
+      "expiry": "30 Sep 2027",
+      "status": "Document-Reviewed",
+      "reference": "FICT-CW-2026-09"
+    },
+    {
+      "type": "Plant, Workshop & Specialist Tooling",
+      "amount": "$4,500,000",
+      "insurerDescriptor": "Major Australian commercial insurer (fictional record)",
+      "expiry": "30 Sep 2027",
+      "status": "Document-Reviewed",
+      "reference": "FICT-PE-2026-09"
+    }
+  ],
+  "safety": {
+    "period": "FY24–FY26 (3-Year Cumulative)",
+    "hoursWorked": 326500,
+    "LTI": 0,
+    "MTI": 1,
+    "RWI": 1,
+    "totalRecordableInjuries": 2,
+    "TRIFR": 6.13,
+    "formula": "TRIFR = (LTI + MTI + RWI) × 1,000,000 / Total Exposure Hours",
+    "annualBreakdown": [
+      {
+        "fy": "FY24",
+        "hours": 96400,
+        "lti": 0,
+        "mti": 1,
+        "rwi": 0,
+        "trifr": 10.37
+      },
+      {
+        "fy": "FY25",
+        "hours": 108600,
+        "lti": 0,
+        "mti": 0,
+        "rwi": 1,
+        "trifr": 9.21
+      },
+      {
+        "fy": "FY26",
+        "hours": 121500,
+        "lti": 0,
+        "mti": 0,
+        "rwi": 0,
+        "trifr": 0
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "item": "Public & Products Liability Certificate of Currency ($20M)",
+      "type": "Insurance",
+      "status": "Document-Reviewed",
+      "expiry": "30 Sep 2027",
+      "reference": "FICT-PL-2026-09"
+    },
+    {
+      "item": "WA Workers' Compensation Certificate of Currency (Statutory)",
+      "type": "Insurance",
+      "status": "Document-Reviewed",
+      "expiry": "30 Jun 2027",
+      "reference": "FICT-WC-2026-06"
+    },
+    {
+      "item": "Contract Works ($10M) & Plant/Tooling ($4.5M) Policy Schedule",
+      "type": "Insurance",
+      "status": "Document-Reviewed",
+      "expiry": "30 Sep 2027",
+      "reference": "FICT-CW-2026-09"
+    },
+    {
+      "item": "Internal HSEQ Management System Manual (aligned to ISO 45001 / ISO 9001 principles — not third-party certified)",
+      "type": "Management System",
+      "status": "Document-Reviewed",
+      "expiry": "15 Oct 2027",
+      "reference": "FICT-HSEQ-2026-R4"
+    },
+    {
+      "item": "NATA-Traceable Torque Wrench & Hydrotest Gauge Calibration Register",
+      "type": "QA / Calibration",
+      "status": "Document-Reviewed",
+      "expiry": "31 Mar 2027",
+      "reference": "FICT-CAL-2026-Q4"
+    },
+    {
+      "item": "Welding Procedure Specifications (WPS/PQR — AS 4041 & AS/NZS 1554 Carbon/Duplex)",
+      "type": "Technical QA",
+      "status": "Client-Supplied",
+      "expiry": "30 Nov 2027",
+      "reference": "FICT-WPS-2026-04"
+    },
+    {
+      "item": "Workforce HRWL, Confined Space & VOC Competency Matrix (38 Core + 62 Pool)",
+      "type": "Workforce Compliance",
+      "status": "Client-Supplied",
+      "expiry": "31 Mar 2027",
+      "reference": "FICT-VOC-2026-12"
+    }
+  ],
+  "contact": {
+    "address": "Unit 4, 18 Sparks Road, Henderson WA 6166 (fictional)",
+    "phone": "(08) 5550 0301 (fictional)",
+    "email": "enquiries@verniermechanical.example.com.au",
+    "website": "https://verniermechanical.example.com.au (fictional)",
+    "refereesNote": "Named shutdown superintendent & reliability engineer referees available upon shortlisted tender request (consent-verified)."
+  },
+  "improvements": [
+    {
+      "title": "10-Second Pre-Qual Strip & Live Evidence Verification on Page 1",
+      "before": "Insurances, safety numbers, workforce scale and compliance records were buried or omitted — forcing a buyer to send 3–4 follow-up emails just to confirm $20M PL cover, WA Workers' Comp and active expiries.",
+      "after": "Page 1 leads with an engineered pre-qual band showing all 4 insurance policies with exact DD MMM YYYY expiries, Document-Reviewed / Client-Supplied badges, 3-year safety hours, peak shutdown mobilisation capacity (38 core / 95+ peak) and a scannable QR code linked to the live credentials page.",
+      "whyProcurementCares": "Turnaround category managers and pre-qualification portals screen dozens of subcontractors in minutes. Putting verified limits, exact expiry dates and a live check link on Page 1 eliminates administrative friction and moves the bidder straight to technical evaluation."
+    },
+    {
+      "title": "Unquantified Shutdown Claims Replaced with Schedule, QA & Denominator Proof",
+      "before": "Generic claims like 'quality workmanship on time and on budget' and '0 LTIs — Zero Harm is our #1 priority' with 4 one-line project titles that lacked values, window durations, shift structures or QA pass rates.",
+      "after": "Four reconciled case studies ($4.16M total) specifying exact shutdown windows (72–120 hrs), shift sizes, hydrotest pressure & zero-leak results, 100% NDE weld pass rates, ±0.02 mm laser alignment vibration drops, and an honest 3-year safety table (326,500 hrs, 0 LTI, 1 MTI, 1 RWI, TRIFR 6.13).",
+      "whyProcurementCares": "Process-plant shutdowns cost asset owners tens of thousands of dollars per hour of overrun. Procurement and reliability engineers shortlist contractors who prove schedule discipline, flange/weld QA and honest safety denominators rather than repeating boilerplate safety slogans."
+    },
+    {
+      "title": "Engineered Turnaround Readiness Gantt, Named Leadership & Calibrated Tooling Register",
+      "before": "No visibility of how Vernier prepares before a plant window opens, who runs the shift on site, or whether they own calibrated torque and alignment equipment versus hiring it ad hoc.",
+      "after": "Includes a T-12w to T+7d Shutdown Execution Gantt visual, 4 named leaders with real WA HRWL/Permit/P6 credentials, a 38-core / 62-casual workforce breakdown, and an owned Henderson workshop + NATA-calibrated tooling register.",
+      "whyProcurementCares": "A shutdown succeeds or fails before the isolation permit is even signed. Showing P6 workpack readiness, pre-vetted VOC labour depth and owned NATA-calibrated hydraulic torque and hydrotest tooling proves the contractor can mobilise without delaying critical path."
+    }
+  ],
+  "files": {
+    "beforePdf": "/workspace/anaxa-portfolios/shutdown/before.pdf",
+    "afterPdf": "/workspace/anaxa-portfolios/shutdown/after.pdf",
+    "masterZip": "/workspace/anaxa-portfolios/shutdown/master/master.zip",
+    "pagePngs": [
+      "/workspace/anaxa-portfolios/shutdown/pages/before-1.png",
+      "/workspace/anaxa-portfolios/shutdown/pages/before-2.png",
+      "/workspace/anaxa-portfolios/shutdown/pages/before-3.png",
+      "/workspace/anaxa-portfolios/shutdown/pages/after-1.png",
+      "/workspace/anaxa-portfolios/shutdown/pages/after-2.png",
+      "/workspace/anaxa-portfolios/shutdown/pages/after-3.png",
+      "/workspace/anaxa-portfolios/shutdown/pages/after-4.png",
+      "/workspace/anaxa-portfolios/shutdown/pages/after-5.png"
+    ]
+  }
+}

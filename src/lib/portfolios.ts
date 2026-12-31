@@ -89,6 +89,11 @@ export type PortfolioContent = {
   contact: PortfolioContact;
   improvements: [PortfolioImprovement, PortfolioImprovement, PortfolioImprovement];
   files: PortfolioFiles;
+  photos?: string[];
+  photoCredits?: string;
+  liveUrl?: string;
+  abn?: string;
+  acn?: string;
 };
 
 export const SECTOR_LABELS: Record<string, string> = {
@@ -109,6 +114,10 @@ function asString(value: unknown, field: string): string {
     throw new Error(`Portfolio field ${field} must be a non-empty string`);
   }
   return value;
+}
+
+function asOptionalString(value: unknown): string {
+  return typeof value === "string" ? value : "";
 }
 
 function asStringArray(value: unknown, field: string): string[] {
@@ -218,7 +227,7 @@ export function parsePortfolioContent(raw: unknown): PortfolioContent {
       };
     }),
     contact: {
-      desk: asString(contact.desk, "contact.desk"),
+      desk: asOptionalString(contact.desk),
       email: asString(contact.email, "contact.email"),
       phone: asString(contact.phone, "contact.phone"),
       location: asString(contact.location, "contact.location"),
@@ -230,6 +239,11 @@ export function parsePortfolioContent(raw: unknown): PortfolioContent {
       masterZip: asString(files.masterZip, "files.masterZip"),
       pagePngs: asStringArray(files.pagePngs, "files.pagePngs"),
     },
+    photos: Array.isArray(raw.photos) ? raw.photos.filter((item): item is string => typeof item === "string") : undefined,
+    photoCredits: typeof raw.photoCredits === "string" ? raw.photoCredits : undefined,
+    liveUrl: typeof raw.liveUrl === "string" ? raw.liveUrl : undefined,
+    abn: typeof raw.abn === "string" ? raw.abn : undefined,
+    acn: typeof raw.acn === "string" ? raw.acn : undefined,
   };
 }
 

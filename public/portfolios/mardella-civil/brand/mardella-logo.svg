@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" fill="none" role="img" aria-label="Mardella Civil &amp; Earthworks">
+  <rect x="2" y="6" width="52" height="52" rx="4" fill="#1D2B28"/>
+  <path d="M11 46V20L21 31L28 22L35 31L45 20V46H38.5V33.5L28 43.5L17.5 33.5V46H11Z" fill="#F5F2EB"/>
+  <rect x="11" y="48.5" width="34" height="3.5" fill="#C2592A"/>
+  <path d="M28 11V17M25 14H31" stroke="#C2592A" stroke-width="1.8" stroke-linecap="square"/>
+  <text x="66" y="34" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="30" letter-spacing="1.6" fill="#1D2B28">MARDELLA</text>
+  <text x="67" y="51" font-family="'IBM Plex Mono', monospace" font-weight="600" font-size="10.2" letter-spacing="2.3" fill="#C2592A">CIVIL &amp; EARTHWORKS</text>
+</svg>

@@ -1,0 +1,515 @@
+{
+  "slug": "banded-ridge-mining",
+  "companyName": "Banded Ridge Mining Services Pty Ltd",
+  "shortName": "Banded Ridge",
+  "sectorKey": "mining",
+  "sectorLabel": "Mining Services & Remote-Site Contractor",
+  "abn": "ABN 00 000 000 002 (fictional)",
+  "acn": "ACN 000 000 002 (fictional)",
+  "tagline": "Remote-Site Mobile Plant, Haul-Road Maintenance & FIFO Mobilisation — Pilbara & Goldfields, WA",
+  "fictionalNotice": "Fictional illustrative deliverable — no real client data",
+  "verifiedAsAt": "31 Dec 2026",
+  "liveUrl": "https://anaxabids.com.au/live/banded-ridge-mining",
+  "brand": {
+    "primary": "#0F1419",
+    "secondary": "#3D2B24",
+    "accent": "#F5B700",
+    "background": "#F6F5F0",
+    "surface": "#FFFFFF",
+    "headingFont": "Barlow Condensed",
+    "bodyFont": "IBM Plex Sans",
+    "monoFont": "IBM Plex Mono",
+    "logoSvgPath": "/workspace/anaxa-portfolios/mining/master/logo-dark.svg",
+    "logoLightSvgPath": "/workspace/anaxa-portfolios/mining/master/logo-light.svg",
+    "photoStyle": "Sunlit Pilbara & Goldfields red-earth documentary photography — high contrast, crisp industrial framing, zero logos",
+    "tone": "Rugged, operational, data-dense pre-qualification authority written for mining procurement, contracts and SSE reviewers"
+  },
+  "overview": "Banded Ridge Mining Services Pty Ltd is a Western Australian remote-site mining services contractor operating out of Wedgefield (Port Hedland) and West Kalgoorlie. We supply mine-spec wet-hire mobile plant, mainline haul-road and ROM pad maintenance, remote camp civil support, and mobilisable FIFO/DIDO crews across Pilbara iron ore and Goldfields gold and battery-metals operations. With 64 site-ready personnel, 28 owned heavy plant and support units, and an in-house heavy diesel maintenance crew, we mobilise to remote WA leases within 14 days of contract award.",
+  "keyMetrics": [
+    {
+      "label": "Total Workforce",
+      "value": "64",
+      "detail": "38 plant operators + 9 HD fitters / auto-electricians + 6 statutory supervisors + 11 support & management (5 HSEQ, 4 logistics, 2 management) = 64"
+    },
+    {
+      "label": "Owned Mine-Spec Plant",
+      "value": "28 Units",
+      "detail": "Graders, ADTs, water carts, loaders, excavators & support"
+    },
+    {
+      "label": "24-Month Safety Record",
+      "value": "0.00 LTIFR",
+      "detail": "3.38 TRIFR across 296,000 exposure hours (01 Jan 2025 – 31 Dec 2026)"
+    },
+    {
+      "label": "Remote Mobilisation",
+      "value": "≤ 14 Days",
+      "detail": "Port Hedland & Kalgoorlie yards; pre-cleared PEM pool"
+    }
+  ],
+  "capabilities": [
+    {
+      "code": "01",
+      "title": "Haul-Road & ROM Pad Maintenance",
+      "summary": "Continuous grading, crossfall restoration, dust suppression, windrow control and ROM pad housekeeping on active open-pit haul networks.",
+      "details": [
+        "Mainline, pit-ramp and access road grading to site crossfall and running-surface tolerances",
+        "Dedicated 30,000L–45,000L off-highway water cartage and batter-spray dust suppression",
+        "24/7 ROM pad stockpile shaping, rehandle support and crusher-feed apron maintenance",
+        "Wet-season washout remediation, culvert clearing and drain re-profiling"
+      ]
+    },
+    {
+      "code": "02",
+      "title": "Wet-Hire Heavy Mobile Plant & Operators",
+      "summary": "Owned, mine-spec heavy earthmoving and haulage fleet supplied with multi-skilled, RII-verified operators on 2:1 or 8:6 rosters.",
+      "details": [
+        "CAT 16M / 14M3 graders, CAT 745 / Volvo A45G ADTs, CAT 980M / 966M loaders, 45t–50t excavators",
+        "Full WA mine-spec compliance: ROPS/FOPS, lockable isolators, dual-agent fire suppression, IVMS",
+        "Dedicated field service trucks and Wedgefield/Kalgoorlie workshop backing; fleet-wide mechanical availability 94.2% across all 28 owned units, 01 Jan 2026 – 31 Dec 2026",
+        "Short-term surge campaigns or 12–36 month embedded site contracts"
+      ]
+    },
+    {
+      "code": "03",
+      "title": "Remote Site Services & Camp Civils",
+      "summary": "Self-sufficient earthworks, TSF lift support, airstrip maintenance and camp infrastructure civils for remote leases.",
+      "details": [
+        "Unsealed RFDS-compliant airstrip grading, compaction and surface proof-rolling",
+        "Tailings storage facility (TSF) perimeter access roads, bunding and surface drainage",
+        "Exploration and village pad preparation, laydown hardstands and bulk raw-water cartage",
+        "Light vehicle track upkeep, turkey's nest earthworks and borrow-pit rehabilitation"
+      ]
+    },
+    {
+      "code": "04",
+      "title": "FIFO / DIDO Workforce Mobilisation",
+      "summary": "Structured pre-mobilisation compliance covering medicals, site inductions, statutory supervision and fitness-for-work.",
+      "details": [
+        "Pre-cleared Perth FIFO and Kalgoorlie/Hedland DIDO operator pool with current PEM medicals",
+        "Schedule 26 Statutory Supervisor coverage embedded across day and night shifts",
+        "Random D&A screening, fatigue management rosters and digital Take 5 / JHA verification",
+        "14-day mobilisation protocol from contract award to site-inducted first shift"
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Grant Callaghan",
+      "role": "Managing Director & Operations Lead",
+      "experience": "21 years in Pilbara & Goldfields mining services",
+      "location": "Port Hedland / Perth, WA",
+      "tickets": [
+        "Cert IV Work Health & Safety (BSB41419)",
+        "Heavy Rigid (HR) Licence",
+        "Senior First Aid & Remote Emergency Response"
+      ]
+    },
+    {
+      "name": "Tania Murchison",
+      "role": "HSEQ & Mobilisation Manager",
+      "experience": "15 years in WA resources HSEQ & site compliance",
+      "location": "Perth / Pilbara FIFO",
+      "tickets": [
+        "Diploma of Work Health & Safety",
+        "Lead Auditor (ISO 45001 Framework)",
+        "ICAM Lead Incident Investigator",
+        "Fitness-for-Work & Fatigue Coordinator"
+      ]
+    },
+    {
+      "name": "Darren Kellett",
+      "role": "Fleet & Maintenance Superintendent",
+      "experience": "18 years in remote heavy mobile plant maintenance",
+      "location": "Wedgefield, Port Hedland WA",
+      "tickets": [
+        "Cert III Mobile Plant Technology (AUR31220)",
+        "HV / LV Plant Isolation & Lockout",
+        "OEM Hydraulics & Electronic Diagnostics",
+        "Mine-Spec Commissioning Sign-Off"
+      ]
+    },
+    {
+      "name": "Craig Paton",
+      "role": "Senior Site Supervisor — Pilbara & Goldfields",
+      "experience": "16 years in open-pit haul-road & ROM operations",
+      "location": "Kalgoorlie / Pilbara FIFO",
+      "tickets": [
+        "WA Schedule 26 Statutory Supervisor",
+        "RII Multi-Plant VoC Assessor (Grader, ADT, Loader)",
+        "Working at Heights & Confined Space",
+        "Multi-Combination (MC) Licence"
+      ]
+    }
+  ],
+  "workforce": {
+    "total": 64,
+    "breakdown": [
+      {
+        "category": "Multi-Skilled Plant Operators (FIFO / DIDO)",
+        "count": 38
+      },
+      {
+        "category": "Heavy-Duty Diesel Fitters & Auto-Electricians",
+        "count": 9
+      },
+      {
+        "category": "WA Schedule 26 Statutory Supervisors",
+        "count": 6
+      },
+      {
+        "category": "HSEQ, Training & Mobilisation Coordinators",
+        "count": 5
+      },
+      {
+        "category": "Yard Logistics & Heavy Haulage Drivers",
+        "count": 4
+      },
+      {
+        "category": "Operations & Commercial Management",
+        "count": 2
+      }
+    ]
+  },
+  "plant": [
+    {
+      "item": "Motor Graders (CAT 16M / 14M3)",
+      "qty": 4,
+      "spec": "Mine-spec ROPS/FOPS, GPS grade control, dual-agent fire suppression, auto-lube, rippers"
+    },
+    {
+      "item": "Articulated Dump Trucks (CAT 745 / Volvo A45G)",
+      "qty": 6,
+      "spec": "41t–45t payload, ejector/tailgate options, fatigue monitoring cameras, weigh-load"
+    },
+    {
+      "item": "Off-Highway Water Carts (30,000L – 45,000L)",
+      "qty": 5,
+      "spec": "6×6 articulated & rigid frames, remote cabin sprays, batter nozzles, water cannon"
+    },
+    {
+      "item": "Heavy Wheel Loaders (CAT 980M / 966M)",
+      "qty": 4,
+      "spec": "Load-Rite calibrated scales, rock & GP buckets, quick-hitch, reverse radar"
+    },
+    {
+      "item": "Tracked Excavators (45t – 50t Class)",
+      "qty": 3,
+      "spec": "Rock breakers, tilt-buckets, burst valves, lockable isolators, mine-spec guarding"
+    },
+    {
+      "item": "Remote Support & Heavy Haulage Fleet",
+      "qty": 6,
+      "spec": "2× 4×4 mine-spec field service trucks, 1× prime mover & tri-axle low loader, 2× 45kVA lighting towers, 1× mobile crib/tool trailer"
+    }
+  ],
+  "competencies": [
+    {
+      "item": "WA Construction Induction (White Card)",
+      "holders": "64 / 64",
+      "notes": "Mandatory pre-employment"
+    },
+    {
+      "item": "Current Pre-Employment Medical (PEM), Audio & Spirometry",
+      "holders": "64 / 64",
+      "notes": "Tracked on 24-month renewal cycle"
+    },
+    {
+      "item": "RII Plant Verification of Competency (Grader / ADT / Loader / Excavator)",
+      "holders": "44",
+      "notes": "38 plant operators + 6 statutory supervisors; audited against site-specific VoC packs"
+    },
+    {
+      "item": "WA Schedule 26 Statutory Supervisor (WHS Mines Regs 2022)",
+      "holders": "6",
+      "notes": "The 6 statutory supervisors in the workforce breakdown; day/night coverage and relief"
+    },
+    {
+      "item": "Working at Heights (RIIWHS204E)",
+      "holders": "36",
+      "notes": "All fitters, supervisors & water cart crew"
+    },
+    {
+      "item": "Confined Space Entry & Gas Test (RIIWHS202E)",
+      "holders": "22",
+      "notes": "Tanker maintenance & culvert works"
+    },
+    {
+      "item": "Heavy Rigid (HR) / Multi-Combination (MC) Licences",
+      "holders": "29",
+      "notes": "WAHVA fatigue-accredited drivers"
+    },
+    {
+      "item": "Provide First Aid (HLTAID011) & Mine Rescue Basic",
+      "holders": "18",
+      "notes": "Minimum 2 per active shift crew"
+    }
+  ],
+  "projects": [
+    {
+      "id": "BR-CS-01",
+      "title": "Pilbara Mainline Haul-Road Rehabilitation & Dust Suppression",
+      "clientDescriptor": "Tier 1 Iron Ore Producer — Central Pilbara, WA",
+      "location": "Central Pilbara, WA (FIFO ex-Perth & DIDO ex-Port Hedland)",
+      "value": "$4.85M",
+      "dates": "Feb 2025 – Oct 2026 (21 months)",
+      "crewAndPlant": "18 FIFO crew, including relief and HD fitters (2:1 roster) | 2× CAT 16M graders, 3× 35,000L water carts, 2× CAT 745 ADTs",
+      "scope": "Daily day-shift maintenance and surface rehabilitation across 68 km of unsealed mainline haul roads, pit ramps and intersections, including wet-season washout recovery, running-surface sheeting and dust suppression.",
+      "outcomes": [
+        "Maintained 68 km of active haul network within <2% crossfall tolerance across two wet seasons",
+        "96.1% project mechanical availability for the 7 machines deployed on this project only, Feb 2025 – Oct 2026, backed by HD fitters within the project crew and Wedgefield parts pipeline",
+        "75,600 project exposure hours completed with 0 LTIs and 0 environmental reportable incidents"
+      ],
+      "startDate": "01 Feb 2025",
+      "endDate": "31 Oct 2026",
+      "crew": 18,
+      "machineCount": 7,
+      "hoursByYear": {
+        "2024": 0,
+        "2025": 39600,
+        "2026": 36000
+      },
+      "hoursWorked": 75600
+    },
+    {
+      "id": "BR-CS-02",
+      "title": "Goldfields ROM Pad Management, TSF Lift Support & Site Services",
+      "clientDescriptor": "Mid-Tier Gold Producer — Eastern Goldfields, WA",
+      "location": "Eastern Goldfields, WA (DIDO ex-Kalgoorlie & FIFO ex-Perth)",
+      "value": "$3.90M",
+      "dates": "Jul 2024 – Jun 2026 (24 months)",
+      "crewAndPlant": "14 crew, including relief (8:6 roster) | 2× CAT 980M loaders, 2× Volvo A45G ADTs, 1× 45t excavator, 1× 30,000L water cart",
+      "scope": "Embedded ROM pad stockpile management, crusher-apron housekeeping, Stage 4 tailings storage facility (TSF) perimeter access road construction, diversion bunding and general remote-site civil support.",
+      "outcomes": [
+        "1.42 million tonnes of ROM ore and waste rehandled with zero unplanned crusher-feed delays",
+        "Mobilised full initial crew and 6 mine-spec units within 11 calendar days of contract award",
+        "60,480 project exposure hours delivered with 0 LTIs and 100% pre-start compliance audit score"
+      ],
+      "startDate": "01 Jul 2024",
+      "endDate": "30 Jun 2026",
+      "crew": 14,
+      "machineCount": 6,
+      "hoursByYear": {
+        "2024": 15120,
+        "2025": 30240,
+        "2026": 15120
+      },
+      "hoursWorked": 60480
+    },
+    {
+      "id": "BR-CS-03",
+      "title": "Remote Camp Access Road, Airstrip Grading & Bulk Water Haulage",
+      "clientDescriptor": "ASX-Listed Lithium & Battery Metals Developer — Northern Goldfields, WA",
+      "location": "Northern Goldfields, WA (FIFO ex-Perth)",
+      "value": "$2.70M",
+      "dates": "Nov 2025 – Oct 2026 (12 months)",
+      "crewAndPlant": "10 FIFO crew, including relief (2:1 roster) | 1× CAT 14M3 grader, 1× 45,000L water cart, 1× 45t excavator, 2× ADTs, 1× field service truck",
+      "scope": "Upgrade of 42 km unsealed station-to-camp access road, grading and compaction of a 1,800 m unsealed RFDS-compliant airstrip, camp pad civil preparation and bulk raw-water cartage during early works.",
+      "outcomes": [
+        "Completed 42 km road upgrade and 1,800 m airstrip handover 9 days ahead of wet-season cut-off",
+        "Zero road-closure days for camp supply road trains during 12-month maintenance term",
+        "24,000 project exposure hours completed with 0 LTIs and 0 recordable injuries"
+      ],
+      "startDate": "01 Nov 2025",
+      "endDate": "31 Oct 2026",
+      "crew": 10,
+      "machineCount": 6,
+      "hoursByYear": {
+        "2024": 0,
+        "2025": 4000,
+        "2026": 20000
+      },
+      "hoursWorked": 24000
+    }
+  ],
+  "insurances": [
+    {
+      "type": "Public & Products Liability",
+      "amount": "$20,000,000",
+      "insurerDescriptor": "Tier-1 Australian Commercial Insurer (fictional)",
+      "expiry": "30 Sep 2027",
+      "status": "Document-Reviewed",
+      "reference": "BR-INS-PL-2026"
+    },
+    {
+      "type": "Workers' Compensation",
+      "amount": "Statutory (WA)",
+      "insurerDescriptor": "WorkCover WA Approved Insurer (fictional)",
+      "expiry": "30 Jun 2027",
+      "status": "Document-Reviewed",
+      "reference": "BR-INS-WC-2026"
+    },
+    {
+      "type": "Mobile Plant & Equipment (Comprehensive)",
+      "amount": "$15,000,000",
+      "insurerDescriptor": "Specialist Heavy Plant Underwriter (fictional)",
+      "expiry": "30 Sep 2027",
+      "status": "Document-Reviewed",
+      "reference": "BR-INS-MP-2026"
+    },
+    {
+      "type": "Professional Indemnity",
+      "amount": "$5,000,000",
+      "insurerDescriptor": "Australian Commercial Insurer (fictional)",
+      "expiry": "30 Sep 2027",
+      "status": "Client-Supplied",
+      "reference": "BR-INS-PI-2026"
+    }
+  ],
+  "safety": {
+    "period": "01 Jan 2025 – 31 Dec 2026 (24-month rolling)",
+    "hoursWorked": 296000,
+    "LTI": 0,
+    "LTIFR": 0,
+    "MTI": 1,
+    "RWI": 0,
+    "TRIFR": 3.38,
+    "notes": "1 MTI recorded in Aug 2025 (minor hand laceration during Wedgefield workshop hose changeout; closed with glove-spec and isolation corrective action). Calculated per 1,000,000 hours worked. Company-wide hours for all work. Case studies contribute 144,960 hours in 2025–2026; other site work, yard, workshop and administration contribute 151,040 hours. BR-CS-02 also recorded 15,120 hours in Jul–Dec 2024, outside this reporting period.",
+    "annual": [
+      {
+        "period": "01 Jan 2025 – 31 Dec 2025",
+        "hoursWorked": 144000,
+        "LTI": 0,
+        "MTI": 1,
+        "RWI": 0,
+        "LTIFR": 0,
+        "TRIFR": 6.94
+      },
+      {
+        "period": "01 Jan 2026 – 31 Dec 2026",
+        "hoursWorked": 152000,
+        "LTI": 0,
+        "MTI": 0,
+        "RWI": 0,
+        "LTIFR": 0,
+        "TRIFR": 0
+      }
+    ],
+    "reconciliation": {
+      "caseStudyHoursFullTerm": 160080,
+      "caseStudyHours2024OutsideReportingPeriod": 15120,
+      "caseStudyHours2025to2026": 144960,
+      "otherCompanyHours2025to2026": 151040,
+      "companyHours2025to2026": 296000
+    }
+  },
+  "evidence": [
+    {
+      "item": "Certificate of Currency — Public & Products Liability ($20M)",
+      "type": "Insurance",
+      "status": "Document-Reviewed",
+      "expiry": "30 Sep 2027",
+      "reference": "BR-INS-PL-2026"
+    },
+    {
+      "item": "Certificate of Currency — WA Workers' Compensation — Statutory (WA)",
+      "type": "Insurance",
+      "status": "Document-Reviewed",
+      "expiry": "30 Jun 2027",
+      "reference": "BR-INS-WC-2026"
+    },
+    {
+      "item": "Certificate of Currency — Mobile Plant & Equipment ($15M)",
+      "type": "Insurance",
+      "status": "Document-Reviewed",
+      "expiry": "30 Sep 2027",
+      "reference": "BR-INS-MP-2026"
+    },
+    {
+      "item": "Certificate of Currency — Professional Indemnity ($5M)",
+      "type": "Insurance",
+      "status": "Client-Supplied",
+      "expiry": "30 Sep 2027",
+      "reference": "BR-INS-PI-2026"
+    },
+    {
+      "item": "WHS Management Plan (Aligned to WA WHS Mines Regulations 2022)",
+      "type": "Safety System",
+      "status": "Document-Reviewed",
+      "expiry": "31 Dec 2027",
+      "reference": "BR-HSEQ-WHSMP-04"
+    },
+    {
+      "item": "WA Heavy Vehicle Accreditation (WAHVA — Maintenance & Fatigue)",
+      "type": "Accreditation",
+      "status": "Document-Reviewed",
+      "expiry": "15 Nov 2027",
+      "reference": "BR-WAHVA-8841 (fictional)"
+    },
+    {
+      "item": "Fitness-for-Work, Fatigue & Random D&A Policy",
+      "type": "Safety System",
+      "status": "Document-Reviewed",
+      "expiry": "31 Dec 2027",
+      "reference": "BR-HSEQ-FFW-02"
+    },
+    {
+      "item": "Quarterly Mine-Spec Fleet & Fire-Suppression Audit Log",
+      "type": "Fleet Compliance",
+      "status": "Client-Supplied",
+      "expiry": "31 Mar 2027",
+      "reference": "BR-FLEET-AUD-Q4"
+    }
+  ],
+  "contact": {
+    "tenderDeskEmail": "tenders@bandedridgemining.example.au",
+    "phone": "+61 8 0000 0200 (fictional)",
+    "website": "https://bandedridgemining.example.au (fictional)",
+    "primaryContact": "Grant Callaghan — Managing Director & Operations Lead",
+    "yards": [
+      "Pilbara Yard: Wedgefield Industrial Area, Port Hedland WA 6721 (fictional)",
+      "Goldfields Yard: West Kalgoorlie WA 6430 (fictional)",
+      "Perth Admin: Welshpool WA 6106 (fictional)"
+    ]
+  },
+  "improvements": [
+    {
+      "title": "10-Second Mining Pre-Qualification Strip & Live Verification QR on Page 1",
+      "before": "Cover page contained only a company name, generic tagline and an 'About Us' wall of text; insurance limits, ABN, crew headcount, fleet size and safety denominators were missing or buried.",
+      "after": "Page 1 opens with four quantitative pre-qual tiles (64-person workforce: 38 operators, 9 fitters / auto-electricians, 6 statutory supervisors and 11 support & management, 28 mine-spec units, 0.00 LTIFR / 3.38 TRIFR across 296,000 hrs, ≤14-day mobilisation), a complete insurance compliance strip showing Workers' Compensation as Statutory (WA), with exact DD MMM YYYY expiries and status badges, plus a scannable QR code linked to live credentials.",
+      "whyProcurementCares": "Mining contract specialists screen 15–30 contractor packs per package; answering threshold compliance questions (insurance cover, fleet ownership, safety denominator and current expiries) in 10 seconds prevents immediate desk-rejection."
+    },
+    {
+      "title": "Auditable Fleet, Mine-Spec & Statutory Competency Registers Replacing Vague Claims",
+      "before": "Claimed 'a modern fleet of equipment', 'experienced operators' and 'Safety is our #1 priority' with zero unit counts, zero mine-spec detail, zero Schedule 26 supervisor coverage and no safety exposure hours.",
+      "after": "Dedicated fleet register detailing all 28 owned units by class and mine-spec fit-out, a 64-person workforce and ticket matrix (including 6 WA Schedule 26 Statutory Supervisors and 44 RII VoCs), a 14-day remote mobilisation protocol, and an honest 24-month safety table disclosing 296,000 hours and 1 workshop MTI.",
+      "whyProcurementCares": "Site Senior Executives (SSEs) and HSEQ reviewers cannot shortlist remote-site contractors on adjectives; explicit mine-spec hardware, statutory supervision ratios and honest TRIFR denominators prove mobilisation readiness before site-entry audits."
+    },
+    {
+      "title": "Quantified Remote-Site Case Studies with Contract Values, Plant Deployed & Exposure Hours",
+      "before": "Listed three short project paragraphs with vague scopes ('haul road work in the Pilbara', 'mine site support in the Goldfields') and no dates, dollar values, crew/plant allocations or measurable performance outcomes.",
+      "after": "Three structured remote-site case studies totalling $11.45M across 160,080 direct project hours, specifying exact durations, roster patterns (2:1 / 8:6), machine allocations, crossfall/tonnage/availability metrics (e.g. 96.1% mechanical availability for the 7 machines on the Pilbara project, Feb 2025 – Oct 2026, 1.42M tonnes rehandled) and zero-LTI delivery.",
+      "whyProcurementCares": "Tender evaluators score demonstrated capacity on comparable scale, remoteness and continuity; showing exact fleet deployed, roster cadence and mechanical availability lets procurement benchmark execution risk directly against their scope."
+    }
+  ],
+  "files": {
+    "beforePdf": "/workspace/anaxa-portfolios/mining/before.pdf",
+    "afterPdf": "/workspace/anaxa-portfolios/mining/after.pdf",
+    "masterZip": "/workspace/anaxa-portfolios/mining/master/master.zip",
+    "pagePngs": [
+      "/workspace/anaxa-portfolios/mining/pages/before-p1.png",
+      "/workspace/anaxa-portfolios/mining/pages/before-p2.png",
+      "/workspace/anaxa-portfolios/mining/pages/before-p3.png",
+      "/workspace/anaxa-portfolios/mining/pages/after-p1.png",
+      "/workspace/anaxa-portfolios/mining/pages/after-p2.png",
+      "/workspace/anaxa-portfolios/mining/pages/after-p3.png",
+      "/workspace/anaxa-portfolios/mining/pages/after-p4.png",
+      "/workspace/anaxa-portfolios/mining/pages/after-p5.png",
+      "/workspace/anaxa-portfolios/mining/pages/after-p6.png"
+    ]
+  },
+  "fleetAvailability": [
+    {
+      "metric": "Fleet-wide mechanical availability",
+      "value": "94.2%",
+      "scope": "All 28 owned plant and support units",
+      "period": "01 Jan 2026 – 31 Dec 2026"
+    },
+    {
+      "metric": "BR-CS-01 project mechanical availability",
+      "value": "96.1%",
+      "scope": "7 machines deployed on BR-CS-01 only",
+      "period": "01 Feb 2025 – 31 Oct 2026"
+    }
+  ]
+}
