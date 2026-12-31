@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { PhotoCredits } from "@/components/PhotoCredits";
+import { ImageCredits } from "@/components/ImageCredits";
 import { PortfolioViewer } from "@/components/PortfolioViewer";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -114,7 +114,7 @@ export default async function PortfolioIndexPage() {
                       Open living page
                     </Link>
                   </div>
-                  {item.photoCredits ? <PhotoCredits credits={item.photoCredits} /> : null}
+                  {item.imageRegister ? <ImageCredits register={item.imageRegister} /> : null}
                 </article>
               );
             })}

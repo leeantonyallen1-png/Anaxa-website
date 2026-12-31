@@ -95,3 +95,14 @@ Every text span on all six pages was checked with PyMuPDF against the 16 mm side
 | 6 | 45.35–549.92 | 19.9 pt | None | 8.10 pt |
 
 No type was reduced. The PDF remains six pages and carries the fictional notice on every page. Both master archives were rebuilt and are identical. A print from the unzipped master matches after.pdf in text, links and pixels on all six pages at 150 dpi. QR codes on pages 1 and 6 decode to https://anaxabids.com.au/live/mardella-civil from the supplied A4 renders, a 300 dpi render and the reprinted master.
+
+
+## Provenance & quote fixes (31 Dec 2026)
+
+- Image provenance: all 5 raster images placed in `after.pdf` (pp. 1, 2, 3, 3 and 5) were extracted with PyMuPDF and matched by byte hash to `photos/`. Each source carries a C2PA manifest naming Grok Imagine with `digitalSourceType` trainedAlgorithmicMedia, so all 5 are recorded as **AI-generated illustrations created for Anaxa**. Licensed stock: 0. `depot-fleet-band.jpg` is a crop of the generated `depot-fleet.jpg`, which is not placed directly.
+- Added `image-register.md` and rewrote `photos/CREDITS.md` to match.
+- Page 6: added an 8.2pt image-credits colophon between the contact panel and the footer rule: "Image credits: all photographs in this statement (pp. 1, 2, 3 and 5) are AI-generated illustrations created for this fictional demonstration; they do not depict real sites, people or equipment." To make room without collisions, the contact panel was raised 9.5 mm and the page 6 register row padding reduced from 1.25 mm to 0.55 mm. No type size changed. Existing "illustrative photography" labels are unchanged. The cover is unchanged.
+- Bounding boxes: colophon sits 4.6 pt below the contact panel and 7.2 pt above the footer rule; the provenance note ends 4.7 pt above the panel. No overlaps.
+- Quotes: no quoted statements attributed to staff, clients or referees in `after.pdf` or `content.json`.
+- Rebuilt from `master/after-master.html`. Pages 1–5 are pixel-identical to the previous build. `pages/after-N.png` (150 dpi) and `pages/phone-after-N.png` (390 px) regenerated. `master.zip` and `master/master.zip` rebuilt.
+- Checks: QR on pages 1 and 6 decode to https://anaxabids.com.au/live/mardella-civil; minimum text 8.1 pt; fonts embedded; no file:/// links; fictional label on all 6 pages; facts unchanged; PDF about 2.08 MB.

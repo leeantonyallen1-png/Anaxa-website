@@ -99,6 +99,7 @@ export type PortfolioContent = {
   files: PortfolioFiles;
   photos?: string[];
   photoCredits?: string;
+  imageRegister?: string;
   liveUrl?: string;
   abn?: string;
   acn?: string;
@@ -138,6 +139,7 @@ async function discoverPortfolioAssets(slug: string) {
   );
   await readdir(brandDir).catch(() => []);
   const credits = await readFile(path.join(photosDir, "CREDITS.md"), "utf8").catch(() => "");
+  const imageRegister = await readFile(path.join(root, "image-register.md"), "utf8").catch(() => "");
   return {
     beforePdf: `/portfolios/${slug}/before.pdf`,
     afterPdf: `/portfolios/${slug}/after.pdf`,
@@ -146,6 +148,7 @@ async function discoverPortfolioAssets(slug: string) {
     phonePagePngs: phonePages.map((name) => `/portfolios/${slug}/pages/${name}`),
     photos: photoFiles.map((name) => `/portfolios/${slug}/photos/${name}`),
     photoCredits: credits || undefined,
+    imageRegister: imageRegister || undefined,
   };
 }
 
@@ -299,6 +302,7 @@ export function parsePortfolioContent(raw: unknown): PortfolioContent {
     },
     photos: Array.isArray(raw.photos) ? raw.photos.filter((item): item is string => typeof item === "string") : undefined,
     photoCredits: typeof raw.photoCredits === "string" ? raw.photoCredits : undefined,
+    imageRegister: typeof raw.imageRegister === "string" ? raw.imageRegister : undefined,
     liveUrl: typeof raw.liveUrl === "string" ? raw.liveUrl : undefined,
     abn: typeof raw.abn === "string" ? raw.abn : undefined,
     acn: typeof raw.acn === "string" ? raw.acn : undefined,
@@ -328,6 +332,7 @@ export async function loadPortfolio(slug: string): Promise<PortfolioContent | nu
       },
       photos: discovered.photos.length > 0 ? discovered.photos : content.photos,
       photoCredits: discovered.photoCredits ?? content.photoCredits,
+      imageRegister: discovered.imageRegister ?? content.imageRegister,
     };
   } catch {
     return null;
