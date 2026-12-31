@@ -10,7 +10,9 @@
     "build": "next build --turbopack",
     "start": "node scripts/migrate.mjs && next start",
     "lint": "eslint",
-    "indexnow": "node scripts/submit-indexnow.mjs"
+    "typecheck": "tsc --noEmit",
+    "indexnow": "node scripts/submit-indexnow.mjs",
+    "seed:demo": "node scripts/seed-demo-order.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.4",
