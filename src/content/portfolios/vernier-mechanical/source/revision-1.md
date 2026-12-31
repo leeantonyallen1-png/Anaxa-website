@@ -90,3 +90,13 @@ Page 5's tooling-table row padding was also reduced slightly (no type change), i
 - Bounding-box check on all six pages, using both PDF text and the rendered HTML layout: no text crosses a header or footer rule, no text overlaps, and all text is within the side margins. The cover caption sits inside the full-bleed cover photograph, 5 mm above its bottom edge, as before.
 - Both QR codes decode at 150 and 300 dpi to https://anaxabids.com.au/live/vernier-mechanical. The live page still needs to be published and retested before handover.
 - PDF is 6 A4 pages and under 4 MB, with embedded fonts and no file:/// links.
+
+
+## Provenance & quote fixes (31 Dec 2026)
+
+- Image provenance: 4 raster images placed in `after.pdf`. Licensed stock 2: cover `cover-process-plant-pexels.jpg` (Pexels, Robert So, Pexels License; verified on the Pexels page and feature-matched to the downloaded original) and page 2 `bolted-flanges-wikimedia.jpg` (Wikimedia Commons, Budakim, CC BY-SA 4.0; verified via the Commons API and feature-matched). AI-generated 2: `pump-laser-alignment.jpg` (p4) and `workshop-pipe-spools.jpg` (p5), each carrying a C2PA manifest naming Grok Imagine, trainedAlgorithmicMedia.
+- Added `image-register.md`; updated `photos/CREDITS.md` and `master/photos/CREDITS.md` to match.
+- Page 6 credit replaced with a two-line 8.2pt colophon: "Image credits: cover, Robert So / Pexels (Pexels License), cropped; page 2, Budakim / Wikimedia Commons, CC BY-SA 4.0, cropped. / Images on pp. 4 and 5 are AI-generated illustrations created for this fictional demonstration; they do not depict real sites, people or equipment." The block extends 4 mm beyond the text margins on each side so each line fits, and sits 5.1 pt below the referees note and 3.5 pt above the footer rule. Links kept. Pages 1–5 unchanged.
+- Quotes: no quoted statements attributed to staff, clients or referees in `after.pdf` or `content.json`. The referees line only says referees are available on request.
+- Rebuilt with `master/build_pdf.py`, which regenerated `pages/after-N.png` (150 dpi) and `pages/phone-after-N.png` (390 px). `master/master.zip` rebuilt.
+- Checks: QR on pages 1 and 6 decode to https://anaxabids.com.au/live/vernier-mechanical; minimum text 7.995 pt, the pre-existing 8pt CSS text rendered with rounding (unchanged by this fix); fonts embedded; no file:/// links; fictional label on all 6 pages; facts unchanged; PDF about 1.83 MB.

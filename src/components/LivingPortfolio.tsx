@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { AfterPageViewer } from "@/components/AfterPageViewer";
-import { PhotoCredits } from "@/components/PhotoCredits";
+import { ImageCredits } from "@/components/ImageCredits";
 import { COMPANY } from "@/lib/content";
 import { FICTIONAL_NOTICE, portfolioFontStack, type PortfolioContent } from "@/lib/portfolios";
 
@@ -216,7 +216,7 @@ export function LivingPortfolio({ portfolio }: { portfolio: PortfolioContent }) 
             {portfolio.contact.email} · {portfolio.contact.phone}
           </p>
           <p>{portfolio.contact.location}</p>
-          {portfolio.photoCredits ? <PhotoCredits credits={portfolio.photoCredits} /> : null}
+          {portfolio.imageRegister ? <ImageCredits register={portfolio.imageRegister} /> : null}
           <p className="fictional-line">{FICTIONAL_NOTICE}</p>
           <p>
             Want a living capability page like this for your business? Founding Client Offer $995 for the first 3

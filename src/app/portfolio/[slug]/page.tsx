@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PhotoCredits } from "@/components/PhotoCredits";
+import { ImageCredits } from "@/components/ImageCredits";
 import { PortfolioViewer } from "@/components/PortfolioViewer";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -98,7 +98,7 @@ export default async function PortfolioDetailPage({ params }: PageProps) {
               ))}
             </div>
             <p className="fictional-banner">{FICTIONAL_NOTICE}</p>
-            {portfolio.photoCredits ? <PhotoCredits credits={portfolio.photoCredits} /> : null}
+            {portfolio.imageRegister ? <ImageCredits register={portfolio.imageRegister} /> : null}
           </div>
         </section>
       </main>
