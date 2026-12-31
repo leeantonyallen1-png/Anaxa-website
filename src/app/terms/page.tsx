@@ -35,8 +35,8 @@ export default function TermsPage() {
       <p>
         Paid work is a fixed-price capability statement rebuild unless we agree otherwise in writing. The
         current rates are $995 AUD for the Founding Client Offer (first 3 clients) and $1,250 AUD for the
-        standard package thereafter. {OFFER_TERMS.bidcheckFounding} {COMPANY.gstNote}. The Free 10-Min
-        Scope Check is buyer-side feedback, not a free redesign.
+        standard package thereafter. {OFFER_TERMS.bidcheckFounding} {COMPANY.gstNote}. The free
+        readiness check scores the statement you send with tenders. It is not a free redesign.
       </p>
       <p>
         The Founding Client Offer includes a full 4–6 page capability statement PDF plus editable master,
@@ -119,8 +119,8 @@ export default function TermsPage() {
       <h2>Intellectual property</h2>
       <p>
         After full payment, you own the delivered capability statement PDF and editable master for your
-        business use. Anaxa may show anonymised process examples only with your written consent. The Redbank
-        Civil specimen on this site is a fictional demo, not a verified client case study.
+        business use. Anaxa may show anonymised process examples only with your written consent. The
+        portfolio demonstrations on this site are fictional, not verified client case studies.
       </p>
 
       <h2>Contact</h2>

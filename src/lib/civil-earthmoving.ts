@@ -5,7 +5,7 @@ export const CIVIL_TITLE = "Civil & Earthmoving Capability Statement WA | Anaxa"
 export const CIVIL_DESCRIPTION =
   "Evidence-backed civil and earthmoving capability statements for WA subcontractors. Show estimators your ABN, insurance limits, fleet and project proof. Perth, fixed price.";
 export const CIVIL_OG_DESCRIPTION =
-  "What WA civil estimators check in a capability statement, and a fictional before-and-after example from Redbank Civil & Earthmoving.";
+  "What WA civil estimators check in a capability statement, and a fictional civil demonstration from Mardella Civil & Earthworks.";
 export const CIVIL_OG_IMAGE_ALT = "Anaxa: capability statements for WA subcontractors";
 
 export const CIVIL_FAQS = [
@@ -35,14 +35,14 @@ export const CIVIL_FAQS = [
       "No. 12 months of hosted Living Capability Statement page access is included with every rebuild, with no forced subscription. The Always-Current Pass at $79/mo is optional. Cancelling the optional $79/mo Always-Current Pass during the first 12 months leaves your included 12-month live hosted Living Capability Statement page intact. Cancelling only pauses quarterly refreshes; the live page remains active for the full included 12 months before transitioning to the static Verified-As-At Contact Snapshot. BidCheck AU is a separate product at $79 for a single assessment or $99/mo.",
   },
   {
-    question: "Is the Redbank Civil & Earthmoving example a real client?",
+    question: "Is the Mardella Civil & Earthworks example a real client?",
     answer:
-      "No. Redbank Civil & Earthmoving is an illustrative fictional composite built by Anaxa to show a before and after from the same 2026 evidence pack.",
+      "No. Mardella Civil & Earthworks Pty Ltd is a fictional demonstration. It uses no real client data, endorsements or tender wins.",
   },
   {
-    question: "What does the Free 10-Min Scope Check include?",
+    question: "What does the free readiness check include?",
     answer:
-      "Send your current capability statement or website. Within 2 business days you receive a 1-page scorecard with 3 concrete shortcomings and 1 commercial improvement. It is buyer-side feedback, not a free redesign. When you are ready to proceed, the primary next step is Start my capability statement.",
+      "You answer a short set of questions about the statement you send with tenders. You get a readiness score and the gaps a buyer is likely to notice. It is not a free redesign. When you are ready to proceed, the enquiry path is the order form.",
   },
 ] as const;
 

@@ -17,7 +17,7 @@ Assessment requests and Capability Readiness Check submissions are stored in Pos
 - `/readiness-check` — free 3-minute Capability Readiness Check
 - `/portfolio` and `/portfolio/[slug]` — unlisted provisional fictional deliverables
 - `/live/[slug]` — living credentials pages; QR codes on the PDFs point here
-- `/live/redbank-civil` — earlier fictional specimen, URL unchanged
+- `/live/redbank-civil` — earlier fictional specimen, kept at the same URL for older printed QR codes, not linked from the site, and noindex
 
 Replace a portfolio by dropping new files into `public/portfolios/<slug>/` (`before.pdf`, `after.pdf`, `master.zip`, `pages/*.png`, optional `photos/` and `brand/`). The loader discovers page images from that folder, so renamed pages do not need a code change. Update `src/content/portfolios/<slug>/content.json` only when the facts change.
 

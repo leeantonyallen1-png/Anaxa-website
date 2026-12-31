@@ -6,7 +6,6 @@ const payload = {
     "https://anaxabids.com.au/",
     "https://anaxabids.com.au/readiness-check",
     "https://anaxabids.com.au/civil-earthmoving-capability-statement",
-    "https://anaxabids.com.au/live/redbank-civil",
   ],
 };
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Barlow, Barlow_Condensed, DM_Mono, IBM_Plex_Sans, Newsreader, Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
 import { AnalyticsTracker } from "@/components/AnalyticsTracker";
+import { LegacyAssessmentRedirect } from "@/components/LegacyAssessmentRedirect";
 import { HOME_DESCRIPTION, HOME_TITLE, SITE_URL, pageSocialMetadata } from "@/lib/seo";
 import "./globals.css";
 
@@ -82,6 +83,7 @@ export default function RootLayout({
     <html lang="en-AU">
       <body className={`${plex.variable} ${barlow.variable} ${jakarta.variable} ${grotesk.variable} ${newsreader.variable} ${barlowText.variable} ${dmMono.variable}`}>
         {children}
+        <LegacyAssessmentRedirect />
         <AnalyticsTracker />
       </body>
     </html>

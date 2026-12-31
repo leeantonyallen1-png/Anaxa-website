@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { FormEvent, useMemo, useState } from "react";
+import { orderSectorFromReadiness } from "@/lib/attribution";
 import { COMPANY } from "@/lib/content";
 import {
   READINESS_QUESTIONS,
@@ -16,6 +17,21 @@ import {
 import { captureSessionUtms, trackEvent } from "@/lib/analytics-client";
 
 type Step = "intro" | "questions" | "optional" | "results";
+
+function orderHref(sector: string, readinessId: string | null): string {
+  const params = new URLSearchParams();
+  if (sector) params.set("sector", sector);
+  if (readinessId) params.set("readiness_id", readinessId);
+  if (typeof window !== "undefined") {
+    const utm = captureSessionUtms(window.location.search);
+    if (utm.utm_source) params.set("utm_source", utm.utm_source);
+    if (utm.utm_medium) params.set("utm_medium", utm.utm_medium);
+    if (utm.utm_campaign) params.set("utm_campaign", utm.utm_campaign);
+    if (utm.utm_content) params.set("utm_content", utm.utm_content);
+  }
+  const query = params.toString();
+  return query ? `/order?${query}` : "/order";
+}
 
 const EMPTY: ReadinessAnswers = {
   sector: "",
@@ -107,7 +123,14 @@ export function ReadinessCheck() {
     try {
       const response = await fetch("/api/readiness-check", { method: "POST", body: form });
       const payload = (await response.json()) as { ok?: boolean; id?: string | null };
-      if (payload.id) setSubmissionId(payload.id);
+      if (payload.id) {
+        setSubmissionId(payload.id);
+        try {
+          sessionStorage.setItem("anaxa_readiness_id", payload.id);
+        } catch {
+          // The result stays usable if session storage is unavailable.
+        }
+      }
     } catch {
       // Results stay on screen even if storage is unavailable.
     }
@@ -138,6 +161,7 @@ export function ReadinessCheck() {
     setEnquiryStatus("saving");
     setEnquiryMessage("");
     try {
+      const utm = captureSessionUtms(window.location.search);
       const response = await fetch("/api/orders/enquiry", {
         method: "POST",
         headers: { "content-type": "application/json" },
@@ -145,15 +169,13 @@ export function ReadinessCheck() {
           contact_name: enquiryName,
           email: enquiryEmail,
           company_name: enquiryCompany,
-          trade_sector:
-            answers.sector === "civil-earthworks"
-              ? "Civil & Earthmoving"
-              : answers.sector === "industrial-maintenance"
-                ? "Plumbing & Mechanical"
-                : answers.sector === "mining-services"
-                  ? "Commercial Construction"
-                  : answers.sector,
+          trade_sector: orderSectorFromReadiness(answers.sector) || answers.sector,
           source: "readiness",
+          utm_source: utm.utm_source || null,
+          utm_medium: utm.utm_medium || null,
+          utm_campaign: utm.utm_campaign || null,
+          utm_content: utm.utm_content || null,
+          readiness_check_id: submissionId,
           intake_note: JSON.stringify({
             readiness_id: submissionId,
             score: result?.score,
@@ -241,7 +263,12 @@ export function ReadinessCheck() {
           >
             View a related demo document
           </Link>
-          <Link className="btn btn-ochre" href="/order" data-track-event="cta_start_statement" data-track-label="Request a founding place from readiness result">
+          <Link
+            className="btn btn-ochre"
+            href={orderHref(answers.sector, submissionId)}
+            data-track-event="cta_start_statement"
+            data-track-label="Request a founding place from readiness result"
+          >
             Request a founding place
           </Link>
         </div>

@@ -287,7 +287,7 @@ export function LiveCompanion() {
             <p className="gst-note">{COMPANY.gstNote}</p>
             <Link
               className="btn btn-ochre"
-              href="/#assessment"
+              href="/order"
               data-track-event="cta_start_statement"
               data-track-label="Start my capability statement"
             >
@@ -295,11 +295,11 @@ export function LiveCompanion() {
             </Link>
             <Link
               className="btn btn-dark"
-              href="/#scope-check"
+              href="/readiness-check"
               data-track-event="cta_free_scope_check"
-              data-track-label="Free 10-Min Scope Check"
+              data-track-label="Free Capability Readiness Check"
             >
-              Free 10-Min Scope Check
+              Free readiness check
             </Link>
           </aside>
         </div>

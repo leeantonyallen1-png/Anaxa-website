@@ -1,5 +1,3 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -26,7 +24,6 @@ export const metadata: Metadata = {
 
 export default async function PortfolioIndexPage() {
   const portfolios = await listPortfolios();
-  const redbankRegister = await readFile(path.join(process.cwd(), "public/photos/image-register.md"), "utf8");
 
   return (
     <>
@@ -120,44 +117,6 @@ export default async function PortfolioIndexPage() {
                 </article>
               );
             })}
-            <article className="editorial-specimen">
-              <p className="eyebrow">Earlier specimen</p>
-              <h2>Redbank Civil & Earthmoving</h2>
-              <p className="section-copy">
-                The original fictional WA civil before-and-after, kept at its existing URL. Illustrative
-                composite, not a verified client case study.
-              </p>
-              <p className="gst-note">{FICTIONAL_NOTICE}</p>
-              <div className="editorial-spreads">
-                <figure>
-                  <Image
-                    src="/before-1.png"
-                    alt="Redbank Civil before capability statement cover"
-                    width={900}
-                    height={1270}
-                    sizes="(min-width: 900px) 420px, 92vw"
-                    loading="lazy"
-                  />
-                  <figcaption>Before · page 1</figcaption>
-                </figure>
-                <figure>
-                  <Image
-                    src="/after-1.png"
-                    alt="Redbank Civil after capability statement cover"
-                    width={900}
-                    height={1270}
-                    sizes="(min-width: 900px) 420px, 92vw"
-                    loading="lazy"
-                  />
-                  <figcaption>After · page 1</figcaption>
-                </figure>
-              </div>
-              <div className="hero-actions">
-                <Link className="btn btn-dark" href="/live/redbank-civil" data-track-event="cta_live_demo" data-track-label="Redbank earlier specimen">
-                  Open Redbank living demo
-                </Link>
-              </div>
-            </article>
           </div>
         </section>
         <div className="wrap image-credits-foot">
@@ -168,7 +127,6 @@ export default async function PortfolioIndexPage() {
                 <ImageCredits key={item.slug} register={item.imageRegister} label={item.shortName || item.companyName} nested />
               ) : null,
             )}
-            <ImageCredits register={redbankRegister} label="Redbank Civil" nested />
           </details>
         </div>
       </main>

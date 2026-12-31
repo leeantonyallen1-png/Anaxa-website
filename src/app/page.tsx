@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { AssessmentForm } from "@/components/AssessmentForm";
-import { BeforeAfter } from "@/components/BeforeAfter";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { COMPANY, INCLUDED, OFFER_TERMS } from "@/lib/content";
@@ -70,7 +68,7 @@ const FAQS = [
   {
     question: "Can I see an example first?",
     answer:
-      "Yes. The portfolio shows three fictional sector demonstrations — civil earthworks, mining services and industrial shutdown — plus the earlier Redbank Civil specimen. None of these are real client files.",
+      "Yes. The portfolio shows three fictional sector demonstrations — civil earthworks, mining services and industrial shutdown. None of these are real client files.",
   },
 ];
 
@@ -131,7 +129,7 @@ export default async function Home() {
                       data-track-label={`Portfolio ${item.slug}`}
                     >
                       <Image
-                        src={cover ? pageThumbSrc(cover) : "/after-1.png"}
+                        src={cover ? pageThumbSrc(cover) : "/portfolios/mardella-civil/pages/after-1.png"}
                         alt={`${item.companyName} after capability statement cover`}
                         width={420}
                         height={594}
@@ -143,7 +141,7 @@ export default async function Home() {
                 })}
               </div>
               <p className="hero-preview-caption">
-                {FICTIONAL_NOTICE}. Three sector demonstrations. The earlier Redbank specimen remains at /live/redbank-civil.
+                {FICTIONAL_NOTICE}. Three sector demonstrations.
               </p>
             </aside>
           </div>
@@ -252,7 +250,7 @@ export default async function Home() {
                   <figure key={item.slug}>
                     <Link href={`/portfolio/${item.slug}`}>
                       <Image
-                        src={cover ? pageThumbSrc(cover) : "/after-1.png"}
+                        src={cover ? pageThumbSrc(cover) : "/portfolios/mardella-civil/pages/after-1.png"}
                         alt={`${item.companyName} after capability statement cover`}
                         width={420}
                         height={594}
@@ -270,31 +268,6 @@ export default async function Home() {
             <div className="hero-actions">
               <Link className="btn btn-dark" href="/portfolio">
                 Open the portfolio
-              </Link>
-            </div>
-          </div>
-        </section>
-
-        <section className="section" id="before-after">
-          <div className="wrap">
-            <div className="section-head">
-              <p className="badge">Fictional 2026 composite</p>
-              <h2>Earlier specimen: Redbank Civil before and after</h2>
-              <p className="section-copy">
-                Same business. Same 2026 evidence pack. The After specimen surfaces proof that was already
-                there and flags missing items as gaps. {FICTIONAL_NOTICE}.
-              </p>
-            </div>
-            <BeforeAfter />
-            <div className="download-row">
-              <a className="btn btn-dark" href="/Redbank-Civil-Before.pdf" download data-track-event="cta_pdf_download" data-track-label="Download Before PDF">
-                Download Before PDF
-              </a>
-              <a className="btn btn-ochre" href="/Redbank-Civil-After.pdf" download data-track-event="cta_pdf_download" data-track-label="Download After PDF">
-                Download After PDF
-              </a>
-              <Link className="btn btn-dark" href="/live/redbank-civil" data-track-event="cta_live_demo" data-track-label="Open Living Demo">
-                Open Living Demo
               </Link>
             </div>
           </div>
@@ -414,9 +387,9 @@ export default async function Home() {
                   </p>
                 </aside>
                 <div className="price-actions">
-                  <a className="btn btn-ochre btn-wide" href="#assessment" data-track-event="cta_start_statement" data-track-label="Start my capability statement">
+                  <Link className="btn btn-ochre btn-wide" href="/order" data-track-event="cta_start_statement" data-track-label="Start my capability statement">
                     Start my capability statement
-                  </a>
+                  </Link>
                   <Link
                     className="text-link"
                     href="/order"
@@ -437,9 +410,9 @@ export default async function Home() {
                   <li>The complimentary BidCheck AU assessment is not bundled by default in the $1,250 standard package.</li>
                 </ul>
                 <div className="price-actions">
-                  <a className="btn btn-dark btn-wide" href="#assessment" data-track-event="cta_start_statement" data-track-label="Start my capability statement">
+                  <Link className="btn btn-dark btn-wide" href="/order" data-track-event="cta_start_statement" data-track-label="Start my capability statement">
                     Start my capability statement
-                  </a>
+                  </Link>
                 </div>
               </article>
               <article className="price-card">
@@ -457,9 +430,9 @@ export default async function Home() {
                   <li>{OFFER_TERMS.passCancellation}</li>
                 </ul>
                 <div className="price-actions">
-                  <a className="btn btn-dark btn-wide" href="#assessment">
+                  <Link className="btn btn-dark btn-wide" href="/order">
                     Enquire about the Always-Current Pass
-                  </a>
+                  </Link>
                 </div>
               </article>
             </div>
@@ -491,45 +464,40 @@ export default async function Home() {
           </div>
         </section>
 
-        <section className="section section-dark" id="assessment">
-          <div className="wrap assessment-grid">
-            <div>
-              <p className="eyebrow ochre">Kickoff</p>
-              <h2>Start my capability statement</h2>
-              <p className="section-copy light">
-                Request a founding place to start an enquiry. Payment details are issued after a place is
-                reserved. The first 3 clients are the Founding Client Offer at $995 AUD flat, $497.50 deposit
-                and $497.50 on delivery. Thereafter the standard package is $1,250 AUD flat, $625 deposit and
-                $625 on delivery. Delivery is 5–7 business days from complete inputs.
-              </p>
-              <ul className="assessment-points">
-                <li>
-                  Founding Client Offer: $995 AUD, $497.50 deposit and $497.50 on final delivery. {COMPANY.gstNote}.
-                </li>
-                <li>
-                  Includes the 4–6 page PDF, editable master, 3–4 case studies, 1 revision round,
-                  Tender-Readiness Gap Checklist, 12 months hosted Living page, and 1 complimentary BidCheck
-                  AU assessment.
-                </li>
-                <li>No forced Always-Current Pass. The optional pass is $79/mo and can be cancelled anytime.</li>
-                <li>Direct fallback: {COMPANY.email}</li>
-              </ul>
-              <div className="hero-actions">
-                <Link
-                  className="btn btn-ochre"
-                  href="/order"
-                  data-track-event="cta_start_statement"
-                  data-track-label="Request a founding place"
-                >
-                  Request a founding place
-                </Link>
-                <Link className="btn btn-ghost-light" href="/readiness-check" data-track-event="cta_free_scope_check" data-track-label="Free Capability Readiness Check">
-                  Free readiness check
-                </Link>
-              </div>
-            </div>
-            <div id="scope-check">
-              <AssessmentForm />
+        <section className="section section-dark" id="enquiry">
+          <div className="wrap">
+            <p className="eyebrow ochre">Kickoff</p>
+            <h2>Start my capability statement</h2>
+            <p className="section-copy light">
+              Request a founding place to start an enquiry. Payment details are issued after a place is
+              reserved. The first 3 clients are the Founding Client Offer at $995 AUD flat, $497.50 deposit
+              and $497.50 on delivery. Thereafter the standard package is $1,250 AUD flat, $625 deposit and
+              $625 on delivery. Delivery is 5–7 business days from complete inputs.
+            </p>
+            <ul className="assessment-points">
+              <li>
+                Founding Client Offer: $995 AUD, $497.50 deposit and $497.50 on final delivery. {COMPANY.gstNote}.
+              </li>
+              <li>
+                Includes the 4–6 page PDF, editable master, 3–4 case studies, 1 revision round,
+                Tender-Readiness Gap Checklist, 12 months hosted Living page, and 1 complimentary BidCheck
+                AU assessment.
+              </li>
+              <li>No forced Always-Current Pass. The optional pass is $79/mo and can be cancelled anytime.</li>
+              <li>Direct fallback: {COMPANY.email}</li>
+            </ul>
+            <div className="hero-actions">
+              <Link
+                className="btn btn-ochre"
+                href="/order"
+                data-track-event="cta_start_statement"
+                data-track-label="Request a founding place"
+              >
+                Request a founding place
+              </Link>
+              <Link className="btn btn-ghost-light" href="/readiness-check" data-track-event="cta_free_scope_check" data-track-label="Free Capability Readiness Check">
+                Free readiness check
+              </Link>
             </div>
           </div>
         </section>

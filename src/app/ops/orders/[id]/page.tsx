@@ -61,6 +61,14 @@ export default async function OpsOrderPage({ params }: { params: Promise<{ id: s
             {order.contact_name} · {order.email}
           </p>
           <p className="muted">
+            Source {order.source}
+            {order.trade_sector ? ` · ${order.trade_sector}` : ""}
+            {order.utm_source ? ` · utm_source ${order.utm_source}` : " · no utm_source"}
+            {order.utm_campaign ? ` · utm_campaign ${order.utm_campaign}` : ""}
+            {order.utm_content ? ` · utm_content ${order.utm_content}` : ""}
+            {order.readiness_check_id ? ` · readiness ${order.readiness_check_id}` : ""}
+          </p>
+          <p className="muted">
             Fit {order.fit_score ?? "—"} ({order.fit_band ?? "unscored"} / {order.fit_decision}) · human minutes{" "}
             {order.human_minutes}
           </p>

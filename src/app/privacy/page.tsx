@@ -41,7 +41,7 @@ export default function PrivacyPage() {
         <li>Your name and email address</li>
         <li>Optional company, trade, WA location and phone details</li>
         <li>
-          A website URL and/or capability statement PDF you upload for a Free 10-Min Scope Check, Founding
+          A website URL and/or capability statement PDF you upload for a readiness check, Founding
           Client Offer, or standard package
         </li>
         <li>
@@ -62,7 +62,7 @@ export default function PrivacyPage() {
 
       <h2>How we use it</h2>
       <ul>
-        <li>To complete a Free 10-Min Scope Check and reply to you</li>
+        <li>To complete a readiness check and, if you ask, reply to you</li>
         <li>
           To deliver a Founding Client Offer or standard-package capability statement, living page, or
           optional Always-Current Pass
@@ -107,7 +107,7 @@ export default function PrivacyPage() {
       <p>
         A hosted living capability page, if you approve one, is a public verification page. It is kept
         separate from private tender documents. Only claims you have signed off may appear there. The
-        Redbank Civil page on this website is an illustrative fictional composite, not a real client file.
+        fictional demonstration pages on this website are illustrative only, not real client files.
       </p>
 
       <h2>Storage and overseas disclosure</h2>

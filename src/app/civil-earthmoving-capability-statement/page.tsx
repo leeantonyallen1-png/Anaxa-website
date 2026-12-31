@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { BeforeAfter } from "@/components/BeforeAfter";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import {
@@ -93,7 +92,7 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               <div className="hero-actions">
                 <Link
                   className="btn btn-ochre"
-                  href="/#assessment"
+                  href="/order"
                   data-track-event="cta_start_statement"
                   data-track-label="Start my capability statement"
                 >
@@ -101,21 +100,21 @@ export default function CivilEarthmovingCapabilityStatementPage() {
                 </Link>
                 <Link
                   className="btn btn-ghost-light"
-                  href="/#scope-check"
+                  href="/readiness-check"
                   data-track-event="cta_free_scope_check"
-                  data-track-label="Free 10-Min Scope Check"
+                  data-track-label="Free Capability Readiness Check"
                 >
-                  Free 10-Min Scope Check
+                  Free readiness check
                 </Link>
               </div>
               <p className="seo-hero-note">
                 <Link
                   className="text-link seo-hero-link"
-                  href="/live/redbank-civil"
+                  href="/portfolio/mardella-civil"
                   data-track-event="cta_live_demo"
-                  data-track-label="See the fictional before-and-after demo"
+                  data-track-label="See the fictional Mardella civil demo"
                 >
-                  See the fictional before-and-after demo
+                  See the fictional Mardella civil demo
                 </Link>
               </p>
               <p className="seo-hero-note">
@@ -124,25 +123,25 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               </p>
             </div>
             <aside className="hero-preview">
-              <p className="live-companion-badge">Fictional 2026 composite</p>
+              <p className="live-companion-badge">Fictional demonstration</p>
               <Link
-                href="/live/redbank-civil"
+                href="/portfolio/mardella-civil"
                 className="hero-preview-link"
                 data-track-event="cta_live_demo"
-                data-track-label="Redbank live demo preview"
+                data-track-label="Mardella civil demo preview"
               >
                 <Image
-                  src="/after-1.png"
-                  alt="After cover of the fictional Redbank Civil & Earthmoving capability statement, built from the same 2026 evidence pack."
-                  width={1242}
-                  height={1756}
+                  src="/portfolios/mardella-civil/pages/after-1.png"
+                  alt="Cover of the fictional Mardella Civil & Earthworks capability statement demonstration."
+                  width={1240}
+                  height={1754}
                   sizes="(min-width: 900px) 340px, 86vw"
                   priority
                 />
               </Link>
               <p className="hero-preview-caption">
-                Illustrative fictional composite. Page 1 QR opens the live verification companion at
-                anaxabids.com.au/live/redbank-civil
+                Fictional illustrative deliverable — no real client data. The living credentials page is
+                anaxabids.com.au/live/mardella-civil
               </p>
             </aside>
           </div>
@@ -296,60 +295,55 @@ export default function CivilEarthmovingCapabilityStatementPage() {
         <section className="section section-stone" id="before-after">
           <div className="wrap">
             <div className="section-head">
-              <p className="badge">Fictional 2026 composite</p>
-              <h2>See a before and after: Redbank Civil & Earthmoving</h2>
+              <p className="badge">Fictional demonstration</p>
+              <h2>See the Mardella civil demonstration</h2>
             </div>
             <aside className="integrity-note">
               <p className="eyebrow">Evidence Integrity Note</p>
               <p>
-                Redbank Civil & Earthmoving is an <strong>illustrative fictional composite</strong>
-                , not a client. It was built by Anaxa as a before and after from the same 2026
-                evidence pack, so you can see what changes when existing proof is surfaced rather
-                than added.
+                Mardella Civil & Earthworks Pty Ltd is a <strong>fictional demonstration</strong>,
+                not a client. No real client data, endorsements or tender wins are shown. The
+                portfolio page holds the before and after documents so you can see how existing
+                civil proof is set out for a buyer.
               </p>
             </aside>
+            <p className="seo-copy">
+              Earthworks, subdivisions and civil infrastructure across Perth’s south-east and Peel.
+              The demonstration overview says the business was founded in 2016 and is based on South
+              Western Highway, and that it delivers bulk earthworks, greenfield subdivisions, road
+              pavements and deep stormwater drainage.
+            </p>
             <ul className="seo-list">
               <li>
-                <strong>Before:</strong> no ABN on the cover, a Hotmail address, insurance
-                &quot;available on request&quot; with no dollar limits, and projects buried in a
-                misaligned table.
+                <strong>Before:</strong> the cover opens with a general company description and
+                values. It gives no project results, insurance limits or hours worked, and no live
+                verification link. The project table lists work and location, without contract
+                values or dates.
               </li>
               <li>
-                <strong>After:</strong> page 1 shows ABN/ACN, public liability, WA workers
-                compensation, plant and contract works limits, and ISO 9001 scope. The work and
-                region lead the page. Six 2024–2026 projects are listed with values, and a QR code
-                opens the live verification page.
+                <strong>After:</strong> the cover leads with the civil work and a short proof line,
+                and a QR code opens the living credentials page. Four FY25–26 packages are written
+                up with values, and safety figures are shown with hours worked.
               </li>
             </ul>
-            <BeforeAfter />
             <div className="hero-actions">
               <Link
                 className="btn btn-ochre"
-                href="/live/redbank-civil"
+                href="/portfolio/mardella-civil"
                 data-track-event="cta_live_demo"
-                data-track-label="Open the live demo"
+                data-track-label="Open the Mardella civil demo"
               >
-                Open the live demo
+                Open the Mardella civil demo
+              </Link>
+              <Link
+                className="btn btn-dark"
+                href="/live/mardella-civil"
+                data-track-event="cta_live_demo"
+                data-track-label="Open the Mardella living page"
+              >
+                Open the living credentials page
               </Link>
             </div>
-            <p className="seo-copy seo-download-links">
-              <a
-                className="text-link"
-                href="/Redbank-Civil-Before.pdf"
-                data-track-event="cta_pdf_download"
-                data-track-label="Download the Before PDF"
-              >
-                Download the Before PDF
-              </a>
-              <a
-                className="text-link"
-                href="/Redbank-Civil-After.pdf"
-                data-track-event="cta_pdf_download"
-                data-track-label="Download the After PDF"
-              >
-                Download the After PDF
-              </a>
-            </p>
           </div>
         </section>
 
@@ -433,11 +427,11 @@ export default function CivilEarthmovingCapabilityStatementPage() {
                     </td>
                   </tr>
                   <tr>
-                    <th scope="row">Free 10-Min Scope Check</th>
+                    <th scope="row">Capability Readiness Check</th>
                     <td data-label="Price">Free</td>
                     <td data-label="What's included">
-                      Send your current PDF or website. Within 2 business days you get a 1-page
-                      scorecard with 3 concrete shortcomings and 1 commercial improvement.
+                      A short set of questions about the statement you send with tenders. You get a
+                      readiness score and the gaps a buyer is likely to notice. No payment is required.
                     </td>
                   </tr>
                 </tbody>
@@ -459,7 +453,7 @@ export default function CivilEarthmovingCapabilityStatementPage() {
             <div className="hero-actions">
               <Link
                 className="btn btn-ochre"
-                href="/#assessment"
+                href="/order"
                 data-track-event="cta_start_statement"
                 data-track-label="Start my capability statement"
               >
@@ -467,11 +461,11 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               </Link>
               <Link
                 className="btn btn-dark"
-                href="/#scope-check"
+                href="/readiness-check"
                 data-track-event="cta_free_scope_check"
-                data-track-label="Free 10-Min Scope Check"
+                data-track-label="Free Capability Readiness Check"
               >
-                Free 10-Min Scope Check
+                Free readiness check
               </Link>
             </div>
           </div>
@@ -493,23 +487,21 @@ export default function CivilEarthmovingCapabilityStatementPage() {
           </div>
         </section>
 
-        <section className="section section-dark" id="assessment">
+        <section className="section section-dark" id="enquiry">
           <div className="wrap">
             <div className="section-head">
               <p className="eyebrow ochre">Kickoff</p>
               <h2>Start my capability statement</h2>
             </div>
             <p className="section-copy light">
-              Request a founding place to start an enquiry. Payment details are issued after a place is reserved. Prefer a
-              low-pressure first step? Send your current capability statement or website for a Free
-              10-Min Scope Check. Within 2 business days you&apos;ll get a 1-page scorecard with 3
-              concrete shortcomings and 1 commercial improvement, written from the buyer&apos;s side.
-              No pitch deck and no free redesign.
+              Request a founding place to start an enquiry. Payment details are issued after a place is reserved.
+              Prefer a low-pressure first step? Take the free readiness check. It scores the statement you
+              send with tenders and names the gaps a buyer is likely to notice.
             </p>
             <div className="hero-actions">
               <Link
                 className="btn btn-ochre"
-                href="/#assessment"
+                href="/order"
                 data-track-event="cta_start_statement"
                 data-track-label="Start my capability statement"
               >
@@ -517,11 +509,11 @@ export default function CivilEarthmovingCapabilityStatementPage() {
               </Link>
               <Link
                 className="btn btn-ghost-light"
-                href="/#scope-check"
+                href="/readiness-check"
                 data-track-event="cta_free_scope_check"
-                data-track-label="Free 10-Min Scope Check"
+                data-track-label="Free Capability Readiness Check"
               >
-                Free 10-Min Scope Check
+                Free readiness check
               </Link>
             </div>
             <p className="seo-email">
