@@ -107,7 +107,7 @@ export default function PrivacyPage() {
       <p>
         A hosted living capability page, if you approve one, is a public verification page. It is kept
         separate from private tender documents. Only claims you have signed off may appear there. The
-        Redbank Civil page on this website is an illustrative fictional composite, not a real client file.
+        fictional demonstration pages on this website are illustrative only, not real client files.
       </p>
 
       <h2>Storage and overseas disclosure</h2>

@@ -119,8 +119,8 @@ export default function TermsPage() {
       <h2>Intellectual property</h2>
       <p>
         After full payment, you own the delivered capability statement PDF and editable master for your
-        business use. Anaxa may show anonymised process examples only with your written consent. The Redbank
-        Civil specimen on this site is a fictional demo, not a verified client case study.
+        business use. Anaxa may show anonymised process examples only with your written consent. The
+        portfolio demonstrations on this site are fictional, not verified client case studies.
       </p>
 
       <h2>Contact</h2>

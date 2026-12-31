@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { BeforeAfter } from "@/components/BeforeAfter";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { COMPANY, INCLUDED, OFFER_TERMS } from "@/lib/content";
@@ -69,7 +68,7 @@ const FAQS = [
   {
     question: "Can I see an example first?",
     answer:
-      "Yes. The portfolio shows three fictional sector demonstrations — civil earthworks, mining services and industrial shutdown — plus the earlier Redbank Civil specimen. None of these are real client files.",
+      "Yes. The portfolio shows three fictional sector demonstrations — civil earthworks, mining services and industrial shutdown. None of these are real client files.",
   },
 ];
 
@@ -130,7 +129,7 @@ export default async function Home() {
                       data-track-label={`Portfolio ${item.slug}`}
                     >
                       <Image
-                        src={cover ? pageThumbSrc(cover) : "/after-1.png"}
+                        src={cover ? pageThumbSrc(cover) : "/portfolios/mardella-civil/pages/after-1.png"}
                         alt={`${item.companyName} after capability statement cover`}
                         width={420}
                         height={594}
@@ -142,7 +141,7 @@ export default async function Home() {
                 })}
               </div>
               <p className="hero-preview-caption">
-                {FICTIONAL_NOTICE}. Three sector demonstrations. The earlier Redbank specimen remains at /live/redbank-civil.
+                {FICTIONAL_NOTICE}. Three sector demonstrations.
               </p>
             </aside>
           </div>
@@ -251,7 +250,7 @@ export default async function Home() {
                   <figure key={item.slug}>
                     <Link href={`/portfolio/${item.slug}`}>
                       <Image
-                        src={cover ? pageThumbSrc(cover) : "/after-1.png"}
+                        src={cover ? pageThumbSrc(cover) : "/portfolios/mardella-civil/pages/after-1.png"}
                         alt={`${item.companyName} after capability statement cover`}
                         width={420}
                         height={594}
@@ -269,31 +268,6 @@ export default async function Home() {
             <div className="hero-actions">
               <Link className="btn btn-dark" href="/portfolio">
                 Open the portfolio
-              </Link>
-            </div>
-          </div>
-        </section>
-
-        <section className="section" id="before-after">
-          <div className="wrap">
-            <div className="section-head">
-              <p className="badge">Fictional 2026 composite</p>
-              <h2>Earlier specimen: Redbank Civil before and after</h2>
-              <p className="section-copy">
-                Same business. Same 2026 evidence pack. The After specimen surfaces proof that was already
-                there and flags missing items as gaps. {FICTIONAL_NOTICE}.
-              </p>
-            </div>
-            <BeforeAfter />
-            <div className="download-row">
-              <a className="btn btn-dark" href="/Redbank-Civil-Before.pdf" download data-track-event="cta_pdf_download" data-track-label="Download Before PDF">
-                Download Before PDF
-              </a>
-              <a className="btn btn-ochre" href="/Redbank-Civil-After.pdf" download data-track-event="cta_pdf_download" data-track-label="Download After PDF">
-                Download After PDF
-              </a>
-              <Link className="btn btn-dark" href="/live/redbank-civil" data-track-event="cta_live_demo" data-track-label="Open Living Demo">
-                Open Living Demo
               </Link>
             </div>
           </div>
