@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { PhotoCredits } from "@/components/PhotoCredits";
+import { PortfolioViewer } from "@/components/PortfolioViewer";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
-import { splitPagePngs } from "@/lib/portfolio-pages";
+import { pageThumbSrc, splitPagePngs } from "@/lib/portfolio-pages";
 import { FICTIONAL_NOTICE, listPortfolios, sectorLabel } from "@/lib/portfolios";
 import { SITE_URL, pageSocialMetadata } from "@/lib/seo";
 
@@ -17,7 +19,6 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title,
   description,
-  robots: { index: false, follow: false },
   ...pageSocialMetadata({ title, description, url }),
 };
 
@@ -37,46 +38,71 @@ export default async function PortfolioIndexPage() {
             <h1>See the work before you enquire.</h1>
             <p className="lede">
               These pages show how an evidence-backed capability statement and living credentials page are
-              structured. Every specimen is fictional. The current documents are provisional.
+              structured. Every specimen is a fictional demonstration. No real client data, endorsements or
+              tender wins are shown.
             </p>
           </div>
         </section>
         <section className="section">
           <div className="wrap editorial-gallery">
             <p className="fictional-banner">{FICTIONAL_NOTICE}</p>
-            {portfolios.map((item) => {
+            {portfolios.map((item, index) => {
               const pages = splitPagePngs(item.files.pagePngs);
+              const beforeThumb = pages.before[0] ? pageThumbSrc(pages.before[0]) : "";
+              const afterThumb = pages.after[0] ? pageThumbSrc(pages.after[0]) : "";
               return (
                 <article key={item.slug} className="editorial-specimen">
                   <p className="eyebrow">{sectorLabel(item.sectorKey)}</p>
                   <h2>{item.companyName}</h2>
                   <p className="section-copy">{item.tagline}</p>
-                  <p className="gst-note">{item.fictionalNotice}</p>
+                  <p className="gst-note">{item.fictionalNotice}. Fictional demonstration — no implied endorsement.</p>
                   <div className="editorial-spreads">
                     <figure>
                       <Image
-                        src={pages.before[0]}
+                        src={beforeThumb}
                         alt={`${item.companyName} before capability statement cover`}
-                        width={900}
-                        height={1270}
+                        width={420}
+                        height={594}
                         sizes="(min-width: 900px) 420px, 92vw"
+                        loading={index === 0 ? "eager" : "lazy"}
                       />
                       <figcaption>Before · page 1</figcaption>
                     </figure>
                     <figure>
                       <Image
-                        src={pages.after[0]}
+                        src={afterThumb}
                         alt={`${item.companyName} after capability statement cover`}
-                        width={900}
-                        height={1270}
+                        width={420}
+                        height={594}
                         sizes="(min-width: 900px) 420px, 92vw"
+                        loading={index === 0 ? "eager" : "lazy"}
                       />
                       <figcaption>After · page 1</figcaption>
                     </figure>
                   </div>
+                  <div className="editorial-improvements">
+                    <h3>Three procurement improvements</h3>
+                    {item.improvements.map((improvement, improvementIndex) => (
+                      <article key={improvement.title}>
+                        <h4>
+                          {improvementIndex + 1}. {improvement.title}
+                        </h4>
+                        <p>
+                          <strong>Before.</strong> {improvement.before}
+                        </p>
+                        <p>
+                          <strong>After.</strong> {improvement.after}
+                        </p>
+                        <p>
+                          <strong>Why procurement cares.</strong> {improvement.whyProcurementCares}
+                        </p>
+                      </article>
+                    ))}
+                  </div>
+                  <PortfolioViewer portfolio={item} />
                   <div className="hero-actions">
                     <Link className="btn btn-dark" href={`/portfolio/${item.slug}`}>
-                      Inspect every page
+                      Open the full document page
                     </Link>
                     <Link
                       className="btn btn-ochre"
@@ -87,6 +113,7 @@ export default async function PortfolioIndexPage() {
                       Open living page
                     </Link>
                   </div>
+                  {item.photoCredits ? <PhotoCredits credits={item.photoCredits} /> : null}
                 </article>
               );
             })}
@@ -106,6 +133,7 @@ export default async function PortfolioIndexPage() {
                     width={900}
                     height={1270}
                     sizes="(min-width: 900px) 420px, 92vw"
+                    loading="lazy"
                   />
                   <figcaption>Before · page 1</figcaption>
                 </figure>
@@ -116,6 +144,7 @@ export default async function PortfolioIndexPage() {
                     width={900}
                     height={1270}
                     sizes="(min-width: 900px) 420px, 92vw"
+                    loading="lazy"
                   />
                   <figcaption>After · page 1</figcaption>
                 </figure>

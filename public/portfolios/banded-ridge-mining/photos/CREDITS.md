@@ -1,13 +1,14 @@
-# Photography & Imagery Credits — Banded Ridge Mining Services (Demo Portfolio)
+# Photography & Imagery Credits — Banded Ridge Mining Services (v3 Demo Portfolio)
 
-All five site photographs in this folder were bespoke-generated specifically for this fictional Anaxa demonstration portfolio using Grok Bot's integrated image generator (`generateImage`), styled as sunlit Western Australian Pilbara and Goldfields documentary site photography with zero real company logos, zero watermarks, and zero real client sites depicted.
+All photographs are labelled as illustrative for this fictional Anaxa demonstration portfolio. Zero real mining company logos, zero watermarks, and zero real client endorsements are depicted.
 
-| File | Subject | Treatment & Usage | Licence / Source |
+| File | Subject | Page Usage | Source & Licence |
 |---|---|---|---|
-| `hero-haul-road.jpg` | Heavy motor grader and off-highway water cart on a Pilbara red-ironstone haul road at dawn | Full-bleed dark-overlaid Page 1 cover hero (`after.pdf`) | Bespoke AI-generated editorial site photography for Anaxa (unrestricted commercial use) |
-| `prestart-muster.jpg` | Four remote mine-site crew members in hi-vis conducting a morning pre-start safety talk beside a white mine-spec 4×4 utility | Page 2 operational safety & mobilisation feature strip (`after.pdf`) | Bespoke AI-generated editorial site photography for Anaxa (unrestricted commercial use) |
-| `fleet-adt.jpg` | Articulated dump truck hauling ironstone overburden on an open-pit mine bench | Page 3 mobile plant fleet feature (`after.pdf`) and Page 1 cover inset (`before.pdf`) | Bespoke AI-generated editorial site photography for Anaxa (unrestricted commercial use) |
-| `fitter-workshop.jpg` | Heavy-duty diesel fitter inspecting hydraulic lines on a mining motor grader under an outback steel shade bay | Page 4 workforce & maintenance support feature (`after.pdf`) | Bespoke AI-generated editorial site photography for Anaxa (unrestricted commercial use) |
-| `rom-pad.jpg` | Elevated view of a remote WA Goldfields ROM pad with wheel loader and tracked excavator beside stockpiles | Page 5 remote-site case studies banner (`after.pdf`) | Bespoke AI-generated editorial site photography for Anaxa (unrestricted commercial use) |
+| `cover-wa-openpit.jpg` | Panoramic view of open-pit benches and haul ramps in Western Australia (Fimiston Open Pit, Aug 2019) | Page 1 full-bleed dark ironstone cover | Wikimedia Commons — Photo by Alexey V. Kurochkin, **CC BY-SA 4.0** (`https://commons.wikimedia.org/wiki/File:Fimiston_Open_Pit_(Super_Pit)_gold_mine_Western_Australia_2019_Aug.jpg`) |
+| `pilbara-ironstone-site.jpg` | Pilbara ironstone ridge foreground overlooking remote WA processing infrastructure (2008) | Page 5 left-rail documentary strip (replaces v2 glossy pre-start stock photo) | Wikimedia Commons — Photo by Geez-oz, **CC BY-SA 3.0** (`https://commons.wikimedia.org/wiki/File:Cloudbreak_Mine_-_Pilbara_WA-2008.jpg`) |
+| `fitter-workshop.jpg` | Heavy-duty diesel fitter inspecting hydraulic lines under a remote steel shade bay | Page 2 documentary maintenance strip | Bespoke illustrative asset generated for Anaxa (unrestricted commercial use; illustrative only) |
+| `fleet-adt.jpg` | Articulated dump truck hauling ironstone overburden along an open-pit bench | Page 3 photo-dominant fleet plate | Bespoke illustrative asset generated for Anaxa (unrestricted commercial use; illustrative only) |
+| `hero-haul-road.jpg` | Motor grader and off-highway water cart maintaining an unsealed Pilbara haul road | Page 4 BR-CS-01 feature (sole grader + water-cart image in v3) | Bespoke illustrative asset generated for Anaxa (unrestricted commercial use; illustrative only) |
+| `rom-pad.jpg` | Remote WA Goldfields ROM pad with wheel loader and tracked excavator beside stockpiles | Page 4 BR-CS-02 feature | Bespoke illustrative asset generated for Anaxa (unrestricted commercial use; illustrative only) |
 
-**Compliance note:** No real mining companies, real client logos, or real personnel are depicted. All images are illustrative assets for a fictional capability statement demonstration.
+**Removed from v2:** `prestart-muster.jpg` (glossy stock-like pre-start muster) and `cover-mine-hero.jpg` (duplicated grader + water-cart subject with Page 4).

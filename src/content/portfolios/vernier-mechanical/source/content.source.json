@@ -10,20 +10,19 @@
   "verifiedAsAt": "31 Dec 2026",
   "liveUrl": "https://anaxabids.com.au/live/vernier-mechanical",
   "brand": {
-    "primary": "#0F1C2E",
-    "secondary": "#2B3E55",
+    "primary": "#0E1B2B",
+    "secondary": "#263241",
     "accent": "#0E7490",
-    "signalAmber": "#D97706",
-    "background": "#F4F7FA",
+    "signalAmber": "#B45309",
+    "background": "#FFFFFF",
     "headingFont": "Space Grotesk",
     "bodyFont": "IBM Plex Sans",
-    "monoFont": "IBM Plex Mono",
-    "logoSvgPath": "/workspace/anaxa-portfolios/shutdown/master/logo.svg",
-    "logoDarkSvgPath": "/workspace/anaxa-portfolios/shutdown/master/logo-dark.svg",
-    "photoStyle": "Cool-toned technical industrial documentary photography — crisp steel-blue facility lighting, sharp architectural framing of process piping, flanged joints, laser alignment and workshop spool fabrication.",
-    "tone": "Engineered, schedule-disciplined, tolerance-driven and procurement-direct — written for shutdown superintendents, reliability engineers and turnaround category managers."
+    "logoSvgPath": "/workspace/anaxa-portfolios/v2/shutdown/master/logo.svg",
+    "logoDarkSvgPath": "/workspace/anaxa-portfolios/v2/shutdown/master/logo-dark.svg",
+    "photoStyle": "Cool-toned technical industrial photography — real licensed photographs on the cover (tall crop) and page 2 (bolted flanges), retained illustrative photographs on pages 4 and 5, on crisp white paper, with no floating badges or boxed frames (all imagery labelled illustrative).",
+    "tone": "Engineered, schedule-disciplined, calm and procurement-direct — written for WA maintenance superintendents, shutdown managers, reliability engineers and contracts teams."
   },
-  "overview": "Vernier Mechanical & Shutdowns Pty Ltd is a Western Australian mechanical maintenance and planned-shutdown contractor operating from a 1,400 m² overhaul and spool-fabrication workshop in Henderson WA. We deliver critical-path mechanical turnarounds, pressure piping changeouts, rotating equipment overhauls, heavy rigging and permit-controlled confined-space execution for alumina refineries, mineral processing plants, gas-adjacent utility terminals and industrial water treatment facilities across WA.",
+  "overview": "Vernier Mechanical & Shutdowns Pty Ltd is a Western Australian mechanical maintenance and planned-shutdown contractor operating from a 1,400 m² overhaul and spool-fabrication bay in Henderson WA. By pre-fabricating, trial-fitting and hydrotesting pipe spools off site before the plant comes down, our 38 permanent trades scale cleanly to 95+ personnel inside 72–168 hour windows across WA alumina refineries, Goldfields mineral plants, Pilbara utility terminals and Kwinana industrial water facilities.",
   "capabilities": [
     {
       "code": "CAP-01",
@@ -389,37 +388,58 @@
   },
   "improvements": [
     {
-      "title": "10-Second Pre-Qual Strip & Live Evidence Verification on Page 1",
-      "before": "Insurances, safety numbers, workforce scale and compliance records were buried or omitted — forcing a buyer to send 3–4 follow-up emails just to confirm $20M PL cover, WA Workers' Comp and active expiries.",
-      "after": "Page 1 leads with an engineered pre-qual band showing all 4 insurance policies with exact DD MMM YYYY expiries, Document-Reviewed / Client-Supplied badges, 3-year safety hours, peak shutdown mobilisation capacity (38 core / 95+ peak) and a scannable QR code linked to the live credentials page.",
-      "whyProcurementCares": "Turnaround category managers and pre-qualification portals screen dozens of subcontractors in minutes. Putting verified limits, exact expiry dates and a live check link on Page 1 eliminates administrative friction and moves the bidder straight to technical evaluation."
+      "title": "From '0 LTIs' and 'fully insured' claims (before.pdf, page 3) to verifiable denominators & a clean procurement evidence schedule",
+      "before": "The original 3-page document stated on page 3 (before.pdf): 'We maintain an excellent safety record with 0 LTIs'; 'Vernier Mechanical & Shutdowns Pty Ltd is fully insured for industrial maintenance and shutdown operations in Western Australia'; and 'We operate an internal HSEQ management system aligned with Australian industry standards'. It gave no exposure hours, no MTI/RWI disclosure, no policy limits or expiry dates, and no way to verify current compliance.",
+      "after": "The rebuilt 6-page monograph presents a clean 3-year safety table (326,500 exposure hours across core and casual shutdown labour, 0 LTI, 1 MTI, 1 RWI, cumulative TRIFR 6.13, FY26 TRIFR 0.00), explicitly discloses that the internal HSEQ system is aligned to ISO 45001/9001 principles without claiming third-party certification, and places all four insurance policies ($20M PL, Statutory WA WC, $10M Contract Works, $4.5M Plant/Tooling) with exact DD MMM YYYY expiries and plain-text Document-Reviewed / Client-Supplied statuses in a single typographic register — backed by a discreet 19 mm scannable QR code to the live credentials page.",
+      "whyProcurementCares": "Contracts and HSE pre-qualification reviewers reject claims such as '0 LTIs' (before.pdf, page 3) if no exposure hours are given. They also cannot shortlist a contractor without verifiable policy limits and expiry dates. Putting an honest, scannable register on page 6 plus a live verification link cuts pre-qual back-and-forth from days to minutes."
     },
     {
-      "title": "Unquantified Shutdown Claims Replaced with Schedule, QA & Denominator Proof",
-      "before": "Generic claims like 'quality workmanship on time and on budget' and '0 LTIs — Zero Harm is our #1 priority' with 4 one-line project titles that lacked values, window durations, shift structures or QA pass rates.",
-      "after": "Four reconciled case studies ($4.16M total) specifying exact shutdown windows (72–120 hrs), shift sizes, hydrotest pressure & zero-leak results, 100% NDE weld pass rates, ±0.02 mm laser alignment vibration drops, and an honest 3-year safety table (326,500 hrs, 0 LTI, 1 MTI, 1 RWI, TRIFR 6.13).",
-      "whyProcurementCares": "Process-plant shutdowns cost asset owners tens of thousands of dollars per hour of overrun. Procurement and reliability engineers shortlist contractors who prove schedule discipline, flange/weld QA and honest safety denominators rather than repeating boilerplate safety slogans."
+      "title": "From generic service bullets on 'planned and unplanned plant outages' (before.pdf, page 1) to four reconciled WA outage case studies with engineering tolerances",
+      "before": "The original statement offered 'Experienced shutdown crews available for planned and unplanned plant outages across WA' (before.pdf, page 1) and summarised its projects as 'Our team has successfully completed numerous mechanical maintenance and shutdown scopes for major industrial operators across WA' (before.pdf, page 2). It listed broad trade services and unnamed past jobs with no outage durations, crew sizes, contract values, NDE weld pass rates, vibration figures or handback performance.",
+      "after": "Four reconciled WA case studies totalling $4.16M (alumina refinery 120-hr outage handed back 4.5 hrs early with 18 joints hydrotested at 1.5× design / 0 leaks; Goldfields mill 96-hr spool changeout with 34 pre-trialled spools and 100% first-pass NDE across 62 field welds; Kwinana water RO pump overhaul cutting vibration from 5.8 to 1.1 mm/s RMS at ±0.02 mm laser alignment; Pilbara utility 96-hr heat-exchanger bundle pull with 100% ASME PCC-1 torque QA before nitrogen purge), each written in a distinct editorial format.",
+      "whyProcurementCares": "Shutdown superintendents and reliability engineers shortlist contractors on proof of schedule handback and leak-free startup. Named tolerances (±0.02 mm, 1.5× hydrotest, 100% first-pass NDE, 4.5 hrs early handback) let technical evaluators compare capability directly against their outage risk register."
     },
     {
-      "title": "Engineered Turnaround Readiness Gantt, Named Leadership & Calibrated Tooling Register",
-      "before": "No visibility of how Vernier prepares before a plant window opens, who runs the shift on site, or whether they own calibrated torque and alignment equipment versus hiring it ad hoc.",
-      "after": "Includes a T-12w to T+7d Shutdown Execution Gantt visual, 4 named leaders with real WA HRWL/Permit/P6 credentials, a 38-core / 62-casual workforce breakdown, and an owned Henderson workshop + NATA-calibrated tooling register.",
-      "whyProcurementCares": "A shutdown succeeds or fails before the isolation permit is even signed. Showing P6 workpack readiness, pre-vetted VOC labour depth and owned NATA-calibrated hydraulic torque and hydrotest tooling proves the contractor can mobilise without delaying critical path."
+      "title": "From unsubstantiated 'Our experienced team of tradespeople' copy (before.pdf, page 1) to a T-12w readiness model, named leaders & owned NATA-calibrated tooling",
+      "before": "The original brochure described its team on page 2 (before.pdf) as 'a core team of qualified mechanical fitters, boilermakers, riggers and supervisors' and said 'We maintain our own workshop in Henderson and a range of mechanical maintenance tools, welding equipment, torque tooling and rigging gear', with no visibility of permanent versus casual labour depth, high-risk licences, workshop pre-fabrication capacity or readiness gates.",
+      "after": "The rebuilt monograph maps Vernier's T-12w to T+7d turnaround readiness schedule directly on white paper, details the 38 permanent core trades plus 62 VOC-current casual pool (95+ peak), names four fictional delivery leaders with WA HRWL/P6/Permit Authority credentials, and itemises the 1,400 m² Henderson workshop (10 t gantry crane) and owned NATA-calibrated hydraulic torque sets, laser alignment units, portable flange facers and 100-bar hydrotest rigs.",
+      "whyProcurementCares": "Plant shutdowns fail before the isolation permit is signed when contractors rely on last-minute labour hire or hired uncalibrated tooling. Demonstrating off-site Henderson pre-fabrication, 100% pre-T-2w VOC clearance and owned NATA-calibrated tooling proves the contractor can mobilise without risking critical path."
     }
   ],
   "files": {
-    "beforePdf": "/workspace/anaxa-portfolios/shutdown/before.pdf",
-    "afterPdf": "/workspace/anaxa-portfolios/shutdown/after.pdf",
-    "masterZip": "/workspace/anaxa-portfolios/shutdown/master/master.zip",
+    "beforePdf": "/workspace/anaxa-portfolios/v2/shutdown/before.pdf",
+    "afterPdf": "/workspace/anaxa-portfolios/v2/shutdown/after.pdf",
+    "masterZip": "/workspace/anaxa-portfolios/v2/shutdown/master/master.zip",
     "pagePngs": [
-      "/workspace/anaxa-portfolios/shutdown/pages/before-1.png",
-      "/workspace/anaxa-portfolios/shutdown/pages/before-2.png",
-      "/workspace/anaxa-portfolios/shutdown/pages/before-3.png",
-      "/workspace/anaxa-portfolios/shutdown/pages/after-1.png",
-      "/workspace/anaxa-portfolios/shutdown/pages/after-2.png",
-      "/workspace/anaxa-portfolios/shutdown/pages/after-3.png",
-      "/workspace/anaxa-portfolios/shutdown/pages/after-4.png",
-      "/workspace/anaxa-portfolios/shutdown/pages/after-5.png"
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/after-1.png",
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/after-2.png",
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/after-3.png",
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/after-4.png",
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/after-5.png",
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/after-6.png"
+    ],
+    "phonePagePngs": [
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/phone-after-1.png",
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/phone-after-2.png",
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/phone-after-3.png",
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/phone-after-4.png",
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/phone-after-5.png",
+      "/workspace/anaxa-portfolios/v2/shutdown/pages/phone-after-6.png"
     ]
+  },
+  "revision": {
+    "revision": 1,
+    "date": "31 Dec 2026",
+    "reason": "Independent review 1 scored 86/100. Design and layout revised; factual fields unchanged.",
+    "notes": "revision-1.md",
+    "cover": "Asymmetric split: type and one proof sentence on the left, full-height photograph on the right, 20 mm QR with no border.",
+    "page2": "Full-width opening, inset flange photograph, stacked discipline rows.",
+    "pageRendersDpi": 150,
+    "round2": {
+      "date": "31 Dec 2026",
+      "reason": "Independent review 2 scored 86/100. Quotation, cover wording, photography and spacing fixes; factual fields unchanged.",
+      "photoCredits": "/workspace/anaxa-portfolios/v2/shutdown/photos/CREDITS.md",
+      "coverProof": "Four showcased WA shutdowns worth $4.16M. Company-wide safety record for FY24–FY26: 0 LTI in 326,500 exposure hours. Workforce: 38 core trades, scaling to 95+ personnel at peak."
+    }
   }
 }

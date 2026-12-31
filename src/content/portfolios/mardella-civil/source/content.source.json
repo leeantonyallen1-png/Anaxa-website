@@ -13,21 +13,20 @@
   "foundedYear": 2016,
   "serviceRegion": "South-East Metro Perth & Peel, WA (Byford, Mundijong, Armadale, Kwinana, Rockingham)",
   "brand": {
-    "primary": "#1D2B28",
-    "secondary": "#F5F2EB",
-    "accent": "#C2592A",
-    "background": "#F5F2EB",
-    "surface": "#FFFFFF",
-    "mutedText": "#51605C",
-    "headingFont": "Barlow Condensed",
-    "bodyFont": "Plus Jakarta Sans",
-    "monoFont": "IBM Plex Mono",
+    "primary": "#1B2623",
+    "secondary": "#F1EDE4",
+    "accent": "#B55228",
+    "background": "#FAF8F4",
+    "surface": "#FAF8F4",
+    "mutedText": "#55625D",
+    "headingFont": "Newsreader",
+    "bodyFont": "IBM Plex Sans",
     "logoSvgPath": "master/mardella-logo.svg",
     "logoDarkSvgPath": "master/mardella-logo-light.svg",
-    "photoStyle": "Sunlit Western Australian daylight documentary photography — red-sand batters, cream limestone roadbase, GPS-guided yellow earthmoving plant, crisp Perth blue sky, zero visible branding.",
-    "tone": "Engineered, direct, survey-plan precision — written for civil estimators, land developers, and local government procurement panels."
+    "photoStyle": "Sunlit Western Australian daylight documentary photography — red-sand batters, cream limestone roadbase, GPS-guided yellow earthmoving plant, crisp Perth blue sky, zero visible branding. Presented in full-bleed and asymmetric editorial crops without text overlays or floating badges (illustrative photography).",
+    "tone": "Understated Western Australian architectural and civil-engineering authority — written for civil estimators, land developers, and local government procurement panels."
   },
-  "overview": "Founded in 2016 and operating from our Mardella depot on South Western Highway, Mardella Civil & Earthworks Pty Ltd delivers self-performed bulk earthworks, residential and industrial subdivisions, road pavement construction, and deep stormwater drainage across the South-East Metro Perth and Peel growth corridors. With 26 direct employees and 16 owned late-model plant units equipped with 3D GNSS machine control, we give developers, local governments, and Tier 2 head contractors reliable civil packages backed by NATA compaction verification and ADAC XML as-constructed handover packs.",
+  "overview": "Founded in 2016 and operating from our Mardella yard on South Western Highway, Mardella Civil & Earthworks delivers bulk earthworks, greenfield subdivisions, road pavements, and deep stormwater drainage across Perth’s south-east and Peel. Earthworks, pipelaying, and final-trim roadbase are self-performed by our 26 direct employees using 16 owned late-model machines fitted with 3D GNSS and UTS control, backed by NATA compaction verification and ADAC XML as-constructed handover.",
   "capabilities": [
     {
       "code": "01",
@@ -83,7 +82,7 @@
       ]
     },
     {
-      "name": "Priya Subramanian",
+      "name": "Hannah Whitfield",
       "role": "HSEQ, Quality & Pre-Qualification Coordinator",
       "experience": "9 years WA civil compliance & ITP systems",
       "tickets": [
@@ -338,22 +337,22 @@
   },
   "improvements": [
     {
-      "title": "10-Second Pre-Qual Triage on Page 1 (Instead of Buried Claims)",
-      "before": "Original Page 1 opened with generic paragraphs about 'excellence and reliability' while hiding insurance status as a single unverified bullet ('Fully Insured') on Page 3 with no limits, no expiry dates, and no safety hours.",
-      "after": "Rebuilt Page 1 places an instant Pre-Qual Strip ($20M PL exp. 30 Sep 2027, Statutory WA Workers' Comp exp. 30 Jun 2027, $5M Contract Works, 0 LTI across 104,800 hrs, 16 owned plant units, 26 direct staff) alongside a scannable QR code and clickable link to the live verified credentials register.",
-      "whyProcurementCares": "Civil estimators and local government pre-qualification officers screen dozens of subcontractors in under a minute; putting verified limits, exact DD MMM YYYY expiries, and a live check link on Page 1 clears mandatory pass/fail gates immediately instead of triggering follow-up emails."
+      "title": "Editorial Cover Clarity & Live Verification Without Clutter",
+      "before": "Original Page 1: Opened with \"ABOUT OUR COMPANY\", describing Mardella as \"a proud Western Australian civil construction and earthmoving contractor\" with \"a strong reputation for delivering quality, reliable, and cost-effective civil works\". It referred generally to its \"team of approximately 26 staff\" and \"modern fleet of machinery\", then listed four values under \"OUR VISION & VALUES\": \"Safety First\", \"Quality Workmanship\", \"Reliability & Integrity\" and \"Client Focus\". The page gave no project results, insurance limits or hours worked, and had no live verification link.",
+      "after": "Rebuilt Page 1 presents a calm, agency-grade architectural cover with unobstructed WA earthworks photography, a clear South-East Metro Perth & Peel positioning headline, a simple hairline-separated line of three key proof points (Est. 2016 · 26 staff & 16 owned units · $7.86M FY25–26 delivery & 0 LTI), and a discreet 18.5 mm scannable QR code + clickable link to the live credentials page — moving detailed insurance schedules to Page 6 where procurement expects them.",
+      "whyProcurementCares": "Local government and developer panels form their first impression in seconds: a clean, confident brochure cover with instant live-verification access signals a disciplined civil contractor without overwhelming the front page with a compliance dashboard."
     },
     {
-      "title": "Quantified WA Civil Proof Replaces Generic Project Bullet Lists",
-      "before": "Original Page 2 listed four vague one-liners ('Byford residential subdivision — earthworks and drainage') with no contract values, no dates, no earthworks volumes, and no quality or handover proof.",
-      "after": "Rebuilt Page 3 presents four reconciled FY25–26 case studies totalling $7.86M with hard civil metrics: 48,000 m³ cut-to-fill, 100% first-time NATA lot compaction (≥ 98% MMDD), ≤ 4 mm 3D GPS final-trim tolerance, 0 utility strikes across 11 crossings, and 5-day ADAC XML as-constructed delivery.",
-      "whyProcurementCares": "Developers and Tier 2 head contractors shortlist on capacity, tolerance discipline, and handover speed — concrete volumes, NATA/ADAC compliance, and dollar scale prove Mardella can self-perform $1.4M–$2.6M packages without rework or title-delay risk."
+      "title": "Reconciled $7.86M Track Record With Varied Editorial Case Studies & Ledger",
+      "before": "Original Page 2: Listed five bullets under \"OUR SERVICES\": \"Bulk and detailed earthworks, site clearing, cut and fill, and pad preparation\"; \"Residential and industrial subdivision civil works\"; \"Road construction, limestone sub-base, final trim grading, and kerbing\"; \"Stormwater drainage, pipes, pits, culverts, and detention basins\"; \"General plant hire and bulk haulage support\". Under \"RECENT PROJECT EXPERIENCE\", a four-row table with the columns \"Project\", \"Location\" and \"Work Completed\" listed \"Residential Subdivision Works\" (Byford, WA), \"Industrial Access Road Upgrade\" (Mundijong, WA), \"Council Drainage & Streetscape\" (Armadale / Kelmscott) and \"Commercial Bulk Earthworks Pad\" (Kwinana, WA). The table gives no contract values, dates, earthworks volumes, compaction standards or handover outcomes. The section closes with \"Further project details and references are available upon request.\"",
+      "after": "Rebuilt Pages 3 and 4 dedicate two distinct editorial spreads to four reconciled FY25–26 case studies totalling $7.86M — pairing specific site constraints and outcomes (48,000 m³ cut-to-fill, 100% first-time NATA lot compaction ≥ 98% MMDD, ≤ 4 mm 3D GPS final-trim tolerance, 0 utility strikes across 11 crossings, 5-day ADAC XML lodgement) with a clean warm-stone reconciled project ledger.",
+      "whyProcurementCares": "Estimators and development managers shortlist on verifiable capacity, tolerance discipline, and title-handover speed. Reconciled dollar scale, NATA/ADAC evidence, and a scannable 4-row ledger let buyers verify $1.4M–$2.6M self-performance capability immediately."
     },
     {
-      "title": "Transparent Safety Denominators & Honest Evidence Badges",
-      "before": "Original Page 3 claimed a 'Zero Harm Culture' and 'ISO-aligned systems' with zero hours worked, no TRIFR calculation, and no distinction between verified certificates and self-declared policies.",
-      "after": "Rebuilt Page 5 reports the full 24-month safety denominator (104,800 hours worked, 0 LTI, 1 MTI, 9.5 TRIFR, 0 utility strikes) and separates every compliance record into Document-Reviewed vs Client-Supplied badges — explicitly stating internal HSEMS/QMS are aligned to ISO principles rather than third-party certified.",
-      "whyProcurementCares": "Procurement panels treat unsubstantiated 'zero harm' claims and blurred ISO wording as red flags; transparent denominators and clear evidence provenance build immediate trust and prevent disqualification during tender audit."
+      "title": "Transparent Safety Denominators & Plain-Typographic Evidence Provenance",
+      "before": "Original Page 3: Stated \"Zero Harm Culture: Safety is our number one priority on every site.\", \"We operate internal safety, quality, and environmental systems aligned with ISO standards.\" and \"Fully Insured: Mardella Civil & Earthworks holds current Public Liability, Workers' Compensation, Contract Works, and Motor Fleet insurances.\" It added \"Certificates of currency can be emailed upon request.\" The page gave no hours worked, TRIFR calculation, insurance limits or expiry dates, and did not distinguish sighted insurance certificates from internal policies.",
+      "after": "Rebuilt Page 6 presents the full 24-month rolling safety denominator (104,800 hours worked, 0 LTI, 1 MTI, 9.5 TRIFR, 0 utility strikes) alongside a clean 7-row Compliance & Insurance Verification Schedule using plain typographic provenance (Document-Reviewed vs Client-Supplied) — explicitly stating internal HSEMS and QMS are aligned to ISO principles rather than third-party certified.",
+      "whyProcurementCares": "Procurement panels treat unsubstantiated 'zero harm' slogans and blurred ISO wording as audit red flags. Exact DD MMM YYYY expiries, transparent TRIFR maths, and honest provenance build immediate trust during tender evaluation."
     }
   ],
   "files": {
@@ -369,7 +368,16 @@
       "pages/after-2.png",
       "pages/after-3.png",
       "pages/after-4.png",
-      "pages/after-5.png"
+      "pages/after-5.png",
+      "pages/after-6.png"
+    ],
+    "phonePagePngs": [
+      "pages/phone-after-1.png",
+      "pages/phone-after-2.png",
+      "pages/phone-after-3.png",
+      "pages/phone-after-4.png",
+      "pages/phone-after-5.png",
+      "pages/phone-after-6.png"
     ]
   }
 }

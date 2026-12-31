@@ -6,7 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
       disallow: [
-        "/portfolio",
         "/live/mardella-civil",
         "/live/banded-ridge-mining",
         "/live/vernier-mechanical",

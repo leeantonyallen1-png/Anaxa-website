@@ -11,4 +11,5 @@ All photographs in this folder were custom-generated for Anaxa's fictional civil
 | grader-roadbase.jpg | 3D GPS motor grader performing final trim on compacted WA limestone roadbase | after.pdf Page 2 (Capabilities strip), before.pdf Page 2 |
 | stormwater-drainage.jpg | DN600 reinforced concrete stormwater pipe & precast junction pit in benched sandy trench | after.pdf Page 3 (LGA Drainage case study) |
 | completed-streetscape.jpg | Completed WA residential subdivision asphalt road, extruded concrete kerbs, gully pits & retaining walls | after.pdf Page 3 (Byford Subdivision case study) |
-| depot-fleet.jpg | Mardella civil depot hardstand with excavators, smooth-drum roller & 8-wheeler tipper at golden hour | after.pdf Page 4 (Owned Fleet & Workforce) |
+| depot-fleet.jpg | Mardella civil depot hardstand with excavators, smooth-drum roller & 8-wheeler tipper at golden hour | Source image for the Page 5 crop |
+| depot-fleet-band.jpg | Vertical crop of depot-fleet.jpg retaining the full excavator booms and tracks | after.pdf Page 5 (Owned Plant, Workforce & Personnel) |

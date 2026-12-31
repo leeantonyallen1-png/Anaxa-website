@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PhotoCredits } from "@/components/PhotoCredits";
 import { PortfolioViewer } from "@/components/PortfolioViewer";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -20,7 +21,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description,
-    robots: { index: false, follow: false },
     ...pageSocialMetadata({
       title,
       description,
@@ -47,6 +47,7 @@ export default async function PortfolioDetailPage({ params }: PageProps) {
             <p className="eyebrow">{sectorLabel(portfolio.sectorKey)}</p>
             <h1>{portfolio.companyName}</h1>
             <p className="section-copy">{portfolio.overview}</p>
+            <p className="gst-note">Fictional demonstration — no real client data, endorsements or tender wins.</p>
             <div className="hero-actions">
               <Link className="btn btn-ochre" href={`/live/${portfolio.slug}`} data-track-event="cta_live_demo" data-track-label={`Living page ${portfolio.slug}`}>
                 Open living credentials page
@@ -64,7 +65,7 @@ export default async function PortfolioDetailPage({ params }: PageProps) {
               <p className="eyebrow">Full documents</p>
               <h2>Inspect every page, before and after</h2>
               <p className="section-copy">
-                Page through the before and after PDFs, compare them side by side, zoom on a phone, or download
+                Page through the before and after documents, compare them side by side, zoom on a phone, or download
                 the files.
               </p>
             </div>
@@ -78,11 +79,12 @@ export default async function PortfolioDetailPage({ params }: PageProps) {
               <p className="eyebrow">Three improvements</p>
               <h2>What changed, and why procurement cares</h2>
             </div>
-            <div className="callout-grid">
+            <div className="editorial-improvements">
               {portfolio.improvements.map((item, index) => (
-                <article key={item.title} className="callout-card">
-                  <p className="callout-number">0{index + 1}</p>
-                  <h3>{item.title}</h3>
+                <article key={item.title}>
+                  <h3>
+                    {index + 1}. {item.title}
+                  </h3>
                   <p>
                     <strong>Before.</strong> {item.before}
                   </p>
@@ -96,12 +98,7 @@ export default async function PortfolioDetailPage({ params }: PageProps) {
               ))}
             </div>
             <p className="fictional-banner">{FICTIONAL_NOTICE}</p>
-            {portfolio.photoCredits ? (
-              <details className="photo-credits">
-                <summary>Photo credits</summary>
-                <pre>{portfolio.photoCredits}</pre>
-              </details>
-            ) : null}
+            {portfolio.photoCredits ? <PhotoCredits credits={portfolio.photoCredits} /> : null}
           </div>
         </section>
       </main>

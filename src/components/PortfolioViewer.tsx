@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { splitPagePngs } from "@/lib/portfolio-pages";
+import { pageViewSrc, phonePageSrc, splitPagePngs } from "@/lib/portfolio-pages";
 import type { PortfolioContent } from "@/lib/portfolios";
 
 export function PortfolioViewer({ portfolio }: { portfolio: PortfolioContent }) {
@@ -13,6 +13,9 @@ export function PortfolioViewer({ portfolio }: { portfolio: PortfolioContent }) 
 
   const beforeSrc = pages.before[beforeIndex] ?? pages.before[0];
   const afterSrc = pages.after[afterIndex] ?? pages.after[0];
+  const beforeView = beforeSrc ? pageViewSrc(beforeSrc) : "";
+  const afterView = afterSrc ? pageViewSrc(afterSrc) : "";
+  const afterPhone = afterSrc ? phonePageSrc(afterSrc, portfolio.files.phonePagePngs, afterIndex) : "";
 
   return (
     <div className="portfolio-viewer">
@@ -46,7 +49,13 @@ export function PortfolioViewer({ portfolio }: { portfolio: PortfolioContent }) 
             </figcaption>
             <div className="portfolio-page-scroll">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={beforeSrc} alt={`${portfolio.companyName} before page ${beforeIndex + 1}`} style={{ width: `${zoom * 100}%` }} />
+              <img
+                src={beforeView}
+                alt={`${portfolio.companyName} before page ${beforeIndex + 1}`}
+                loading="lazy"
+                decoding="async"
+                style={{ width: `${zoom * 100}%` }}
+              />
             </div>
             <div className="portfolio-page-nav">
               <button type="button" className="btn btn-dark" disabled={beforeIndex === 0} onClick={() => setBeforeIndex((value) => value - 1)}>
@@ -69,8 +78,16 @@ export function PortfolioViewer({ portfolio }: { portfolio: PortfolioContent }) 
               After · page {afterIndex + 1} of {pages.after.length}
             </figcaption>
             <div className="portfolio-page-scroll">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={afterSrc} alt={`${portfolio.companyName} after page ${afterIndex + 1}`} style={{ width: `${zoom * 100}%` }} />
+              <picture>
+                <source media="(max-width: 759px)" srcSet={afterPhone} type="image/webp" />
+                <img
+                  src={afterView}
+                  alt={`${portfolio.companyName} after page ${afterIndex + 1}`}
+                  loading="lazy"
+                  decoding="async"
+                  style={{ width: `${zoom * 100}%` }}
+                />
+              </picture>
             </div>
             <div className="portfolio-page-nav">
               <button type="button" className="btn btn-dark" disabled={afterIndex === 0} onClick={() => setAfterIndex((value) => value - 1)}>

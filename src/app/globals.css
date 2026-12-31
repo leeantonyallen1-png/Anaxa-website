@@ -1688,9 +1688,7 @@ h3 {
   display: inline-block;
   background: var(--charcoal);
   color: var(--ochre);
-  font-size: 0.78rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.86rem;
   font-weight: 700;
   padding: 8px 10px;
   margin-bottom: 16px;
@@ -1871,10 +1869,62 @@ h3 {
   margin-top: 18px;
 }
 
-.photo-credits pre {
-  white-space: pre-wrap;
-  font: inherit;
-  color: var(--muted);
+.photo-credits h2,
+.photo-credits-heading {
+  font-size: 1.05rem;
+  margin: 12px 0 8px;
+}
+
+.photo-credits p {
+  margin: 0 0 8px;
+  color: inherit;
+}
+
+.photo-credits a {
+  text-decoration: underline;
+}
+
+.editorial-improvements {
+  display: grid;
+  gap: 28px;
+  margin: 28px 0;
+}
+
+.editorial-improvements article {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.editorial-improvements h3,
+.editorial-improvements h4 {
+  max-width: 42ch;
+  margin-bottom: 10px;
+}
+
+.editorial-improvements p + p {
+  margin-top: 8px;
+}
+
+.after-viewer {
+  display: grid;
+  gap: 12px;
+  margin: 18px 0 24px;
+}
+
+.after-viewer-caption {
+  font-weight: 600;
+}
+
+.after-viewer-frame {
+  overflow: auto;
+  max-height: 82vh;
+  background: #ece7de;
+  -webkit-overflow-scrolling: touch;
+}
+
+.after-viewer-frame img {
+  width: 100%;
+  height: auto;
 }
 
 .living-photos {
@@ -1969,11 +2019,18 @@ h3 {
 .living-portfolio h3 {
   font-family: var(--live-heading);
   max-width: none;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .living-banner {
   background: var(--live-primary);
-  color: var(--live-secondary);
+  color: #fff;
+}
+
+.living-banner p {
+  font-size: 0.95rem;
+  font-weight: 600;
 }
 
 .living-hero,
@@ -1983,50 +2040,178 @@ h3 {
 }
 
 .living-hero {
-  background: var(--live-primary);
-  color: var(--live-secondary);
+  background: var(--live-background);
+  color: var(--live-primary);
 }
 
 .living-logo {
-  width: min(220px, 70vw);
+  width: min(240px, 78vw);
   height: auto;
   margin-bottom: 16px;
 }
 
-.living-tagline {
-  font-size: 1.15rem;
-  margin-bottom: 12px;
+.living-mark {
+  width: 48px;
+  height: 48px;
+}
+
+.living-wordmark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.living-wordmark-name {
+  font-family: var(--live-heading);
+  font-size: 1.7rem;
+  line-height: 1;
+}
+
+.living-wordmark-sub {
+  margin-top: 4px;
+  color: var(--live-accent);
+  font-size: 0.92rem;
+}
+
+.living-kicker,
+.living-ids,
+.living-project-meta {
+  color: color-mix(in srgb, var(--live-primary) 72%, white);
+}
+
+.living-overview,
+.living-safety {
+  max-width: 68ch;
+}
+
+.living-hero h1 {
+  max-width: 18ch;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  line-height: 1.08;
+  margin: 12px 0 16px;
 }
 
 .living-alt {
-  background: color-mix(in srgb, var(--live-secondary) 70%, white);
+  background: color-mix(in srgb, var(--live-secondary) 55%, var(--live-background));
 }
 
 .living-split {
   display: grid;
-  gap: 24px;
+  gap: 28px;
+}
+
+.living-ledger {
+  display: grid;
+  gap: 0;
+  margin-top: 16px;
+}
+
+.living-ledger-row {
+  display: grid;
+  gap: 6px;
+  padding: 14px 0;
+  border-top: 1px solid color-mix(in srgb, var(--live-primary) 16%, transparent);
+}
+
+.living-ledger dt {
+  font-weight: 600;
+}
+
+.living-ledger dd span {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--live-data);
+}
+
+.living-projects {
+  display: grid;
+  gap: 28px;
+  margin-top: 16px;
+}
+
+.living-project {
+  padding-top: 16px;
+  border-top: 1px solid color-mix(in srgb, var(--live-primary) 16%, transparent);
+}
+
+.living-project h3 {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.living-plain-list {
+  margin: 12px 0 24px;
+  padding-left: 1.1rem;
+}
+
+.living-plain-list li + li {
+  margin-top: 8px;
 }
 
 .living-desk {
   background: var(--live-primary);
-  color: var(--live-secondary);
+  color: #fff;
 }
 
-.living-portfolio .cred-card,
-.living-portfolio .project-card {
-  background: var(--live-secondary);
-  color: var(--live-primary);
-  border-color: color-mix(in srgb, var(--live-primary) 18%, white);
-}
-
-.living-portfolio .value-badge {
-  background: var(--live-accent);
-  color: var(--live-primary);
+.living-desk .photo-credits,
+.living-desk .photo-credits p,
+.living-desk a {
+  color: #fff;
 }
 
 .living-portfolio .btn-ochre {
   background: var(--live-accent);
-  color: var(--live-primary);
+  color: #fff;
+}
+
+.living-mardella .living-hero h1,
+.living-mardella .living-wordmark-name {
+  font-weight: 500;
+}
+
+.living-mardella .living-wordmark-sub {
+  letter-spacing: 0.04em;
+}
+
+.living-banded .living-hero {
+  background: #16171a;
+  color: #f4f2ee;
+}
+
+.living-banded .living-hero h1,
+.living-banded .living-wordmark-name {
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.living-banded .living-kicker,
+.living-banded .living-ids {
+  color: #c8c2b6;
+}
+
+.living-banded .living-banner {
+  background: #a63d26;
+}
+
+.living-banded h2 {
+  font-size: 1.8rem;
+}
+
+.living-vernier .living-hero {
+  background: #fff;
+}
+
+.living-vernier .living-hero h1 {
+  letter-spacing: -0.025em;
+}
+
+.living-vernier .living-alt {
+  background: #f7f9fb;
+}
+
+.living-vernier .living-banner {
+  background: #0e1b2b;
 }
 
 @media (min-width: 760px) {

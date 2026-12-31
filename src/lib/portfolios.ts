@@ -10,7 +10,11 @@ export type PortfolioBrand = {
   background: string;
   headingFont: string;
   bodyFont: string;
+  dataFont?: string;
   logoSvgPath: string;
+  logoMode?: "svg" | "typeset";
+  wordmark?: string;
+  wordmarkSub?: string;
   photoStyle: string;
   tone: string;
 };
@@ -66,11 +70,14 @@ export type PortfolioFiles = {
   afterPdf: string;
   masterZip: string;
   pagePngs: string[];
+  phonePagePngs?: string[];
 };
 
 export type PortfolioContent = {
   slug: string;
   companyName: string;
+  shortName?: string;
+  identity?: string;
   sectorKey: string;
   tagline: string;
   fictionalNotice: string;
@@ -79,12 +86,12 @@ export type PortfolioContent = {
   overview: string;
   capabilities: string[];
   people: PortfolioPerson[];
-  workforce: { total: number; breakdown: string };
+  workforce: { total: number; breakdown: string; note?: string };
   plant: string[];
   competencies: string[];
   projects: PortfolioProject[];
   insurances: PortfolioInsurance[];
-  safety: { hoursWorked: string; LTI: string; TRIFR: string; period: string };
+  safety: { hoursWorked: string; LTI: string; TRIFR: string; period: string; MTI?: string; RWI?: string; note?: string };
   evidence: PortfolioEvidence[];
   contact: PortfolioContact;
   improvements: [PortfolioImprovement, PortfolioImprovement, PortfolioImprovement];
@@ -119,26 +126,25 @@ async function discoverPortfolioAssets(slug: string) {
   const pageFiles = (await readdir(pagesDir).catch(() => []))
     .filter((name) => name.toLowerCase().endsWith(".png"))
     .sort((a, b) => {
-      const beforeA = /before/i.test(a) ? 0 : 1;
-      const beforeB = /before/i.test(b) ? 0 : 1;
+      const beforeA = /^before/i.test(a) ? 0 : 1;
+      const beforeB = /^before/i.test(b) ? 0 : 1;
       return beforeA - beforeB || pageNumber(a) - pageNumber(b) || a.localeCompare(b);
     });
+  const documentPages = pageFiles.filter((name) => /^(before|after-\d+)/i.test(name));
+  const phonePages = pageFiles.filter((name) => /^phone-after-\d+/i.test(name));
   const photoFiles = (await readdir(photosDir).catch(() => [])).filter((name) =>
     /\.(jpe?g|png|webp)$/i.test(name),
   );
-  const brandFiles = await readdir(brandDir).catch(() => []);
-  const logo =
-    brandFiles.find((name) => /logo/i.test(name) && name.endsWith(".svg") && !/light/i.test(name)) ??
-    brandFiles.find((name) => name.endsWith(".svg") && !/qr/i.test(name));
+  await readdir(brandDir).catch(() => []);
   const credits = await readFile(path.join(photosDir, "CREDITS.md"), "utf8").catch(() => "");
   return {
     beforePdf: `/portfolios/${slug}/before.pdf`,
     afterPdf: `/portfolios/${slug}/after.pdf`,
     masterZip: `/portfolios/${slug}/master.zip`,
-    pagePngs: pageFiles.map((name) => `/portfolios/${slug}/pages/${name}`),
+    pagePngs: documentPages.map((name) => `/portfolios/${slug}/pages/${name}`),
+    phonePagePngs: phonePages.map((name) => `/portfolios/${slug}/pages/${name}`),
     photos: photoFiles.map((name) => `/portfolios/${slug}/photos/${name}`),
     photoCredits: credits || undefined,
-    logoSvgPath: logo ? `/portfolios/${slug}/brand/${logo}` : undefined,
   };
 }
 
@@ -194,6 +200,8 @@ export function parsePortfolioContent(raw: unknown): PortfolioContent {
   return {
     slug: asString(raw.slug, "slug"),
     companyName: asString(raw.companyName, "companyName"),
+    shortName: typeof raw.shortName === "string" ? raw.shortName : undefined,
+    identity: typeof raw.identity === "string" ? raw.identity : undefined,
     sectorKey: asString(raw.sectorKey, "sectorKey"),
     tagline: asString(raw.tagline, "tagline"),
     fictionalNotice: asString(raw.fictionalNotice, "fictionalNotice"),
@@ -205,7 +213,11 @@ export function parsePortfolioContent(raw: unknown): PortfolioContent {
       background: asString(brand.background, "brand.background"),
       headingFont: asString(brand.headingFont, "brand.headingFont"),
       bodyFont: asString(brand.bodyFont, "brand.bodyFont"),
+      dataFont: typeof brand.dataFont === "string" ? brand.dataFont : undefined,
       logoSvgPath: asString(brand.logoSvgPath, "brand.logoSvgPath"),
+      logoMode: brand.logoMode === "typeset" || brand.logoMode === "svg" ? brand.logoMode : undefined,
+      wordmark: typeof brand.wordmark === "string" ? brand.wordmark : undefined,
+      wordmarkSub: typeof brand.wordmarkSub === "string" ? brand.wordmarkSub : undefined,
       photoStyle: asString(brand.photoStyle, "brand.photoStyle"),
       tone: asString(brand.tone, "brand.tone"),
     },
@@ -222,6 +234,7 @@ export function parsePortfolioContent(raw: unknown): PortfolioContent {
     workforce: {
       total: typeof workforce.total === "number" ? workforce.total : Number(workforce.total),
       breakdown: asString(workforce.breakdown, "workforce.breakdown"),
+      note: typeof workforce.note === "string" ? workforce.note : undefined,
     },
     plant: asStringArray(raw.plant, "plant"),
     competencies: asStringArray(raw.competencies, "competencies"),
@@ -252,6 +265,9 @@ export function parsePortfolioContent(raw: unknown): PortfolioContent {
       LTI: asString(safety.LTI, "safety.LTI"),
       TRIFR: asString(safety.TRIFR, "safety.TRIFR"),
       period: asString(safety.period, "safety.period"),
+      MTI: typeof safety.MTI === "string" ? safety.MTI : undefined,
+      RWI: typeof safety.RWI === "string" ? safety.RWI : undefined,
+      note: typeof safety.note === "string" ? safety.note : undefined,
     },
     evidence: raw.evidence.map((item, index) => {
       if (!isRecord(item)) throw new Error(`evidence[${index}] must be an object`);
@@ -275,6 +291,9 @@ export function parsePortfolioContent(raw: unknown): PortfolioContent {
       afterPdf: asString(files.afterPdf, "files.afterPdf"),
       masterZip: asString(files.masterZip, "files.masterZip"),
       pagePngs: asStringArray(files.pagePngs, "files.pagePngs"),
+      phonePagePngs: Array.isArray(files.phonePagePngs)
+        ? files.phonePagePngs.filter((item): item is string => typeof item === "string")
+        : undefined,
     },
     photos: Array.isArray(raw.photos) ? raw.photos.filter((item): item is string => typeof item === "string") : undefined,
     photoCredits: typeof raw.photoCredits === "string" ? raw.photoCredits : undefined,
@@ -298,15 +317,12 @@ export async function loadPortfolio(slug: string): Promise<PortfolioContent | nu
     const discovered = await discoverPortfolioAssets(slug);
     return {
       ...content,
-      brand: {
-        ...content.brand,
-        logoSvgPath: discovered.logoSvgPath ?? content.brand.logoSvgPath,
-      },
       files: {
         beforePdf: discovered.beforePdf,
         afterPdf: discovered.afterPdf,
         masterZip: discovered.masterZip,
         pagePngs: discovered.pagePngs.length > 0 ? discovered.pagePngs : content.files.pagePngs,
+        phonePagePngs: discovered.phonePagePngs.length > 0 ? discovered.phonePagePngs : content.files.phonePagePngs,
       },
       photos: discovered.photos.length > 0 ? discovered.photos : content.photos,
       photoCredits: discovered.photoCredits ?? content.photoCredits,
@@ -331,9 +347,21 @@ export function portfolioForSector(sectorKey: string, portfolios: PortfolioConte
 }
 
 export function googleFontsHref(brand: PortfolioBrand): string {
-  const families = [brand.headingFont, brand.bodyFont]
+  const families = [brand.headingFont, brand.bodyFont, brand.dataFont]
+    .filter((name): name is string => Boolean(name))
     .filter((name, index, all) => all.indexOf(name) === index)
     .map((name) => `family=${encodeURIComponent(name).replace(/%20/g, "+")}:wght@400;600;700`)
     .join("&");
   return `https://fonts.googleapis.com/css2?${families}&display=swap`;
+}
+
+export function portfolioFontStack(name: string, fallback: string): string {
+  if (name === "Barlow Condensed") return `var(--font-barlow), ${fallback}`;
+  if (name === "Barlow") return `var(--font-barlow-text), ${fallback}`;
+  if (name === "Plus Jakarta Sans") return `var(--font-jakarta), ${fallback}`;
+  if (name === "Space Grotesk") return `var(--font-grotesk), ${fallback}`;
+  if (name === "IBM Plex Sans") return `var(--font-plex), ${fallback}`;
+  if (name === "Newsreader") return `var(--font-newsreader), ${fallback}`;
+  if (name === "DM Mono") return `var(--font-dm-mono), ${fallback}`;
+  return `"${name}", ${fallback}`;
 }

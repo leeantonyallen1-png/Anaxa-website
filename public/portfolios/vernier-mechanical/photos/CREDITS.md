@@ -1,12 +1,32 @@
 # Photography Credits & Licensing — Vernier Mechanical & Shutdowns (Fictional Demo)
 
-All four photographs in this directory were generated specifically for the Anaxa fictional industrial maintenance & shutdown specialist demonstration portfolio (`Vernier Mechanical & Shutdowns Pty Ltd`, slug `vernier-mechanical`) on 31 Dec 2026 using Grok Bot image generation (`bot/media.generateImage`).
+All photographs in this portfolio are used as **illustrative photography**. The licensed photographs do not depict Vernier personnel, Vernier projects or a Vernier site, and imply no endorsement.
 
-- **Licence / Rights:** Original AI-generated illustrative industrial photography owned/licensed for Anaxa demonstration deliverables. No real client sites, no real personnel, and no third-party trademarks or company logos depicted.
-- **Photography Treatment:** Cool, crisp technical documentary lighting (steel-blue and neutral industrial facility tones), architectural framing, distinct from warm red-dirt mining or golden-hour civil earthworks portfolios.
+## Real photographs added in round 2
 
-## Files
-1. `hero-plant-shutdown.jpg` — Process plant pipe rack & elevated steel walkways with two mechanical maintenance technicians inspecting bolted flanges (16:9).
-2. `flange-torque-work.jpg` — Mechanical fitter applying hydraulic torque tooling to a bolted steel process flange during a planned shutdown (4:3).
-3. `pump-laser-alignment.jpg` — Millwright technician performing precision laser shaft alignment on a multistage centrifugal process pump and motor skid (4:3).
-4. `workshop-pipe-spools.jpg` — Modern mechanical overhaul & fabrication workshop bay with carbon/duplex pipe spools on roller stands under an overhead gantry crane (4:3).
+### cover-process-plant-pexels.jpg — page 1 (cover)
+- **Subject:** Steel process plant structures, pipes and platforms against a blue sky.
+- **Photographer:** Robert So
+- **Source:** Pexels, "Metal Pipes and Reservoirs of a Factory" — https://www.pexels.com/photo/metal-pipes-and-reservoirs-of-a-factory-18468459/
+- **Download:** https://images.pexels.com/photos/18468459/pexels-photo-18468459.jpeg
+- **Licence:** Pexels License — https://www.pexels.com/license/ (free use and modification; attribution not required)
+- **Changes:** Cropped to a vertical panel and resized from the 5831 × 4000 px original to 926 × 3200 px. Printed at 86 × 297 mm, approximately 274 ppi.
+
+### bolted-flanges-wikimedia.jpg — page 2
+- **Subject:** Bolted flanges on an industrial pipe spool, with numbered bolt-tightening markers.
+- **Photographer:** Budakim
+- **Source:** Wikimedia Commons, "File:Flanş Bağlantısı.jpg" — https://commons.wikimedia.org/wiki/File:Flan%C5%9F_Ba%C4%9Flant%C4%B1s%C4%B1.jpg
+- **Licence:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0/
+- **Changes:** Cropped and metadata removed. The cropped photograph remains under CC BY-SA 4.0. Printed at 112 × 40 mm, approximately 301 ppi.
+- **Attribution:** Linked credit printed on page 6 of after.pdf.
+
+## AI-generated illustrative photographs retained from earlier versions
+
+Generated on 31 Dec 2026 using Grok Bot image generation for this fictional Anaxa demonstration.
+
+- pump-laser-alignment.jpg — page 4.
+- workshop-pipe-spools.jpg — page 5.
+- hero-plant-shutdown.jpg — no longer used in after.pdf; replaced by the Pexels cover photograph.
+- flange-torque-work.jpg — no longer used in after.pdf; replaced by the Wikimedia Commons flange photograph.
+
+Retrieved 31 Dec 2026.

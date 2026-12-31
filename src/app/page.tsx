@@ -6,7 +6,8 @@ import { BeforeAfter } from "@/components/BeforeAfter";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { COMPANY, INCLUDED, OFFER_TERMS } from "@/lib/content";
-import { FICTIONAL_NOTICE } from "@/lib/portfolios";
+import { pageThumbSrc, splitPagePngs } from "@/lib/portfolio-pages";
+import { FICTIONAL_NOTICE, listPortfolios } from "@/lib/portfolios";
 import { HOME_DESCRIPTION, HOME_TITLE, SITE_URL, pageSocialMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -69,11 +70,12 @@ const FAQS = [
   {
     question: "Can I see an example first?",
     answer:
-      "Yes. The earlier Redbank Civil specimen on this page is a fictional before-and-after. Further sector demos will be published when the redesigned documents are ready.",
+      "Yes. The portfolio shows three fictional sector demonstrations — civil earthworks, mining services and industrial shutdown — plus the earlier Redbank Civil specimen. None of these are real client files.",
   },
 ];
 
-export default function Home() {
+export default async function Home() {
+  const portfolios = await listPortfolios();
   return (
     <>
       <link rel="canonical" href={`${SITE_URL}/`} />
@@ -107,9 +109,9 @@ export default function Home() {
                 >
                   Free 3-minute readiness check
                 </Link>
-                <a className="btn btn-ghost-light" href="#before-after" data-track-event="cta_live_demo" data-track-label="See Redbank specimen">
-                  See the earlier specimen
-                </a>
+                <Link className="btn btn-ghost-light" href="/portfolio" data-track-event="cta_live_demo" data-track-label="See portfolio">
+                  See the portfolio
+                </Link>
                 <a className="btn btn-ghost-light" href="#pricing" data-track-event="cta_start_statement" data-track-label="Founding Client Offer">
                   Founding Client Offer
                 </a>
@@ -117,23 +119,31 @@ export default function Home() {
             </div>
             <aside className="hero-preview">
               <p className="live-companion-badge">Fictional demo</p>
-              <Link
-                href="/live/redbank-civil"
-                className="hero-preview-link"
-                data-track-event="cta_live_demo"
-                data-track-label="Redbank live demo preview"
-              >
-                <Image
-                  src="/after-1.png"
-                  alt="Redbank Civil After cover with Page 1 QR code and Key Credentials strip"
-                  width={1242}
-                  height={1756}
-                  sizes="(min-width: 900px) 340px, 86vw"
-                  priority
-                />
-              </Link>
+              <div className="hero-portfolio-grid">
+                {portfolios.map((item) => {
+                  const cover = splitPagePngs(item.files.pagePngs).after[0];
+                  return (
+                    <Link
+                      key={item.slug}
+                      href={`/portfolio/${item.slug}`}
+                      className="hero-preview-link"
+                      data-track-event="cta_live_demo"
+                      data-track-label={`Portfolio ${item.slug}`}
+                    >
+                      <Image
+                        src={cover ? pageThumbSrc(cover) : "/after-1.png"}
+                        alt={`${item.companyName} after capability statement cover`}
+                        width={420}
+                        height={594}
+                        sizes="(min-width: 900px) 140px, 30vw"
+                      />
+                      <span>{item.shortName || item.companyName}</span>
+                    </Link>
+                  );
+                })}
+              </div>
               <p className="hero-preview-caption">
-                {FICTIONAL_NOTICE}. Earlier Redbank specimen. Page 1 QR opens anaxabids.com.au/live/redbank-civil
+                {FICTIONAL_NOTICE}. Three sector demonstrations. The earlier Redbank specimen remains at /live/redbank-civil.
               </p>
             </aside>
           </div>
@@ -221,6 +231,46 @@ export default function Home() {
                 <h4>It cannot host a living credentials page</h4>
                 <p>A PDF goes stale. A hosted page with expiries and a verified-as-at date stays useful after the tender is lodged.</p>
               </article>
+            </div>
+          </div>
+        </section>
+
+        <section className="section" id="portfolio-proof">
+          <div className="wrap">
+            <div className="section-head">
+              <p className="eyebrow">Portfolio</p>
+              <h2>Three fictional demonstrations, one for each sector</h2>
+              <p className="section-copy">
+                Inspect the rebuilt statements page by page, then open the living credentials page. These are
+                fictional demonstrations for civil earthworks, mining services and industrial shutdown work.
+              </p>
+            </div>
+            <div className="editorial-spreads">
+              {portfolios.map((item) => {
+                const cover = splitPagePngs(item.files.pagePngs).after[0];
+                return (
+                  <figure key={item.slug}>
+                    <Link href={`/portfolio/${item.slug}`}>
+                      <Image
+                        src={cover ? pageThumbSrc(cover) : "/after-1.png"}
+                        alt={`${item.companyName} after capability statement cover`}
+                        width={420}
+                        height={594}
+                        sizes="(min-width: 900px) 320px, 92vw"
+                        loading="lazy"
+                      />
+                    </Link>
+                    <figcaption>
+                      {item.companyName}. {item.fictionalNotice}
+                    </figcaption>
+                  </figure>
+                );
+              })}
+            </div>
+            <div className="hero-actions">
+              <Link className="btn btn-dark" href="/portfolio">
+                Open the portfolio
+              </Link>
             </div>
           </div>
         </section>

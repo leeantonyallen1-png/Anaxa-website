@@ -1,22 +1,28 @@
 {
   "slug": "vernier-mechanical",
   "companyName": "Vernier Mechanical & Shutdowns Pty Ltd",
+  "shortName": "Vernier",
   "sectorKey": "industrial-maintenance",
   "tagline": "Precision Mechanical Turnarounds. Zero Unplanned Overruns.",
   "fictionalNotice": "Fictional illustrative deliverable — no real client data",
   "verifiedAsAt": "31 Dec 2026",
+  "identity": "vernier",
   "brand": {
-    "primary": "#0F1C2E",
-    "secondary": "#2B3E55",
+    "primary": "#0E1B2B",
+    "secondary": "#263241",
     "accent": "#0E7490",
-    "background": "#F4F7FA",
+    "background": "#FFFFFF",
     "headingFont": "Space Grotesk",
     "bodyFont": "IBM Plex Sans",
+    "dataFont": "IBM Plex Sans",
     "logoSvgPath": "/portfolios/vernier-mechanical/brand/logo.svg",
-    "photoStyle": "Cool-toned technical industrial documentary photography — crisp steel-blue facility lighting, sharp architectural framing of process piping, flanged joints, laser alignment and workshop spool fabrication.",
-    "tone": "Engineered, schedule-disciplined, tolerance-driven and procurement-direct — written for shutdown superintendents, reliability engineers and turnaround category managers."
+    "logoMode": "svg",
+    "wordmark": "Vernier",
+    "wordmarkSub": "Mechanical & Shutdowns",
+    "photoStyle": "Cool-toned technical industrial photography — real licensed photographs on the cover (tall crop) and page 2 (bolted flanges), retained illustrative photographs on pages 4 and 5, on crisp white paper, with no floating badges or boxed frames (all imagery labelled illustrative).",
+    "tone": "Engineered, schedule-disciplined, calm and procurement-direct — written for WA maintenance superintendents, shutdown managers, reliability engineers and contracts teams."
   },
-  "overview": "Vernier Mechanical & Shutdowns Pty Ltd is a Western Australian mechanical maintenance and planned-shutdown contractor operating from a 1,400 m² overhaul and spool-fabrication workshop in Henderson WA. We deliver critical-path mechanical turnarounds, pressure piping changeouts, rotating equipment overhauls, heavy rigging and permit-controlled confined-space execution for alumina refineries, mineral processing plants, gas-adjacent utility terminals and industrial water treatment facilities across WA.",
+  "overview": "Vernier Mechanical & Shutdowns Pty Ltd is a Western Australian mechanical maintenance and planned-shutdown contractor operating from a 1,400 m² overhaul and spool-fabrication bay in Henderson WA. By pre-fabricating, trial-fitting and hydrotesting pipe spools off site before the plant comes down, our 38 permanent trades scale cleanly to 95+ personnel inside 72–168 hour windows across WA alumina refineries, Goldfields mineral plants, Pilbara utility terminals and Kwinana industrial water facilities.",
   "capabilities": [
     "Planned Shutdowns & Turnaround Execution: Critical-path mechanical workpack execution across 72–168 hour plant windows with 24/7 day/night shift handover, Primavera P6 / SAP PM progress tracking and structured punchlist closeout.",
     "Mechanical Fitting & Rotating Equipment: Strip, inspect, overhaul and recommissioning of multistage centrifugal pumps, slurry pumps, clarifier drives, agitators, gearboxes and heat-exchanger tube bundles.",
@@ -47,7 +53,8 @@
   ],
   "workforce": {
     "total": 38,
-    "breakdown": "14 Mechanical Fitters & Millwrights; 8 Boilermakers & Pipefitters; 6 Advanced Riggers & Doggers; 4 Shutdown Planners & Supervisors; 3 HSE & QA/QC Advisors; 3 Workshop, Stores & Admin"
+    "breakdown": "14 Mechanical Fitters & Millwrights; 8 Boilermakers & Pipefitters; 6 Advanced Riggers & Doggers; 4 Shutdown Planners & Supervisors; 3 HSE & QA/QC Advisors; 3 Workshop, Stores & Admin",
+    "note": "38 permanent core trades, 62 casual pool, 95+ peak shutdown mobilisation"
   },
   "plant": [
     "1 facility × Henderson Fabrication & Overhaul Workshop — 1,400 m² undercover bay, 10 t overhead gantry crane, dedicated hydrotest & laydown yard",
@@ -153,10 +160,13 @@
     }
   ],
   "safety": {
-    "hoursWorked": "326500",
+    "hoursWorked": "326,500",
     "LTI": "0",
     "TRIFR": "6.13",
-    "period": "FY24–FY26 (3-Year Cumulative)"
+    "period": "FY24–FY26 (3-Year Cumulative)",
+    "MTI": "1",
+    "RWI": "1",
+    "note": "TRIFR = (LTI + MTI + RWI) × 1,000,000 / Total Exposure Hours"
   },
   "evidence": [
     {
@@ -210,29 +220,29 @@
     }
   ],
   "contact": {
-    "desk": "",
+    "desk": "Named shutdown superintendent & reliability engineer referees available upon shortlisted tender request (consent-verified).",
     "email": "enquiries@verniermechanical.example.com.au",
     "phone": "(08) 5550 0301 (fictional)",
     "location": "Unit 4, 18 Sparks Road, Henderson WA 6166 (fictional)"
   },
   "improvements": [
     {
-      "title": "10-Second Pre-Qual Strip & Live Evidence Verification on Page 1",
-      "before": "Insurances, safety numbers, workforce scale and compliance records were buried or omitted — forcing a buyer to send 3–4 follow-up emails just to confirm $20M PL cover, WA Workers' Comp and active expiries.",
-      "after": "Page 1 leads with an engineered pre-qual band showing all 4 insurance policies with exact DD MMM YYYY expiries, Document-Reviewed / Client-Supplied badges, 3-year safety hours, peak shutdown mobilisation capacity (38 core / 95+ peak) and a scannable QR code linked to the live credentials page.",
-      "whyProcurementCares": "Turnaround category managers and pre-qualification portals screen dozens of subcontractors in minutes. Putting verified limits, exact expiry dates and a live check link on Page 1 eliminates administrative friction and moves the bidder straight to technical evaluation."
+      "title": "From '0 LTIs' and 'fully insured' claims (before.pdf, page 3) to verifiable denominators & a clean procurement evidence schedule",
+      "before": "The original 3-page document stated on page 3 (before.pdf): 'We maintain an excellent safety record with 0 LTIs'; 'Vernier Mechanical & Shutdowns Pty Ltd is fully insured for industrial maintenance and shutdown operations in Western Australia'; and 'We operate an internal HSEQ management system aligned with Australian industry standards'. It gave no exposure hours, no MTI/RWI disclosure, no policy limits or expiry dates, and no way to verify current compliance.",
+      "after": "The rebuilt 6-page monograph presents a clean 3-year safety table (326,500 exposure hours across core and casual shutdown labour, 0 LTI, 1 MTI, 1 RWI, cumulative TRIFR 6.13, FY26 TRIFR 0.00), explicitly discloses that the internal HSEQ system is aligned to ISO 45001/9001 principles without claiming third-party certification, and places all four insurance policies ($20M PL, Statutory WA WC, $10M Contract Works, $4.5M Plant/Tooling) with exact DD MMM YYYY expiries and plain-text Document-Reviewed / Client-Supplied statuses in a single typographic register — backed by a discreet 19 mm scannable QR code to the live credentials page.",
+      "whyProcurementCares": "Contracts and HSE pre-qualification reviewers reject claims such as '0 LTIs' (before.pdf, page 3) if no exposure hours are given. They also cannot shortlist a contractor without verifiable policy limits and expiry dates. Putting an honest, scannable register on page 6 plus a live verification link cuts pre-qual back-and-forth from days to minutes."
     },
     {
-      "title": "Unquantified Shutdown Claims Replaced with Schedule, QA & Denominator Proof",
-      "before": "Generic claims like 'quality workmanship on time and on budget' and '0 LTIs — Zero Harm is our #1 priority' with 4 one-line project titles that lacked values, window durations, shift structures or QA pass rates.",
-      "after": "Four reconciled case studies ($4.16M total) specifying exact shutdown windows (72–120 hrs), shift sizes, hydrotest pressure & zero-leak results, 100% NDE weld pass rates, ±0.02 mm laser alignment vibration drops, and an honest 3-year safety table (326,500 hrs, 0 LTI, 1 MTI, 1 RWI, TRIFR 6.13).",
-      "whyProcurementCares": "Process-plant shutdowns cost asset owners tens of thousands of dollars per hour of overrun. Procurement and reliability engineers shortlist contractors who prove schedule discipline, flange/weld QA and honest safety denominators rather than repeating boilerplate safety slogans."
+      "title": "From generic service bullets on 'planned and unplanned plant outages' (before.pdf, page 1) to four reconciled WA outage case studies with engineering tolerances",
+      "before": "The original statement offered 'Experienced shutdown crews available for planned and unplanned plant outages across WA' (before.pdf, page 1) and summarised its projects as 'Our team has successfully completed numerous mechanical maintenance and shutdown scopes for major industrial operators across WA' (before.pdf, page 2). It listed broad trade services and unnamed past jobs with no outage durations, crew sizes, contract values, NDE weld pass rates, vibration figures or handback performance.",
+      "after": "Four reconciled WA case studies totalling $4.16M (alumina refinery 120-hr outage handed back 4.5 hrs early with 18 joints hydrotested at 1.5× design / 0 leaks; Goldfields mill 96-hr spool changeout with 34 pre-trialled spools and 100% first-pass NDE across 62 field welds; Kwinana water RO pump overhaul cutting vibration from 5.8 to 1.1 mm/s RMS at ±0.02 mm laser alignment; Pilbara utility 96-hr heat-exchanger bundle pull with 100% ASME PCC-1 torque QA before nitrogen purge), each written in a distinct editorial format.",
+      "whyProcurementCares": "Shutdown superintendents and reliability engineers shortlist contractors on proof of schedule handback and leak-free startup. Named tolerances (±0.02 mm, 1.5× hydrotest, 100% first-pass NDE, 4.5 hrs early handback) let technical evaluators compare capability directly against their outage risk register."
     },
     {
-      "title": "Engineered Turnaround Readiness Gantt, Named Leadership & Calibrated Tooling Register",
-      "before": "No visibility of how Vernier prepares before a plant window opens, who runs the shift on site, or whether they own calibrated torque and alignment equipment versus hiring it ad hoc.",
-      "after": "Includes a T-12w to T+7d Shutdown Execution Gantt visual, 4 named leaders with real WA HRWL/Permit/P6 credentials, a 38-core / 62-casual workforce breakdown, and an owned Henderson workshop + NATA-calibrated tooling register.",
-      "whyProcurementCares": "A shutdown succeeds or fails before the isolation permit is even signed. Showing P6 workpack readiness, pre-vetted VOC labour depth and owned NATA-calibrated hydraulic torque and hydrotest tooling proves the contractor can mobilise without delaying critical path."
+      "title": "From unsubstantiated 'Our experienced team of tradespeople' copy (before.pdf, page 1) to a T-12w readiness model, named leaders & owned NATA-calibrated tooling",
+      "before": "The original brochure described its team on page 2 (before.pdf) as 'a core team of qualified mechanical fitters, boilermakers, riggers and supervisors' and said 'We maintain our own workshop in Henderson and a range of mechanical maintenance tools, welding equipment, torque tooling and rigging gear', with no visibility of permanent versus casual labour depth, high-risk licences, workshop pre-fabrication capacity or readiness gates.",
+      "after": "The rebuilt monograph maps Vernier's T-12w to T+7d turnaround readiness schedule directly on white paper, details the 38 permanent core trades plus 62 VOC-current casual pool (95+ peak), names four fictional delivery leaders with WA HRWL/P6/Permit Authority credentials, and itemises the 1,400 m² Henderson workshop (10 t gantry crane) and owned NATA-calibrated hydraulic torque sets, laser alignment units, portable flange facers and 100-bar hydrotest rigs.",
+      "whyProcurementCares": "Plant shutdowns fail before the isolation permit is signed when contractors rely on last-minute labour hire or hired uncalibrated tooling. Demonstrating off-site Henderson pre-fabrication, 100% pre-T-2w VOC clearance and owned NATA-calibrated tooling proves the contractor can mobilise without risking critical path."
     }
   ],
   "files": {
@@ -247,16 +257,25 @@
       "/portfolios/vernier-mechanical/pages/after-2.png",
       "/portfolios/vernier-mechanical/pages/after-3.png",
       "/portfolios/vernier-mechanical/pages/after-4.png",
-      "/portfolios/vernier-mechanical/pages/after-5.png"
+      "/portfolios/vernier-mechanical/pages/after-5.png",
+      "/portfolios/vernier-mechanical/pages/after-6.png"
+    ],
+    "phonePagePngs": [
+      "/portfolios/vernier-mechanical/pages/phone-after-1.png",
+      "/portfolios/vernier-mechanical/pages/phone-after-2.png",
+      "/portfolios/vernier-mechanical/pages/phone-after-3.png",
+      "/portfolios/vernier-mechanical/pages/phone-after-4.png",
+      "/portfolios/vernier-mechanical/pages/phone-after-5.png",
+      "/portfolios/vernier-mechanical/pages/phone-after-6.png"
     ]
   },
   "photos": [
-    "/portfolios/vernier-mechanical/photos/flange-torque-work.jpg",
-    "/portfolios/vernier-mechanical/photos/hero-plant-shutdown.jpg",
+    "/portfolios/vernier-mechanical/photos/bolted-flanges-wikimedia.jpg",
+    "/portfolios/vernier-mechanical/photos/cover-process-plant-pexels.jpg",
     "/portfolios/vernier-mechanical/photos/pump-laser-alignment.jpg",
     "/portfolios/vernier-mechanical/photos/workshop-pipe-spools.jpg"
   ],
-  "photoCredits": "# Photography Credits & Licensing — Vernier Mechanical & Shutdowns (Fictional Demo)\n\nAll four photographs in this directory were generated specifically for the Anaxa fictional industrial maintenance & shutdown specialist demonstration portfolio (`Vernier Mechanical & Shutdowns Pty Ltd`, slug `vernier-mechanical`) on 31 Dec 2026 using Grok Bot image generation (`bot/media.generateImage`).\n\n- **Licence / Rights:** Original AI-generated illustrative industrial photography owned/licensed for Anaxa demonstration deliverables. No real client sites, no real personnel, and no third-party trademarks or company logos depicted.\n- **Photography Treatment:** Cool, crisp technical documentary lighting (steel-blue and neutral industrial facility tones), architectural framing, distinct from warm red-dirt mining or golden-hour civil earthworks portfolios.\n\n## Files\n1. `hero-plant-shutdown.jpg` — Process plant pipe rack & elevated steel walkways with two mechanical maintenance technicians inspecting bolted flanges (16:9).\n2. `flange-torque-work.jpg` — Mechanical fitter applying hydraulic torque tooling to a bolted steel process flange during a planned shutdown (4:3).\n3. `pump-laser-alignment.jpg` — Millwright technician performing precision laser shaft alignment on a multistage centrifugal process pump and motor skid (4:3).\n4. `workshop-pipe-spools.jpg` — Modern mechanical overhaul & fabrication workshop bay with carbon/duplex pipe spools on roller stands under an overhead gantry crane (4:3).\n",
+  "photoCredits": "# Photography Credits & Licensing — Vernier Mechanical & Shutdowns (Fictional Demo)\n\nAll photographs in this portfolio are used as **illustrative photography**. The licensed photographs do not depict Vernier personnel, Vernier projects or a Vernier site, and imply no endorsement.\n\n## Real photographs added in round 2\n\n### cover-process-plant-pexels.jpg — page 1 (cover)\n- **Subject:** Steel process plant structures, pipes and platforms against a blue sky.\n- **Photographer:** Robert So\n- **Source:** Pexels, \"Metal Pipes and Reservoirs of a Factory\" — https://www.pexels.com/photo/metal-pipes-and-reservoirs-of-a-factory-18468459/\n- **Download:** https://images.pexels.com/photos/18468459/pexels-photo-18468459.jpeg\n- **Licence:** Pexels License — https://www.pexels.com/license/ (free use and modification; attribution not required)\n- **Changes:** Cropped to a vertical panel and resized from the 5831 × 4000 px original to 926 × 3200 px. Printed at 86 × 297 mm, approximately 274 ppi.\n\n### bolted-flanges-wikimedia.jpg — page 2\n- **Subject:** Bolted flanges on an industrial pipe spool, with numbered bolt-tightening markers.\n- **Photographer:** Budakim\n- **Source:** Wikimedia Commons, \"File:Flanş Bağlantısı.jpg\" — https://commons.wikimedia.org/wiki/File:Flan%C5%9F_Ba%C4%9Flant%C4%B1s%C4%B1.jpg\n- **Licence:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0/\n- **Changes:** Cropped and metadata removed. The cropped photograph remains under CC BY-SA 4.0. Printed at 112 × 40 mm, approximately 301 ppi.\n- **Attribution:** Linked credit printed on page 6 of after.pdf.\n\n## AI-generated illustrative photographs retained from earlier versions\n\nGenerated on 31 Dec 2026 using Grok Bot image generation for this fictional Anaxa demonstration.\n\n- pump-laser-alignment.jpg — page 4.\n- workshop-pipe-spools.jpg — page 5.\n- hero-plant-shutdown.jpg — no longer used in after.pdf; replaced by the Pexels cover photograph.\n- flange-torque-work.jpg — no longer used in after.pdf; replaced by the Wikimedia Commons flange photograph.\n\nRetrieved 31 Dec 2026.\n",
   "liveUrl": "https://anaxabids.com.au/live/vernier-mechanical",
   "abn": "ABN 00 000 000 003 (fictional)",
   "acn": "ACN 000 000 003 (fictional)"

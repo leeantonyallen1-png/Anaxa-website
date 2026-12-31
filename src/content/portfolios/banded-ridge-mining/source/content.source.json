@@ -11,20 +11,23 @@
   "verifiedAsAt": "31 Dec 2026",
   "liveUrl": "https://anaxabids.com.au/live/banded-ridge-mining",
   "brand": {
-    "primary": "#0F1419",
-    "secondary": "#3D2B24",
-    "accent": "#F5B700",
-    "background": "#F6F5F0",
-    "surface": "#FFFFFF",
-    "headingFont": "Barlow Condensed",
-    "bodyFont": "IBM Plex Sans",
-    "monoFont": "IBM Plex Mono",
-    "logoSvgPath": "/workspace/anaxa-portfolios/mining/master/logo-dark.svg",
-    "logoLightSvgPath": "/workspace/anaxa-portfolios/mining/master/logo-light.svg",
-    "photoStyle": "Sunlit Pilbara & Goldfields red-earth documentary photography — high contrast, crisp industrial framing, zero logos",
-    "tone": "Rugged, operational, data-dense pre-qualification authority written for mining procurement, contracts and SSE reviewers"
+    "direction": "Pilbara Field Dossier (v3)",
+    "palette": {
+      "coverCharcoal": "#16171A",
+      "basaltInk": "#1B1D20",
+      "mineralStone": "#F4F2EE",
+      "stoneAlt": "#EAE6DF",
+      "pilbaraOxide": "#A63D26",
+      "spinifexOchre": "#8C7248",
+      "slateDust": "#4B5056"
+    },
+    "typography": {
+      "display": "Barlow Condensed (Bold / ExtraBold)",
+      "body": "Barlow (Regular / Medium / SemiBold / Bold)",
+      "data": "DM Mono (Regular / Medium)"
+    }
   },
-  "overview": "Banded Ridge Mining Services Pty Ltd is a Western Australian remote-site mining services contractor operating out of Wedgefield (Port Hedland) and West Kalgoorlie. We supply mine-spec wet-hire mobile plant, mainline haul-road and ROM pad maintenance, remote camp civil support, and mobilisable FIFO/DIDO crews across Pilbara iron ore and Goldfields gold and battery-metals operations. With 64 site-ready personnel, 28 owned heavy plant and support units, and an in-house heavy diesel maintenance crew, we mobilise to remote WA leases within 14 days of contract award.",
+  "overview": "Banded Ridge Mining Services Pty Ltd is a Western Australian remote-site mining services contractor operating from regional heavy maintenance yards in Wedgefield (Port Hedland) and West Kalgoorlie, with Perth administration in Welshpool. We supply owned mine-spec heavy mobile plant, mainline haul-road and ROM pad maintenance, remote camp civil support, and Schedule 26 supervised FIFO/DIDO crews across Pilbara iron ore and Goldfields gold and battery-metals operations. With 64 site-ready personnel, 28 owned heavy plant and support units, and 9 in-house heavy-duty diesel fitters and auto-electricians, we mobilise to remote WA leases within 14 days of contract award.",
   "keyMetrics": [
     {
       "label": "Total Workforce",
@@ -364,7 +367,7 @@
     "MTI": 1,
     "RWI": 0,
     "TRIFR": 3.38,
-    "notes": "1 MTI recorded in Aug 2025 (minor hand laceration during Wedgefield workshop hose changeout; closed with glove-spec and isolation corrective action). Calculated per 1,000,000 hours worked. Company-wide hours for all work. Case studies contribute 144,960 hours in 2025–2026; other site work, yard, workshop and administration contribute 151,040 hours. BR-CS-02 also recorded 15,120 hours in Jul–Dec 2024, outside this reporting period.",
+    "notes": "1 MTI recorded in Aug 2025 (minor forearm burn from a hot hydraulic fitting during a Wedgefield workshop hose changeout; treated with outpatient dressing and closed with cool-down hold-point and thermal sleeve corrective action). Calculated per 1,000,000 hours worked. Company-wide hours for all work. Case studies contribute 144,960 hours in 2025–2026; other site work, yard, workshop and administration contribute 151,040 hours. BR-CS-02 also recorded 15,120 hours in Jul–Dec 2024, outside this reporting period.",
     "annual": [
       {
         "period": "01 Jan 2025 – 31 Dec 2025",
@@ -464,38 +467,43 @@
   },
   "improvements": [
     {
-      "title": "10-Second Mining Pre-Qualification Strip & Live Verification QR on Page 1",
-      "before": "Cover page contained only a company name, generic tagline and an 'About Us' wall of text; insurance limits, ABN, crew headcount, fleet size and safety denominators were missing or buried.",
-      "after": "Page 1 opens with four quantitative pre-qual tiles (64-person workforce: 38 operators, 9 fitters / auto-electricians, 6 statutory supervisors and 11 support & management, 28 mine-spec units, 0.00 LTIFR / 3.38 TRIFR across 296,000 hrs, ≤14-day mobilisation), a complete insurance compliance strip showing Workers' Compensation as Statutory (WA), with exact DD MMM YYYY expiries and status badges, plus a scannable QR code linked to live credentials.",
-      "whyProcurementCares": "Mining contract specialists screen 15–30 contractor packs per package; answering threshold compliance questions (insurance cover, fleet ownership, safety denominator and current expiries) in 10 seconds prevents immediate desk-rejection."
+      "title": "From generic claims to a 14-day verifiable remote mobilisation sequence",
+      "before": "The original statement listed broad capabilities ('earthmoving, civil, mining services') with no explanation of how plant, parts or FIFO crews actually reach remote Pilbara or Goldfields sites.",
+      "after": "Page 2 lays out a four-stage vertical mobilisation route (Days 00–02, 03–06, 07–10, 11–14) anchored to regional staging yards in Wedgefield (Port Hedland) and West Kalgoorlie, 9 embedded HD fitters, and WAHVA-accredited heavy haulage.",
+      "whyProcurementCares": "Mine-site contract managers and mobilisation coordinators can immediately assess schedule risk and verify whether the contractor can clear gate-pass, mine-spec audit and RII VoC hurdles without relying on Perth hire fleets."
     },
     {
-      "title": "Auditable Fleet, Mine-Spec & Statutory Competency Registers Replacing Vague Claims",
-      "before": "Claimed 'a modern fleet of equipment', 'experienced operators' and 'Safety is our #1 priority' with zero unit counts, zero mine-spec detail, zero Schedule 26 supervisor coverage and no safety exposure hours.",
-      "after": "Dedicated fleet register detailing all 28 owned units by class and mine-spec fit-out, a 64-person workforce and ticket matrix (including 6 WA Schedule 26 Statutory Supervisors and 44 RII VoCs), a 14-day remote mobilisation protocol, and an honest 24-month safety table disclosing 296,000 hours and 1 workshop MTI.",
-      "whyProcurementCares": "Site Senior Executives (SSEs) and HSEQ reviewers cannot shortlist remote-site contractors on adjectives; explicit mine-spec hardware, statutory supervision ratios and honest TRIFR denominators prove mobilisation readiness before site-entry audits."
+      "title": "From unverified plant lists to exact-scope mechanical availability and owned-fleet schedules",
+      "before": "The original listed equipment classes without quantities, mine-spec fitout details, or any distinction between fleet-wide and single-project reliability.",
+      "after": "Page 3 pairs a photo-dominant fleet plate with a reconciled 28-unit owned plant schedule (4 graders, 6 ADTs, 5 water carts, 4 loaders, 3 excavators, 6 remote support units) and separates 94.2% fleet-wide CY2026 availability (all 28 units) from 96.1% BR-CS-01 project availability (7 units, Feb 2025 – Oct 2026).",
+      "whyProcurementCares": "Estimators and site superintendents can check exact payload, fire-suppression, GPS grade-control and availability denominators directly against tender schedules instead of chasing clarifications."
     },
     {
-      "title": "Quantified Remote-Site Case Studies with Contract Values, Plant Deployed & Exposure Hours",
-      "before": "Listed three short project paragraphs with vague scopes ('haul road work in the Pilbara', 'mine site support in the Goldfields') and no dates, dollar values, crew/plant allocations or measurable performance outcomes.",
-      "after": "Three structured remote-site case studies totalling $11.45M across 160,080 direct project hours, specifying exact durations, roster patterns (2:1 / 8:6), machine allocations, crossfall/tonnage/availability metrics (e.g. 96.1% mechanical availability for the 7 machines on the Pilbara project, Feb 2025 – Oct 2026, 1.42M tonnes rehandled) and zero-LTI delivery.",
-      "whyProcurementCares": "Tender evaluators score demonstrated capacity on comparable scale, remoteness and continuity; showing exact fleet deployed, roster cadence and mechanical availability lets procurement benchmark execution risk directly against their scope."
+      "title": "From unsubstantiated safety slogans to reconciled denominators, statutory cover and live verification",
+      "before": "The original claimed 'Zero Harm' without exposure hours, incident disclosures, Schedule 26 supervisor counts, or verifiable insurance limits and expiry dates.",
+      "after": "Pages 5–6 reconcile 296,000 company-wide CY25–26 exposure hours (144,960 case-study + 151,040 other; 0 LTI, 1 disclosed MTI, 3.38 TRIFR), confirm 6 WA Schedule 26 statutory supervisors, present full insurance limits (including Statutory WA Workers' Comp) and an 8-item Document-Reviewed / Client-Supplied evidence register, and link via a discreet QR to the living credentials page.",
+      "whyProcurementCares": "Procurement and HSEQ pre-qualification teams can audit denominators, confirm statutory compliance and check current policy expiries in under two minutes without emailing for updated certificates."
     }
   ],
   "files": {
-    "beforePdf": "/workspace/anaxa-portfolios/mining/before.pdf",
-    "afterPdf": "/workspace/anaxa-portfolios/mining/after.pdf",
-    "masterZip": "/workspace/anaxa-portfolios/mining/master/master.zip",
+    "beforePdf": "/workspace/anaxa-portfolios/v2/mining/before.pdf",
+    "afterPdf": "/workspace/anaxa-portfolios/v2/mining/after.pdf",
+    "masterZip": "/workspace/anaxa-portfolios/v2/mining/master.zip",
     "pagePngs": [
-      "/workspace/anaxa-portfolios/mining/pages/before-p1.png",
-      "/workspace/anaxa-portfolios/mining/pages/before-p2.png",
-      "/workspace/anaxa-portfolios/mining/pages/before-p3.png",
-      "/workspace/anaxa-portfolios/mining/pages/after-p1.png",
-      "/workspace/anaxa-portfolios/mining/pages/after-p2.png",
-      "/workspace/anaxa-portfolios/mining/pages/after-p3.png",
-      "/workspace/anaxa-portfolios/mining/pages/after-p4.png",
-      "/workspace/anaxa-portfolios/mining/pages/after-p5.png",
-      "/workspace/anaxa-portfolios/mining/pages/after-p6.png"
+      "/workspace/anaxa-portfolios/v2/mining/pages/after-1.png",
+      "/workspace/anaxa-portfolios/v2/mining/pages/after-2.png",
+      "/workspace/anaxa-portfolios/v2/mining/pages/after-3.png",
+      "/workspace/anaxa-portfolios/v2/mining/pages/after-4.png",
+      "/workspace/anaxa-portfolios/v2/mining/pages/after-5.png",
+      "/workspace/anaxa-portfolios/v2/mining/pages/after-6.png"
+    ],
+    "phonePagePngs": [
+      "/workspace/anaxa-portfolios/v2/mining/pages/phone-after-1.png",
+      "/workspace/anaxa-portfolios/v2/mining/pages/phone-after-2.png",
+      "/workspace/anaxa-portfolios/v2/mining/pages/phone-after-3.png",
+      "/workspace/anaxa-portfolios/v2/mining/pages/phone-after-4.png",
+      "/workspace/anaxa-portfolios/v2/mining/pages/phone-after-5.png",
+      "/workspace/anaxa-portfolios/v2/mining/pages/phone-after-6.png"
     ]
   },
   "fleetAvailability": [

@@ -1,22 +1,28 @@
 {
   "slug": "banded-ridge-mining",
   "companyName": "Banded Ridge Mining Services Pty Ltd",
+  "shortName": "Banded Ridge",
   "sectorKey": "mining-services",
   "tagline": "Remote-Site Mobile Plant, Haul-Road Maintenance & FIFO Mobilisation — Pilbara & Goldfields, WA",
   "fictionalNotice": "Fictional illustrative deliverable — no real client data",
   "verifiedAsAt": "31 Dec 2026",
+  "identity": "banded",
   "brand": {
-    "primary": "#0F1419",
-    "secondary": "#3D2B24",
-    "accent": "#F5B700",
-    "background": "#F6F5F0",
+    "primary": "#16171A",
+    "secondary": "#F4F2EE",
+    "accent": "#A63D26",
+    "background": "#F4F2EE",
     "headingFont": "Barlow Condensed",
-    "bodyFont": "IBM Plex Sans",
-    "logoSvgPath": "/portfolios/banded-ridge-mining/brand/logo-dark.svg",
-    "photoStyle": "Sunlit Pilbara & Goldfields red-earth documentary photography — high contrast, crisp industrial framing, zero logos",
-    "tone": "Rugged, operational, data-dense pre-qualification authority written for mining procurement, contracts and SSE reviewers"
+    "bodyFont": "Barlow",
+    "dataFont": "DM Mono",
+    "logoSvgPath": "/portfolios/banded-ridge-mining/brand/ridge-mark.svg",
+    "logoMode": "typeset",
+    "wordmark": "Banded Ridge",
+    "wordmarkSub": "Mining Services",
+    "photoStyle": "Pilbara Field Dossier (v3)",
+    "tone": "Pilbara Field Dossier (v3)"
   },
-  "overview": "Banded Ridge Mining Services Pty Ltd is a Western Australian remote-site mining services contractor operating out of Wedgefield (Port Hedland) and West Kalgoorlie. We supply mine-spec wet-hire mobile plant, mainline haul-road and ROM pad maintenance, remote camp civil support, and mobilisable FIFO/DIDO crews across Pilbara iron ore and Goldfields gold and battery-metals operations. With 64 site-ready personnel, 28 owned heavy plant and support units, and an in-house heavy diesel maintenance crew, we mobilise to remote WA leases within 14 days of contract award.",
+  "overview": "Banded Ridge Mining Services Pty Ltd is a Western Australian remote-site mining services contractor operating from regional heavy maintenance yards in Wedgefield (Port Hedland) and West Kalgoorlie, with Perth administration in Welshpool. We supply owned mine-spec heavy mobile plant, mainline haul-road and ROM pad maintenance, remote camp civil support, and Schedule 26 supervised FIFO/DIDO crews across Pilbara iron ore and Goldfields gold and battery-metals operations. With 64 site-ready personnel, 28 owned heavy plant and support units, and 9 in-house heavy-duty diesel fitters and auto-electricians, we mobilise to remote WA leases within 14 days of contract award.",
   "capabilities": [
     "Haul-Road & ROM Pad Maintenance: Continuous grading, crossfall restoration, dust suppression, windrow control and ROM pad housekeeping on active open-pit haul networks.",
     "Wet-Hire Heavy Mobile Plant & Operators: Owned, mine-spec heavy earthmoving and haulage fleet supplied with multi-skilled, RII-verified operators on 2:1 or 8:6 rosters.",
@@ -27,27 +33,28 @@
     {
       "name": "Grant Callaghan",
       "role": "Managing Director & Operations Lead",
-      "note": "21 years in Pilbara & Goldfields mining services · Cert IV Work Health & Safety (BSB41419); Heavy Rigid (HR) Licence; Senior First Aid & Remote Emergency Response"
+      "note": "21 years in Pilbara & Goldfields mining services · Port Hedland / Perth, WA · Cert IV Work Health & Safety (BSB41419); Heavy Rigid (HR) Licence; Senior First Aid & Remote Emergency Response"
     },
     {
       "name": "Tania Murchison",
       "role": "HSEQ & Mobilisation Manager",
-      "note": "15 years in WA resources HSEQ & site compliance · Diploma of Work Health & Safety; Lead Auditor (ISO 45001 Framework); ICAM Lead Incident Investigator; Fitness-for-Work & Fatigue Coordinator"
+      "note": "15 years in WA resources HSEQ & site compliance · Perth / Pilbara FIFO · Diploma of Work Health & Safety; Lead Auditor (ISO 45001 Framework); ICAM Lead Incident Investigator; Fitness-for-Work & Fatigue Coordinator"
     },
     {
       "name": "Darren Kellett",
       "role": "Fleet & Maintenance Superintendent",
-      "note": "18 years in remote heavy mobile plant maintenance · Cert III Mobile Plant Technology (AUR31220); HV / LV Plant Isolation & Lockout; OEM Hydraulics & Electronic Diagnostics; Mine-Spec Commissioning Sign-Off"
+      "note": "18 years in remote heavy mobile plant maintenance · Wedgefield, Port Hedland WA · Cert III Mobile Plant Technology (AUR31220); HV / LV Plant Isolation & Lockout; OEM Hydraulics & Electronic Diagnostics; Mine-Spec Commissioning Sign-Off"
     },
     {
       "name": "Craig Paton",
       "role": "Senior Site Supervisor — Pilbara & Goldfields",
-      "note": "16 years in open-pit haul-road & ROM operations · WA Schedule 26 Statutory Supervisor; RII Multi-Plant VoC Assessor (Grader, ADT, Loader); Working at Heights & Confined Space; Multi-Combination (MC) Licence"
+      "note": "16 years in open-pit haul-road & ROM operations · Kalgoorlie / Pilbara FIFO · WA Schedule 26 Statutory Supervisor; RII Multi-Plant VoC Assessor (Grader, ADT, Loader); Working at Heights & Confined Space; Multi-Combination (MC) Licence"
     }
   ],
   "workforce": {
     "total": 64,
-    "breakdown": "38 Multi-Skilled Plant Operators (FIFO / DIDO); 9 Heavy-Duty Diesel Fitters & Auto-Electricians; 6 WA Schedule 26 Statutory Supervisors; 5 HSEQ, Training & Mobilisation Coordinators; 4 Yard Logistics & Heavy Haulage Drivers; 2 Operations & Commercial Management"
+    "breakdown": "38 Multi-Skilled Plant Operators (FIFO / DIDO); 9 Heavy-Duty Diesel Fitters & Auto-Electricians; 6 WA Schedule 26 Statutory Supervisors; 5 HSEQ, Training & Mobilisation Coordinators; 4 Yard Logistics & Heavy Haulage Drivers; 2 Operations & Commercial Management",
+    "note": ""
   },
   "plant": [
     "4 × Motor Graders (CAT 16M / 14M3) — Mine-spec ROPS/FOPS, GPS grade control, dual-agent fire suppression, auto-lube, rippers",
@@ -139,10 +146,13 @@
     }
   ],
   "safety": {
-    "hoursWorked": "296000",
+    "hoursWorked": "296,000",
     "LTI": "0",
     "TRIFR": "3.38",
-    "period": "01 Jan 2025 – 31 Dec 2026 (24-month rolling)"
+    "period": "01 Jan 2025 – 31 Dec 2026 (24-month rolling)",
+    "MTI": "1",
+    "RWI": "0",
+    "note": "1 MTI recorded in Aug 2025 (minor forearm burn from a hot hydraulic fitting during a Wedgefield workshop hose changeout; treated with outpatient dressing and closed with cool-down hold-point and thermal sleeve corrective action). Calculated per 1,000,000 hours worked. Company-wide hours for all work. Case studies contribute 144,960 hours in 2025–2026; other site work, yard, workshop and administration contribute 151,040 hours. BR-CS-02 also recorded 15,120 hours in Jul–Dec 2024, outside this reporting period."
   },
   "evidence": [
     {
@@ -210,22 +220,22 @@
   },
   "improvements": [
     {
-      "title": "10-Second Mining Pre-Qualification Strip & Live Verification QR on Page 1",
-      "before": "Cover page contained only a company name, generic tagline and an 'About Us' wall of text; insurance limits, ABN, crew headcount, fleet size and safety denominators were missing or buried.",
-      "after": "Page 1 opens with four quantitative pre-qual tiles (64-person workforce: 38 operators, 9 fitters / auto-electricians, 6 statutory supervisors and 11 support & management, 28 mine-spec units, 0.00 LTIFR / 3.38 TRIFR across 296,000 hrs, ≤14-day mobilisation), a complete insurance compliance strip showing Workers' Compensation as Statutory (WA), with exact DD MMM YYYY expiries and status badges, plus a scannable QR code linked to live credentials.",
-      "whyProcurementCares": "Mining contract specialists screen 15–30 contractor packs per package; answering threshold compliance questions (insurance cover, fleet ownership, safety denominator and current expiries) in 10 seconds prevents immediate desk-rejection."
+      "title": "From generic capability claims to a 14-day verifiable remote mobilisation sequence",
+      "before": "Listed broad services (\"earthmoving, civil, mining services\") with no explanation of how plant, parts, or FIFO crews reach remote Pilbara or Goldfields sites.",
+      "after": "Page 2 maps a vertical four-stage mobilisation route (Days 00–02, 03–06, 07–10, 11–14) anchored to regional yards in Wedgefield (Port Hedland) and West Kalgoorlie, 9 embedded HD diesel fitters/auto-electricians, and WAHVA-accredited heavy haulage.",
+      "whyProcurementCares": "Mine-site contract managers and mobilisation leads can judge schedule risk immediately and confirm that mine-spec audits, spares staging, and RII VoC packs are handled in-house rather than via Perth dry-hire brokers."
     },
     {
-      "title": "Auditable Fleet, Mine-Spec & Statutory Competency Registers Replacing Vague Claims",
-      "before": "Claimed 'a modern fleet of equipment', 'experienced operators' and 'Safety is our #1 priority' with zero unit counts, zero mine-spec detail, zero Schedule 26 supervisor coverage and no safety exposure hours.",
-      "after": "Dedicated fleet register detailing all 28 owned units by class and mine-spec fit-out, a 64-person workforce and ticket matrix (including 6 WA Schedule 26 Statutory Supervisors and 44 RII VoCs), a 14-day remote mobilisation protocol, and an honest 24-month safety table disclosing 296,000 hours and 1 workshop MTI.",
-      "whyProcurementCares": "Site Senior Executives (SSEs) and HSEQ reviewers cannot shortlist remote-site contractors on adjectives; explicit mine-spec hardware, statutory supervision ratios and honest TRIFR denominators prove mobilisation readiness before site-entry audits."
+      "title": "From vague equipment lists to exact-scope mechanical availability and a 28-unit owned schedule",
+      "before": "Named machine types without quantities, mine-spec safety fitout, or scoped availability figures.",
+      "after": "Page 3 pairs a photo-dominant fleet plate with a reconciled 28-unit owned plant schedule (4 graders, 6 ADTs, 5 water carts, 4 loaders, 3 excavators, 6 remote support units) and explicitly separates 94.2% fleet-wide mechanical availability (all 28 units, CY2026) from 96.1% BR-CS-01 project mechanical availability (7 deployed machines, Feb 2025 – Oct 2026).",
+      "whyProcurementCares": "Estimators and superintendents can match exact machine classes, GPS grade control, dual-agent fire suppression, and availability denominators against tender requirements without issuing RFIs."
     },
     {
-      "title": "Quantified Remote-Site Case Studies with Contract Values, Plant Deployed & Exposure Hours",
-      "before": "Listed three short project paragraphs with vague scopes ('haul road work in the Pilbara', 'mine site support in the Goldfields') and no dates, dollar values, crew/plant allocations or measurable performance outcomes.",
-      "after": "Three structured remote-site case studies totalling $11.45M across 160,080 direct project hours, specifying exact durations, roster patterns (2:1 / 8:6), machine allocations, crossfall/tonnage/availability metrics (e.g. 96.1% mechanical availability for the 7 machines on the Pilbara project, Feb 2025 – Oct 2026, 1.42M tonnes rehandled) and zero-LTI delivery.",
-      "whyProcurementCares": "Tender evaluators score demonstrated capacity on comparable scale, remoteness and continuity; showing exact fleet deployed, roster cadence and mechanical availability lets procurement benchmark execution risk directly against their scope."
+      "title": "From \"Zero Harm\" slogans to reconciled safety denominators, statutory cover and live verification",
+      "before": "Relied on generic safety claims with no exposure hours, incident disclosure, WA Schedule 26 supervisor count, or current insurance schedule.",
+      "after": "Pages 5–6 reconcile 296,000 CY25–26 company exposure hours (0 LTI, 1 disclosed MTI — minor forearm burn from a hot hydraulic fitting during a Wedgefield workshop hose changeout — 0 RWI, 3.38 TRIFR), verify 6 WA Schedule 26 statutory supervisors within the 64-person workforce, list all four insurance limits (including Statutory WA Workers' Comp) alongside an 8-item Document-Reviewed / Client-Supplied evidence register, and link via discreet QR codes to `https://anaxabids.com.au/live/banded-ridge-mining`.",
+      "whyProcurementCares": "HSEQ and pre-qualification reviewers can verify statutory supervision, denominator honesty, and policy expiry dates directly during shortlisting."
     }
   ],
   "files": {
@@ -236,22 +246,31 @@
       "/portfolios/banded-ridge-mining/pages/before-p1.png",
       "/portfolios/banded-ridge-mining/pages/before-p2.png",
       "/portfolios/banded-ridge-mining/pages/before-p3.png",
-      "/portfolios/banded-ridge-mining/pages/after-p1.png",
-      "/portfolios/banded-ridge-mining/pages/after-p2.png",
-      "/portfolios/banded-ridge-mining/pages/after-p3.png",
-      "/portfolios/banded-ridge-mining/pages/after-p4.png",
-      "/portfolios/banded-ridge-mining/pages/after-p5.png",
-      "/portfolios/banded-ridge-mining/pages/after-p6.png"
+      "/portfolios/banded-ridge-mining/pages/after-1.png",
+      "/portfolios/banded-ridge-mining/pages/after-2.png",
+      "/portfolios/banded-ridge-mining/pages/after-3.png",
+      "/portfolios/banded-ridge-mining/pages/after-4.png",
+      "/portfolios/banded-ridge-mining/pages/after-5.png",
+      "/portfolios/banded-ridge-mining/pages/after-6.png"
+    ],
+    "phonePagePngs": [
+      "/portfolios/banded-ridge-mining/pages/phone-after-1.png",
+      "/portfolios/banded-ridge-mining/pages/phone-after-2.png",
+      "/portfolios/banded-ridge-mining/pages/phone-after-3.png",
+      "/portfolios/banded-ridge-mining/pages/phone-after-4.png",
+      "/portfolios/banded-ridge-mining/pages/phone-after-5.png",
+      "/portfolios/banded-ridge-mining/pages/phone-after-6.png"
     ]
   },
   "photos": [
+    "/portfolios/banded-ridge-mining/photos/cover-wa-openpit.jpg",
     "/portfolios/banded-ridge-mining/photos/fitter-workshop.jpg",
     "/portfolios/banded-ridge-mining/photos/fleet-adt.jpg",
     "/portfolios/banded-ridge-mining/photos/hero-haul-road.jpg",
-    "/portfolios/banded-ridge-mining/photos/prestart-muster.jpg",
+    "/portfolios/banded-ridge-mining/photos/pilbara-ironstone-site.jpg",
     "/portfolios/banded-ridge-mining/photos/rom-pad.jpg"
   ],
-  "photoCredits": "# Photography & Imagery Credits — Banded Ridge Mining Services (Demo Portfolio)\n\nAll five site photographs in this folder were bespoke-generated specifically for this fictional Anaxa demonstration portfolio using Grok Bot's integrated image generator (`generateImage`), styled as sunlit Western Australian Pilbara and Goldfields documentary site photography with zero real company logos, zero watermarks, and zero real client sites depicted.\n\n| File | Subject | Treatment & Usage | Licence / Source |\n|---|---|---|---|\n| `hero-haul-road.jpg` | Heavy motor grader and off-highway water cart on a Pilbara red-ironstone haul road at dawn | Full-bleed dark-overlaid Page 1 cover hero (`after.pdf`) | Bespoke AI-generated editorial site photography for Anaxa (unrestricted commercial use) |\n| `prestart-muster.jpg` | Four remote mine-site crew members in hi-vis conducting a morning pre-start safety talk beside a white mine-spec 4×4 utility | Page 2 operational safety & mobilisation feature strip (`after.pdf`) | Bespoke AI-generated editorial site photography for Anaxa (unrestricted commercial use) |\n| `fleet-adt.jpg` | Articulated dump truck hauling ironstone overburden on an open-pit mine bench | Page 3 mobile plant fleet feature (`after.pdf`) and Page 1 cover inset (`before.pdf`) | Bespoke AI-generated editorial site photography for Anaxa (unrestricted commercial use) |\n| `fitter-workshop.jpg` | Heavy-duty diesel fitter inspecting hydraulic lines on a mining motor grader under an outback steel shade bay | Page 4 workforce & maintenance support feature (`after.pdf`) | Bespoke AI-generated editorial site photography for Anaxa (unrestricted commercial use) |\n| `rom-pad.jpg` | Elevated view of a remote WA Goldfields ROM pad with wheel loader and tracked excavator beside stockpiles | Page 5 remote-site case studies banner (`after.pdf`) | Bespoke AI-generated editorial site photography for Anaxa (unrestricted commercial use) |\n\n**Compliance note:** No real mining companies, real client logos, or real personnel are depicted. All images are illustrative assets for a fictional capability statement demonstration.\n",
+  "photoCredits": "# Photography & Imagery Credits — Banded Ridge Mining Services (v3 Demo Portfolio)\n\nAll photographs are labelled as illustrative for this fictional Anaxa demonstration portfolio. Zero real mining company logos, zero watermarks, and zero real client endorsements are depicted.\n\n| File | Subject | Page Usage | Source & Licence |\n|---|---|---|---|\n| `cover-wa-openpit.jpg` | Panoramic view of open-pit benches and haul ramps in Western Australia (Fimiston Open Pit, Aug 2019) | Page 1 full-bleed dark ironstone cover | Wikimedia Commons — Photo by Alexey V. Kurochkin, **CC BY-SA 4.0** (`https://commons.wikimedia.org/wiki/File:Fimiston_Open_Pit_(Super_Pit)_gold_mine_Western_Australia_2019_Aug.jpg`) |\n| `pilbara-ironstone-site.jpg` | Pilbara ironstone ridge foreground overlooking remote WA processing infrastructure (2008) | Page 5 left-rail documentary strip (replaces v2 glossy pre-start stock photo) | Wikimedia Commons — Photo by Geez-oz, **CC BY-SA 3.0** (`https://commons.wikimedia.org/wiki/File:Cloudbreak_Mine_-_Pilbara_WA-2008.jpg`) |\n| `fitter-workshop.jpg` | Heavy-duty diesel fitter inspecting hydraulic lines under a remote steel shade bay | Page 2 documentary maintenance strip | Bespoke illustrative asset generated for Anaxa (unrestricted commercial use; illustrative only) |\n| `fleet-adt.jpg` | Articulated dump truck hauling ironstone overburden along an open-pit bench | Page 3 photo-dominant fleet plate | Bespoke illustrative asset generated for Anaxa (unrestricted commercial use; illustrative only) |\n| `hero-haul-road.jpg` | Motor grader and off-highway water cart maintaining an unsealed Pilbara haul road | Page 4 BR-CS-01 feature (sole grader + water-cart image in v3) | Bespoke illustrative asset generated for Anaxa (unrestricted commercial use; illustrative only) |\n| `rom-pad.jpg` | Remote WA Goldfields ROM pad with wheel loader and tracked excavator beside stockpiles | Page 4 BR-CS-02 feature | Bespoke illustrative asset generated for Anaxa (unrestricted commercial use; illustrative only) |\n\n**Removed from v2:** `prestart-muster.jpg` (glossy stock-like pre-start muster) and `cover-mine-hero.jpg` (duplicated grader + water-cart subject with Page 4).\n",
   "liveUrl": "https://anaxabids.com.au/live/banded-ridge-mining",
   "abn": "ABN 00 000 000 002 (fictional)",
   "acn": "ACN 000 000 002 (fictional)"
