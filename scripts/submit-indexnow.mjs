@@ -4,8 +4,12 @@ const payload = {
   keyLocation: "https://anaxabids.com.au/a9f4c2e8b1d7403e96a5c8f2e1b4d709.txt",
   urlList: [
     "https://anaxabids.com.au/",
+    "https://anaxabids.com.au/readiness-check",
+    "https://anaxabids.com.au/portfolio",
+    "https://anaxabids.com.au/portfolio/placeholder-demo",
     "https://anaxabids.com.au/civil-earthmoving-capability-statement",
     "https://anaxabids.com.au/live/redbank-civil",
+    "https://anaxabids.com.au/live/placeholder-demo",
   ],
 };
 
