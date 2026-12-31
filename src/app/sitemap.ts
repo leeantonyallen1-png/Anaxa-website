@@ -9,7 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "https://anaxabids.com.au/portfolio/banded-ridge-mining" },
     { url: "https://anaxabids.com.au/portfolio/vernier-mechanical" },
     { url: "https://anaxabids.com.au/civil-earthmoving-capability-statement" },
-    { url: "https://anaxabids.com.au/live/redbank-civil" },
     { url: "https://anaxabids.com.au/terms" },
     { url: "https://anaxabids.com.au/privacy" },
   ];

@@ -1,5 +1,8 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ImageCredits } from "@/components/ImageCredits";
 import { LiveCompanion } from "@/components/LiveCompanion";
 import { Logo } from "@/components/Logo";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -16,6 +19,7 @@ const url = `${SITE_URL}/live/redbank-civil`;
 export const metadata: Metadata = {
   title,
   description,
+  robots: { index: false, follow: false },
   ...pageSocialMetadata({
     title: ogTitle,
     description: ogDescription,
@@ -23,7 +27,8 @@ export const metadata: Metadata = {
   }),
 };
 
-export default function RedbankLivePage() {
+export default async function RedbankLivePage() {
+  const imageRegister = await readFile(path.join(process.cwd(), "public/photos/image-register.md"), "utf8");
   return (
     <>
       <a className="skip-link" href="#main">
@@ -47,6 +52,11 @@ export default function RedbankLivePage() {
       </div>
       <main id="main">
         <LiveCompanion />
+        <section className="section">
+          <div className="wrap">
+            <ImageCredits register={imageRegister} />
+          </div>
+        </section>
       </main>
       <SiteFooter />
     </>

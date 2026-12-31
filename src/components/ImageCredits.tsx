@@ -8,7 +8,7 @@ function firstUrl(text: string, pattern: RegExp): string | null {
 function creditLine(provenance: string, generated: boolean): { text: string; links: { href: string; label: string }[] } {
   if (generated) {
     return {
-      text: "AI-generated illustration created for this fictional demonstration.",
+      text: "AI-generated illustration.",
       links: [],
     };
   }
@@ -45,7 +45,7 @@ export function ImageCredits({ register }: { register: string }) {
           const credit = creditLine(entry.provenance, entry.generated);
           return (
             <li key={`${entry.page}-${entry.file}`}>
-              Page {entry.page}: {entry.file.replace(/`/g, "")}. {credit.text}{" "}
+              {entry.subject}. {credit.text}{" "}
               {credit.links.map((link, index) => (
                 <span key={link.href}>
                   {index > 0 ? " · " : ""}
