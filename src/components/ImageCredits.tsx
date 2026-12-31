@@ -18,7 +18,7 @@ function creditLine(provenance: string, generated: boolean): { text: string; lin
     "Licensed stock";
   const licence =
     provenance.match(/CC BY-SA \d\.\d/)?.[0] ||
-    ( /Pexels License/i.test(provenance) ? "Pexels License" : "licence recorded in the image register");
+    (/Pexels License/i.test(provenance) ? "Pexels License" : "licence recorded in the image register");
   const source =
     firstUrl(provenance, /https:\/\/commons\.wikimedia\.org\/wiki\/File:[^\s]+/) ||
     firstUrl(provenance, /https:\/\/www\.pexels\.com\/photo\/[^\s]+/);
@@ -29,17 +29,23 @@ function creditLine(provenance: string, generated: boolean): { text: string; lin
   if (source) links.push({ href: source, label: "source" });
   if (licenceUrl) links.push({ href: licenceUrl, label: licence });
   return {
-    text: `Licensed stock. ${author}. ${licence}.`,
+    text: `${author}. ${licence}.`,
     links,
   };
 }
 
-export function ImageCredits({ register }: { register: string }) {
+export function ImageCredits({
+  register,
+  label,
+  nested = false,
+}: {
+  register: string;
+  label?: string;
+  nested?: boolean;
+}) {
   const entries = parseImageRegister(register);
   if (entries.length === 0) return null;
-  return (
-    <section className="image-credits">
-      <h2>Image credits</h2>
+  const list = (
       <ul>
         {entries.map((entry) => {
           const credit = creditLine(entry.provenance, entry.generated);
@@ -58,6 +64,19 @@ export function ImageCredits({ register }: { register: string }) {
           );
         })}
       </ul>
-    </section>
+  );
+  if (nested) {
+    return (
+      <div className="image-credits-group">
+        {label ? <p>{label}</p> : null}
+        {list}
+      </div>
+    );
+  }
+  return (
+    <details className="image-credits">
+      <summary>Image credits</summary>
+      {list}
+    </details>
   );
 }

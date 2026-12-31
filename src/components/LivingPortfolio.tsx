@@ -216,7 +216,6 @@ export function LivingPortfolio({ portfolio }: { portfolio: PortfolioContent }) 
             {portfolio.contact.email} · {portfolio.contact.phone}
           </p>
           <p>{portfolio.contact.location}</p>
-          {portfolio.imageRegister ? <ImageCredits register={portfolio.imageRegister} /> : null}
           <p className="fictional-line">{FICTIONAL_NOTICE}</p>
           <p>
             Want a living capability page like this for your business? Founding Client Offer $995 for the first 3
@@ -227,6 +226,11 @@ export function LivingPortfolio({ portfolio }: { portfolio: PortfolioContent }) 
           </Link>
         </div>
       </section>
+      {portfolio.imageRegister ? (
+        <div className="wrap image-credits-foot">
+          <ImageCredits register={portfolio.imageRegister} />
+        </div>
+      ) : null}
     </div>
   );
 }

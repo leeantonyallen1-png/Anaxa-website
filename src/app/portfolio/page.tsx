@@ -117,7 +117,6 @@ export default async function PortfolioIndexPage() {
                       Open living page
                     </Link>
                   </div>
-                  {item.imageRegister ? <ImageCredits register={item.imageRegister} /> : null}
                 </article>
               );
             })}
@@ -158,10 +157,20 @@ export default async function PortfolioIndexPage() {
                   Open Redbank living demo
                 </Link>
               </div>
-              <ImageCredits register={redbankRegister} />
             </article>
           </div>
         </section>
+        <div className="wrap image-credits-foot">
+          <details className="image-credits">
+            <summary>Image credits</summary>
+            {portfolios.map((item) =>
+              item.imageRegister ? (
+                <ImageCredits key={item.slug} register={item.imageRegister} label={item.shortName || item.companyName} nested />
+              ) : null,
+            )}
+            <ImageCredits register={redbankRegister} label="Redbank Civil" nested />
+          </details>
+        </div>
       </main>
       <SiteFooter />
     </>

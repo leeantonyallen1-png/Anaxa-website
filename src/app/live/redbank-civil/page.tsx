@@ -52,11 +52,9 @@ export default async function RedbankLivePage() {
       </div>
       <main id="main">
         <LiveCompanion />
-        <section className="section">
-          <div className="wrap">
-            <ImageCredits register={imageRegister} />
-          </div>
-        </section>
+        <div className="wrap image-credits-foot">
+          <ImageCredits register={imageRegister} />
+        </div>
       </main>
       <SiteFooter />
     </>
