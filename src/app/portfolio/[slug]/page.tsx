@@ -98,9 +98,13 @@ export default async function PortfolioDetailPage({ params }: PageProps) {
               ))}
             </div>
             <p className="fictional-banner">{FICTIONAL_NOTICE}</p>
-            {portfolio.imageRegister ? <ImageCredits register={portfolio.imageRegister} /> : null}
           </div>
         </section>
+        {portfolio.imageRegister ? (
+          <div className="wrap image-credits-foot">
+            <ImageCredits register={portfolio.imageRegister} />
+          </div>
+        ) : null}
       </main>
       <SiteFooter />
     </>

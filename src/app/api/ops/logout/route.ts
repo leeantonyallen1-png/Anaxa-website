@@ -3,8 +3,11 @@ import { OPS_COOKIE } from "@/lib/orders/ops-auth";
 
 export const runtime = "nodejs";
 
-export async function POST(request: Request) {
+export async function POST() {
   const jar = await cookies();
   jar.delete(OPS_COOKIE);
-  return Response.redirect(new URL("/ops/login", request.url), 303);
+  return new Response(null, {
+    status: 303,
+    headers: { Location: "/ops/login" },
+  });
 }

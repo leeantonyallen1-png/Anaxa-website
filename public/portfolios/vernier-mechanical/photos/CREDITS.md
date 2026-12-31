@@ -26,7 +26,7 @@ Generated on 31 Dec 2026 for this fictional Anaxa demonstration (C2PA manifest: 
 
 - `pump-laser-alignment.jpg` — page 4. AI-generated illustration, created for Anaxa.
 - `workshop-pipe-spools.jpg` — page 5. AI-generated illustration, created for Anaxa.
-- `hero-plant-shutdown.jpg` — not used in after.pdf (replaced by the Pexels cover photograph). AI-generated.
+- `hero-plant-shutdown.jpg` — before-document cover. AI-generated illustration, created for Anaxa. Not used in after.pdf (replaced by the Pexels cover photograph).
 - `flange-torque-work.jpg` — not used in after.pdf (replaced by the Wikimedia Commons flange photograph). AI-generated.
 
 In-PDF colophon (page 6): "Image credits: cover, Robert So / Pexels (Pexels License), cropped; page 2, Budakim / Wikimedia Commons, CC BY-SA 4.0, cropped. Images on pp. 4 and 5 are AI-generated illustrations created for this fictional demonstration; they do not depict real sites, people or equipment."

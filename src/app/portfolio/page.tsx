@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -24,6 +26,7 @@ export const metadata: Metadata = {
 
 export default async function PortfolioIndexPage() {
   const portfolios = await listPortfolios();
+  const redbankRegister = await readFile(path.join(process.cwd(), "public/photos/image-register.md"), "utf8");
 
   return (
     <>
@@ -114,7 +117,6 @@ export default async function PortfolioIndexPage() {
                       Open living page
                     </Link>
                   </div>
-                  {item.imageRegister ? <ImageCredits register={item.imageRegister} /> : null}
                 </article>
               );
             })}
@@ -158,6 +160,17 @@ export default async function PortfolioIndexPage() {
             </article>
           </div>
         </section>
+        <div className="wrap image-credits-foot">
+          <details className="image-credits">
+            <summary>Image credits</summary>
+            {portfolios.map((item) =>
+              item.imageRegister ? (
+                <ImageCredits key={item.slug} register={item.imageRegister} label={item.shortName || item.companyName} nested />
+              ) : null,
+            )}
+            <ImageCredits register={redbankRegister} label="Redbank Civil" nested />
+          </details>
+        </div>
       </main>
       <SiteFooter />
     </>
