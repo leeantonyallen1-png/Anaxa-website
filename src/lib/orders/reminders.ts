@@ -24,18 +24,20 @@ export async function queuePortalInvite(order: OrderRecord, portalUrl: string): 
 }
 
 export async function queuePaymentInvite(order: OrderRecord, portalUrl: string): Promise<void> {
-  const deposit = order.deposit_cents != null ? `$${(order.deposit_cents / 100).toFixed(0)}` : "the deposit";
+  const founding = order.pricing_tier === "founding";
   await queueMessage({
     orderId: order.id,
     kind: "payment_invite",
     toEmail: order.email,
-    subject: "Anaxa reservation — deposit payment",
+    subject: founding ? "Anaxa reservation — deposit payment" : "Anaxa reservation — payment details",
     body: [
       `Hello ${order.contact_name},`,
       "",
       `Your place is reserved${order.founding_slot ? ` as ${order.founding_slot}` : ""}.`,
-      `The deposit is ${deposit} AUD. ${COMPANY.gstNote}.`,
-      "Open your portal to view the payment link:",
+      founding
+        ? `The deposit is $750 AUD. ${COMPANY.gstNote}.`
+        : "$1,750 AUD flat (no GST) — payment details issued on reservation.",
+      "Open your portal for payment details:",
       portalUrl,
       "",
       `Questions: ${COMPANY.email}`,

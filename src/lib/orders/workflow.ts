@@ -469,7 +469,12 @@ export async function deliverOrder(
 ): Promise<OrderRecord> {
   const order = await getOrder(orderId);
   if (!order) throw new WorkflowError("Order not found", 404);
-  if (!order.balance_paid_at) throw new WorkflowError("Mark the balance paid before delivery.");
+  if (order.pricing_tier === "founding" && !order.balance_paid_at) {
+    throw new WorkflowError("Mark the founding balance paid before delivery.");
+  }
+  if (order.pricing_tier === "standard" && !order.deposit_paid_at) {
+    throw new WorkflowError("Mark the standard $1,750 payment before delivery.");
+  }
   if (!order.customer_approved_at) throw new WorkflowError("Customer approval is required before delivery.");
   const slug = input.live_slug.trim().toLowerCase().replace(/[^a-z0-9-]/g, "-").replace(/-+/g, "-");
   if (slug.length < 3) throw new WorkflowError("A live page slug is required.");

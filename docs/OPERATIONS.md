@@ -44,7 +44,7 @@ Escalate to the owner, do not keep the agent looping, when any of these is true:
 - Fit decision is `review` or `declined`
 - Customer asks to invent credentials, promise a tender win, or skip evidence
 - Founding slot conflict or a request to show payment links before reservation
-- Stripe verification fails or the paid amount does not match $750 / $875
+- Stripe verification fails or the paid amount does not match the reserved founding $750 / $1,500 amounts, or the standard $1,750 flat price
 - High-severity issue still open after one customer reminder
 - Expired insurance or licence the customer wants published as current
 - Unusual deadline inside 5 business days
@@ -70,6 +70,7 @@ Reservation stays a human action in `/ops` (or an explicit ops reserve call). Ag
 - `ANAXA_OPS_PASSWORD` — ops dashboard (min 8 characters)
 - `ANAXA_OPS_TOKEN` — agent API (min 16 characters)
 - `STRIPE_SECRET_KEY` — optional payment verification
+- `ANAXA_FOUNDING_BALANCE_LINK` — optional founding $750 balance Payment Link. If unset, the portal tells the client a balance invoice will be sent by Anaxa. The existing $750 deposit link is used for deposits only. Reserved founding clients may also use the existing $1,500 full-payment link.
 
 Migrations `006`+ run from `scripts/migrate.mjs` on start and from PGlite locally.
 

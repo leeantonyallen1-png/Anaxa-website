@@ -27,8 +27,12 @@ type PortalPayload = {
     visible: boolean;
     deposit_aud: number | null;
     balance_aud: number | null;
+    total_aud: number | null;
     deposit_link: string | null;
+    full_link: string | null;
     balance_link: string | null;
+    balance_fallback: string | null;
+    payment_copy: string | null;
     deposit_paid_at: string | null;
     balance_paid_at: string | null;
     gst_note: string;
@@ -182,10 +186,7 @@ export function PortalApp({ token }: { token: string }) {
           <section className="portal-card">
             <h2>Payment</h2>
             <p>
-              {order.pricing_tier === "founding"
-                ? `Founding Client Offer ${order.founding_slot ?? ""} · $1,500 AUD · $750 deposit / $750 on delivery.`
-                : "Standard package $1,750 AUD · $875 deposit / $875 on delivery."}{" "}
-              {payment.gst_note}.
+              {payment.payment_copy} {order.pricing_tier === "founding" ? `${payment.gst_note}.` : ""}
             </p>
             {!payment.deposit_paid_at && payment.deposit_link ? (
               <p>
@@ -194,18 +195,27 @@ export function PortalApp({ token }: { token: string }) {
                 </a>
               </p>
             ) : null}
-            {payment.deposit_paid_at && !payment.balance_paid_at && payment.balance_link && order.status === "awaiting_balance" ? (
+            {!payment.deposit_paid_at && payment.full_link ? (
               <p>
-                <a className="btn btn-ochre" href={payment.balance_link} target="_blank" rel="noreferrer">
-                  Pay the ${payment.balance_aud} balance
+                <a className="btn btn-dark" href={payment.full_link} target="_blank" rel="noreferrer">
+                  Pay $1,500 in full
                 </a>
               </p>
             ) : null}
-            {payment.visible && !payment.deposit_link ? (
-              <p className="muted">Anaxa will supply the reserved payment link for this package. No GST is charged.</p>
+            {payment.deposit_paid_at && !payment.balance_paid_at && order.pricing_tier === "founding" && order.status === "awaiting_balance" ? (
+              payment.balance_link ? (
+                <p>
+                  <a className="btn btn-ochre" href={payment.balance_link} target="_blank" rel="noreferrer">
+                    Pay the ${payment.balance_aud} balance
+                  </a>
+                </p>
+              ) : (
+                <p className="muted">{payment.balance_fallback}</p>
+              )
             ) : null}
-            {payment.deposit_paid_at ? <p>Deposit recorded.</p> : null}
-            {payment.balance_paid_at ? <p>Balance recorded.</p> : null}
+            {order.pricing_tier === "founding" && payment.deposit_paid_at ? <p>Deposit recorded.</p> : null}
+            {order.pricing_tier === "founding" && payment.balance_paid_at ? <p>Balance recorded.</p> : null}
+            {order.pricing_tier === "standard" && payment.deposit_paid_at ? <p>Payment recorded.</p> : null}
           </section>
         ) : (
           <section className="portal-card">

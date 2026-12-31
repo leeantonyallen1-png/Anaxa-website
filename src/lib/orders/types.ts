@@ -237,8 +237,12 @@ export type PaymentView = {
   founding_slot: FoundingSlot | null;
   deposit_aud: number | null;
   balance_aud: number | null;
+  total_aud: number | null;
   deposit_link: string | null;
+  full_link: string | null;
   balance_link: string | null;
+  balance_fallback: string | null;
+  payment_copy: string | null;
   deposit_paid_at: string | null;
   balance_paid_at: string | null;
   gst_note: string;
