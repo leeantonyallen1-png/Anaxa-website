@@ -413,6 +413,13 @@ h3 {
   scroll-margin-top: calc(var(--header) + 16px);
 }
 
+h1,
+h2,
+h3,
+.editorial-specimen {
+  scroll-margin-top: calc(var(--header) + 16px);
+}
+
 #before-after,
 #how-it-works,
 #pricing,
@@ -2181,8 +2188,20 @@ h3 {
 
 .living-banded .living-hero h1,
 .living-banded .living-wordmark-name {
+  font-family: var(--font-barlow), "Barlow Condensed", sans-serif;
   font-weight: 700;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.04em;
+}
+
+.living-banded .living-wordmark-name {
+  font-size: 2rem;
+  line-height: 0.9;
+}
+
+.living-banded .living-wordmark-sub {
+  color: #c8c2b6;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
 }
 
 .living-banded .living-kicker,

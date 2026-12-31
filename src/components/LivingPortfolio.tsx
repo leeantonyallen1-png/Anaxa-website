@@ -12,10 +12,13 @@ function Wordmark({ portfolio }: { portfolio: PortfolioContent }) {
       <img className="living-logo" src={brand.logoSvgPath} alt={portfolio.companyName} />
     );
   }
+  const showMark = Boolean(brand.logoSvgPath) && portfolio.identity !== "banded";
   return (
     <div className="living-wordmark">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="living-mark" src={brand.logoSvgPath} alt="" />
+      {showMark ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img className="living-mark" src={brand.logoSvgPath} alt="" />
+      ) : null}
       <div>
         <p className="living-wordmark-name">{brand.wordmark || portfolio.shortName || portfolio.companyName}</p>
         {brand.wordmarkSub ? <p className="living-wordmark-sub">{brand.wordmarkSub}</p> : null}
@@ -43,7 +46,7 @@ export function LivingPortfolio({ portfolio }: { portfolio: PortfolioContent }) 
       <div className="live-banner living-banner">
         <div className="wrap live-banner-inner">
           <p>{portfolio.fictionalNotice || FICTIONAL_NOTICE}</p>
-          <p>Verified as at {portfolio.verifiedAsAt}</p>
+          <p>Fictional demo — example of how a verified-as-at date appears: {portfolio.verifiedAsAt}</p>
         </div>
       </div>
 

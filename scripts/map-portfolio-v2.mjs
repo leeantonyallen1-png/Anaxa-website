@@ -31,8 +31,8 @@ const SITE_BRAND = {
     bodyFont: "Barlow",
     dataFont: "DM Mono",
     logoSvgPath: "/portfolios/banded-ridge-mining/brand/ridge-mark.svg",
-    wordmark: "Banded Ridge",
-    wordmarkSub: "Mining Services",
+    wordmark: "BANDED RIDGE",
+    wordmarkSub: "MINING SERVICES",
     logoMode: "typeset",
   },
   "vernier-mechanical": {
