@@ -1,0 +1,231 @@
+.portal-shell {
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.portal-top {
+  background: var(--charcoal);
+  color: var(--stone);
+  padding: 16px 0;
+}
+
+.portal-top-inner,
+.portal-main,
+.ops-wrap {
+  width: min(760px, calc(100% - 28px));
+  margin: 0 auto;
+}
+
+.portal-brand {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.portal-kicker {
+  color: var(--ochre);
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.portal-main {
+  padding: 20px 0 64px;
+}
+
+.portal-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 16px;
+  margin: 0 0 14px;
+}
+
+.portal-card h1,
+.portal-card h2,
+.ops-wrap h1,
+.ops-wrap h2 {
+  max-width: none;
+  font-size: 1.35rem;
+  margin: 6px 0 10px;
+}
+
+.progress-track {
+  height: 10px;
+  background: var(--stone-2);
+  margin: 10px 0 6px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--ochre);
+}
+
+.step-nav {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+.step-nav button {
+  flex: none;
+  min-height: 40px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.step-nav button.active {
+  background: var(--charcoal);
+  color: var(--stone);
+  border-color: var(--charcoal);
+}
+
+.portal-card label,
+.ops-wrap label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.portal-card input,
+.portal-card select,
+.portal-card textarea,
+.ops-wrap input,
+.ops-wrap select,
+.ops-wrap textarea {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 10px 12px;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.portal-card textarea,
+.ops-wrap textarea {
+  min-height: 96px;
+}
+
+.issue-list {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0 0;
+}
+
+.issue-list li {
+  border-left: 3px solid var(--ochre);
+  background: #fbf6ee;
+  padding: 10px 12px;
+}
+
+.muted {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.demo-banner {
+  background: #f4e2c8;
+  color: var(--charcoal);
+  padding: 8px 12px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.file-list {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+.check-row {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.check-row input {
+  width: 20px;
+  min-width: 20px;
+  min-height: 20px;
+  margin-top: 3px;
+}
+
+.ops-board {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 900px) {
+  .ops-wrap {
+    width: min(1180px, calc(100% - 40px));
+  }
+
+  .ops-board {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.portal-card a {
+  overflow-wrap: anywhere;
+}
+
+.ops-col {
+  background: var(--white);
+  border: 1px solid var(--line);
+  min-height: 120px;
+  padding: 10px;
+}
+
+.ops-col h2 {
+  font-size: 0.92rem;
+  margin: 0 0 8px;
+}
+
+.ops-card {
+  display: block;
+  border: 1px solid var(--line);
+  padding: 10px;
+  margin-bottom: 8px;
+  text-decoration: none;
+  background: var(--paper);
+}
+
+.ops-login {
+  width: min(420px, calc(100% - 28px));
+  margin: 48px auto;
+}
+
+.metrics-grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.metric {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 12px;
+}
+
+.metric strong {
+  display: block;
+  font-size: 1.3rem;
+}

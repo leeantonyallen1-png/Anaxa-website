@@ -1,0 +1,123 @@
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import { HUMAN_REVIEW_ITEMS } from "@/lib/orders/constants";
+import { formatAwstDate, formatAwstDateTime } from "@/lib/orders/dates";
+import { hasOpsSession } from "@/lib/orders/ops-auth";
+import { orderDetail } from "@/lib/orders/workflow";
+import { OpsOrderActions } from "./OpsOrderActions";
+
+export const dynamic = "force-dynamic";
+
+export default async function OpsOrderPage({ params }: { params: Promise<{ id: string }> }) {
+  if (!(await hasOpsSession())) redirect("/ops/login");
+  const { id } = await params;
+  const detail = await orderDetail(id);
+  const { order } = detail;
+
+  return (
+    <>
+      <header className="portal-top">
+        <div className="ops-wrap">
+          <p className="portal-kicker">
+            <Link href="/ops">← Pipeline</Link>
+          </p>
+          <p className="portal-brand">{order.company_name || order.contact_name}</p>
+        </div>
+      </header>
+      <main className="ops-wrap portal-main">
+        {order.is_demo ? <p className="demo-banner">Fictional demo order — not a real client.</p> : null}
+        <section className="portal-card">
+          <h1>{order.status.replaceAll("_", " ")}</h1>
+          <p>
+            {order.contact_name} · {order.email}
+          </p>
+          <p className="muted">
+            Fit {order.fit_score ?? "—"} ({order.fit_band ?? "unscored"} / {order.fit_decision}) · human minutes{" "}
+            {order.human_minutes}
+          </p>
+          <ul>
+            {order.fit_reasons.map((reason) => (
+              <li key={reason.code}>
+                {reason.label} ({reason.impact > 0 ? "+" : ""}
+                {reason.impact})
+              </li>
+            ))}
+          </ul>
+          {order.decline_suggestion ? <p>{order.decline_suggestion}</p> : null}
+        </section>
+
+        <OpsOrderActions
+          orderId={order.id}
+          status={order.status}
+          reviewItems={HUMAN_REVIEW_ITEMS.map((item) => ({ id: item.id, label: item.label }))}
+        />
+
+        <section className="portal-card">
+          <h2>Issues</h2>
+          {detail.issues.length === 0 ? <p className="muted">No issues recorded.</p> : null}
+          {detail.issues.map((issue) => (
+            <article key={issue.id} className="ops-card">
+              <strong>
+                {issue.severity} · {issue.status} · {issue.code}
+              </strong>
+              <p>{issue.ops_message}</p>
+              <p className="muted">Customer: {issue.customer_message}</p>
+            </article>
+          ))}
+        </section>
+
+        <section className="portal-card">
+          <h2>Checklist</h2>
+          <p>
+            {detail.checklist.completed}/{detail.checklist.total} complete ({detail.checklist.percent}%)
+          </p>
+          <ul>
+            {detail.checklist.sections.map((section) => (
+              <li key={section.id}>
+                {section.complete ? "Done" : "Open"} — {section.label}
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="portal-card">
+          <h2>Evidence text</h2>
+          <pre style={{ whiteSpace: "pre-wrap", font: "inherit" }}>{JSON.stringify(order.evidence, null, 2)}</pre>
+          <div className="file-list">
+            {detail.files.map((file) => (
+              <a key={file.id} href={`/api/ops/files/${file.id}`}>
+                {file.kind}: {file.filename}
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <section className="portal-card">
+          <h2>Queued messages</h2>
+          {detail.messages.map((message) => (
+            <article key={message.id} className="ops-card">
+              <strong>{message.subject}</strong>
+              <div className="muted">
+                {message.status} · {formatAwstDateTime(message.created_at)}
+              </div>
+              <pre style={{ whiteSpace: "pre-wrap", font: "inherit" }}>{message.body}</pre>
+            </article>
+          ))}
+        </section>
+
+        <section className="portal-card">
+          <h2>Events</h2>
+          <ul>
+            {detail.events.map((event) => (
+              <li key={event.id}>
+                {formatAwstDateTime(event.created_at)} · {event.actor} · {event.summary}
+              </li>
+            ))}
+          </ul>
+          {order.hosting_end_date ? <p>Hosting ends {formatAwstDate(order.hosting_end_date)}</p> : null}
+          {order.agent_notes ? <p>Agent notes: {order.agent_notes}</p> : null}
+        </section>
+      </main>
+    </>
+  );
+}

@@ -1,5 +1,6 @@
 import { TRADE_SECTORS } from "@/lib/content";
 import { sql } from "@/lib/db";
+import { createEnquiry } from "@/lib/orders/workflow";
 
 export const runtime = "nodejs";
 
@@ -111,11 +112,12 @@ export async function POST(request: Request) {
       );
     }
 
-    await sql(
+    const inserted = await sql<{ id: string }>(
       `insert into assessment_requests (
         name, company_name, trade_sector, wa_location, email, phone, website_url,
         pdf_filename, pdf_content_type, pdf_size, pdf_bytes, no_existing_materials, intake_note
-      ) values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13)`,
+      ) values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13)
+      returning id`,
       [
         name,
         companyName || null,
@@ -132,6 +134,25 @@ export async function POST(request: Request) {
         intakeNote || null,
       ],
     );
+    try {
+      await createEnquiry({
+        contact_name: name,
+        email,
+        phone: phone || null,
+        company_name: companyName || null,
+        trade_sector: tradeSector || null,
+        wa_location: waLocation || (noExistingMaterials ? intakeNote.slice(0, 80) : null),
+        website_url: websiteUrl,
+        intake_note: intakeNote || null,
+        has_existing_materials: !noExistingMaterials,
+        has_pdf: Boolean(pdfBytes),
+        source: "assessment",
+        assessment_request_id: inserted[0]?.id ?? null,
+        actor: "system",
+      });
+    } catch {
+      // Assessment storage already succeeded; ops can open the order from the enquiry later.
+    }
   } catch {
     return json(
       { ok: false, error: "We could not store this request. Please email hello@anaxabids.com.au and we will pick it up from there." },
